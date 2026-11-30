@@ -1,5 +1,93 @@
 [
   {
+    "guid": "9872309",
+    "title": "FinancialJuice: BoE Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9872309/BoE-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 06:38:38 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 영국 중앙은행(BoE) 금리 결정 확률"
+  },
+  {
+    "guid": "9872308",
+    "title": "FinancialJuice: ECB Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9872308/ECB-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 06:38:19 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB 금리 결정 확률"
+  },
+  {
+    "guid": "9872307",
+    "title": "FinancialJuice: Fed Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9872307/Fed-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 06:38:00 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준 금리 결정 확률"
+  },
+  {
+    "guid": "9872306",
+    "title": "FinancialJuice: Commodities Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9872306/Commodities-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 06:37:26 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 원자재 내재 변동성"
+  },
+  {
+    "guid": "9872305",
+    "title": "FinancialJuice: FX Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9872305/FX-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 06:37:01 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 외환 시중 내재 변동성"
+  },
+  {
+    "guid": "9872304",
+    "title": "FinancialJuice: US Index Futures Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9872304/US-Index-Futures-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 06:36:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 지수 선물의 내재 변동성"
+  },
+  {
+    "guid": "9872303",
+    "title": "FinancialJuice: Top S&P 500 Stock Names Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9872303/Top-SP-500-Stock-Names-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 06:36:19 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: S&P 500 지수 구성 종목별 내재 변동성"
+  },
+  {
+    "guid": "9872302",
+    "title": "FinancialJuice: 120-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9872302/120-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 06:35:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 120일 상관관계 행렬"
+  },
+  {
+    "guid": "9872301",
+    "title": "FinancialJuice: 90-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9872301/90-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 06:35:23 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 90일 상관관계 행렬"
+  },
+  {
+    "guid": "9872300",
+    "title": "FinancialJuice: 60-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9872300/60-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 06:35:04 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 60일 상관관계 행렬"
+  },
+  {
+    "guid": "9872299",
+    "title": "FinancialJuice: 30-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9872299/30-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 06:34:48 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 30일 상관관계 행렬"
+  },
+  {
     "guid": "9872269",
     "title": "FinancialJuice: Japanese Housing Starts YoY Actual -10.0% (Forecast -6.65%, Previous -2.7%)",
     "link": "https://www.financialjuice.com/News/9872269/Japanese-Housing-Starts-YoY-Actual--100-Forecast--665-Previous--27.aspx?xy=rss",
