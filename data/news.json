@@ -1,5 +1,37 @@
 [
   {
+    "guid": "9872543",
+    "title": "FinancialJuice: Italian HICP Prelim MoM Actual -0.3% (Forecast -0.2%, Previous 1.2%)",
+    "link": "https://www.financialjuice.com/News/9872543/Italian-HICP-Prelim-MoM-Actual--03-Forecast--02-Previous-12.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 10:00:31 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 이탈리아 HICP 잠정치(전월 대비) 실제 -0.3% (예상 -0.2%, 이전 1.2%)"
+  },
+  {
+    "guid": "9872542",
+    "title": "FinancialJuice: Italian HICP Prelim YoY Actual 5.6% (Forecast 5.7%, Previous 5.6%)",
+    "link": "https://www.financialjuice.com/News/9872542/Italian-HICP-Prelim-YoY-Actual-56-Forecast-57-Previous-56.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 10:00:31 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 이탈리아 HICP 잠정치(전년 동기 대비) 실제 5.6% (예상 5.7%, 이전 5.6%)"
+  },
+  {
+    "guid": "9872541",
+    "title": "FinancialJuice: Italian CPI YoY Prelim Actual 5.5% (Forecast 5.6%, Previous 5.5%)",
+    "link": "https://www.financialjuice.com/News/9872541/Italian-CPI-YoY-Prelim-Actual-55-Forecast-56-Previous-55.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 10:00:31 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 이탈리아 소비자물가지수(CPI) 전년 동기 대비 잠정치 5.5% (예상치 5.6%, 전월치 5.5%)"
+  },
+  {
+    "guid": "9872540",
+    "title": "FinancialJuice: Italian CPI MoM Prelim Actual -0.3% (Forecast -0.2%, Previous 1.0%)",
+    "link": "https://www.financialjuice.com/News/9872540/Italian-CPI-MoM-Prelim-Actual--03-Forecast--02-Previous-10.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 10:00:31 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 이탈리아 소비자물가지수(CPI) 전월 대비 잠정치 -0.3% (예상 -0.2%, 전월 1.0%)"
+  },
+  {
     "guid": "9872506",
     "title": "FinancialJuice: UK Mortgage Lending Actual 3.987B (Forecast 3.45B, Previous 3.866B)",
     "link": "https://www.financialjuice.com/News/9872506/UK-Mortgage-Lending-Actual-3987B-Forecast-345B-Previous-3866B.aspx?xy=rss",
