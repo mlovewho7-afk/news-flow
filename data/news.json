@@ -1,5 +1,61 @@
 [
   {
+    "guid": "9873540",
+    "title": "FinancialJuice: Anthropic: view results as a limited indicator that flaws in structured lattices may be discovered in future",
+    "link": "https://www.financialjuice.com/News/9873540/Anthropic-view-results-as-a-limited-indicator-that-flaws-in-structured-lattices-may-be-discovered-in-future.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 23:07:08 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: Anthropic: 이번 결과를, 향후 구조화된 격자 모델의 결함이 발견될 수 있음을 시사하는 제한적인 지표로 간주해야 한다"
+  },
+  {
+    "guid": "9873539",
+    "title": "FinancialJuice: Anthropic: findings based on unreleased Claude models; advises ongoing shift to post-quantum cryptography",
+    "link": "https://www.financialjuice.com/News/9873539/Anthropic-findings-based-on-unreleased-Claude-models-advises-ongoing-shift-to-post-quantum-cryptography.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 23:06:43 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: Anthropic, 미공개 Claude 모델을 기반으로 한 연구 결과 발표… 포스트 양자 암호화로의 지속적인 전환을 권고"
+  },
+  {
+    "guid": "9873538",
+    "title": "FinancialJuice: Anthropic: these findings reduce our long-term confidence in structured lattices used by both schemes",
+    "link": "https://www.financialjuice.com/News/9873538/Anthropic-these-findings-reduce-our-long-term-confidence-in-structured-lattices-used-by-both-schemes.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 23:06:23 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: Anthropic: 이러한 연구 결과는 두 방식 모두에서 사용되는 구조화된 격자에 대한 우리의 장기적인 신뢰도를 떨어뜨린다"
+  },
+  {
+    "guid": "9873537",
+    "title": "FinancialJuice: Anthropic releases theoretical lattice cryptography papers: results lack practical impact on current security systems",
+    "link": "https://www.financialjuice.com/News/9873537/Anthropic-releases-theoretical-lattice-cryptography-papers-results-lack-practical-impact-on-current-security-systems.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 23:06:23 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 앤트로픽, 이론적 격자 암호학 논문 발표… 현재 보안 시스템에 실질적인 영향은 미치지 못해"
+  },
+  {
+    "guid": "9873527",
+    "title": "FinancialJuice: Anthropic: publishes theoretical studies on lattice cryptography",
+    "link": "https://www.financialjuice.com/News/9873527/Anthropic-publishes-theoretical-studies-on-lattice-cryptography.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 23:05:11 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: Anthropic, 격자 암호학에 관한 이론적 연구 결과 발표"
+  },
+  {
+    "guid": "9873526",
+    "title": "FinancialJuice: Lts lack practical, real-world impact on current security systems",
+    "link": "https://www.financialjuice.com/News/9873526/Lts-lack-practical-real-world-impact-on-current-security-systems.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 23:05:11 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: Lts는 현재의 보안 시스템에 실질적이고 현실적인 영향을 미치지 못한다"
+  },
+  {
+    "guid": "9873523",
+    "title": "FinancialJuice: OpenAI tells researchers to avoid cryptography-breaking math - The Information",
+    "link": "https://www.financialjuice.com/News/9873523/OpenAI-tells-researchers-to-avoid-cryptography-breaking-math---The-Information.aspx?xy=rss",
+    "pubDate": "Mon, 30 Nov 2026 23:04:10 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI, 연구진에게 암호 해독에 활용될 수 있는 수학 연구 자제 요청 - The Information"
+  },
+  {
     "guid": "9873507",
     "title": "FinancialJuice: S&P Dow Jones Indices: Crypto-mining firms to shift from application software to internet services and infrastructure",
     "link": "https://www.financialjuice.com/News/9873507/SP-Dow-Jones-Indices-Crypto-mining-firms-to-shift-from-application-software-to-internet-services-and-infrastructure.aspx?xy=rss",
