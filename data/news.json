@@ -1,5 +1,117 @@
 [
   {
+    "guid": "9874023",
+    "title": "FinancialJuice: RBNZ Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9874023/RBNZ-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:31:54 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 뉴질랜드 중앙은행(RBNZ) 금리 결정 확률"
+  },
+  {
+    "guid": "9874022",
+    "title": "FinancialJuice: RBA Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9874022/RBA-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:31:36 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 호주중앙은행(RBA) 금리 결정 확률"
+  },
+  {
+    "guid": "9874021",
+    "title": "FinancialJuice: BoJ Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9874021/BoJ-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:31:15 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행 금리 결정 확률"
+  },
+  {
+    "guid": "9874020",
+    "title": "FinancialJuice: BoC Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9874020/BoC-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:30:57 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 캐나다 중앙은행(BoC) 금리 결정 확률"
+  },
+  {
+    "guid": "9874019",
+    "title": "FinancialJuice: BoE Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9874019/BoE-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:30:38 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 영국 중앙은행(BoE) 금리 결정 확률"
+  },
+  {
+    "guid": "9874018",
+    "title": "FinancialJuice: ECB Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9874018/ECB-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:30:20 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB 금리 결정 확률"
+  },
+  {
+    "guid": "9874017",
+    "title": "FinancialJuice: Fed Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9874017/Fed-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:29:56 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준 금리 결정 확률"
+  },
+  {
+    "guid": "9874016",
+    "title": "FinancialJuice: Commodities Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9874016/Commodities-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:29:21 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 원자재 내재 변동성"
+  },
+  {
+    "guid": "9874015",
+    "title": "FinancialJuice: FX Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9874015/FX-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:29:05 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 외환 시중 내재 변동성"
+  },
+  {
+    "guid": "9874014",
+    "title": "FinancialJuice: US Index Futures Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9874014/US-Index-Futures-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:28:50 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 지수 선물의 내재 변동성"
+  },
+  {
+    "guid": "9874013",
+    "title": "FinancialJuice: Top S&P 500 Stock Names Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9874013/Top-SP-500-Stock-Names-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:28:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: S&P 500 지수 구성 종목별 내재 변동성"
+  },
+  {
+    "guid": "9874012",
+    "title": "FinancialJuice: 120-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9874012/120-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:27:47 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 120일 상관관계 행렬"
+  },
+  {
+    "guid": "9874011",
+    "title": "FinancialJuice: 90-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9874011/90-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:27:29 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 90일 상관관계 행렬"
+  },
+  {
+    "guid": "9874010",
+    "title": "FinancialJuice: 60-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9874010/60-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 06:27:09 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 60일 상관관계 행렬"
+  },
+  {
     "guid": "9874009",
     "title": "FinancialJuice: 30-Day Correlation Matrix",
     "link": "https://www.financialjuice.com/News/9874009/30-Day-Correlation-Matrix.aspx",
