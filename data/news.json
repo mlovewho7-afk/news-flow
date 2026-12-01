@@ -1,5 +1,77 @@
 [
   {
+    "guid": "9874744",
+    "title": "FinancialJuice: US Construction Spending MoM Actual 1.7% (Forecast 0.7%, Previous -1.9%)",
+    "link": "https://www.financialjuice.com/News/9874744/US-Construction-Spending-MoM-Actual-17-Forecast-07-Previous--19.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 15:00:28 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 건설 지출 전월 대비 실제치 1.7% (예상치 0.7%, 전월치 -1.9%)"
+  },
+  {
+    "guid": "9874745",
+    "title": "FinancialJuice: US JOLTS Job Openings Actual 7.739M (Forecast 7.4315M, Previous 7.523M, Revised 7.525M)",
+    "link": "https://www.financialjuice.com/News/9874745/US-JOLTS-Job-Openings-Actual-7739M-Forecast-74315M-Previous-7523M-Revised-7525M.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 15:00:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 JOLTS 구인 건수, 실제 773만 9천 건 (예상 743만 1천 5백 건, 이전 752만 3천 건, 수정치 752만 5천 건)"
+  },
+  {
+    "guid": "9874743",
+    "title": "FinancialJuice: US ISM Manufacturing PMI Actual 55.4 (Forecast 55, Previous 55.5)",
+    "link": "https://www.financialjuice.com/News/9874743/US-ISM-Manufacturing-PMI-Actual-554-Forecast-55-Previous-555.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 15:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 ISM 제조업 PMI 실제치 55.4 (예상치 55, 전월치 55.5)"
+  },
+  {
+    "guid": "9874742",
+    "title": "FinancialJuice: US ISM Mfg. Employment Index Actual 54.2 (Forecast 52.2, Previous 52.4)",
+    "link": "https://www.financialjuice.com/News/9874742/US-ISM-Mfg-Employment-Index-Actual-542-Forecast-522-Previous-524.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 15:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 ISM 제조업 고용 지수, 실제 54.2 (예상 52.2, 전월 52.4)"
+  },
+  {
+    "guid": "9874741",
+    "title": "FinancialJuice: US ISM Mfg. Prices Paid Actual 70.2 (Forecast 71, Previous 75.2)",
+    "link": "https://www.financialjuice.com/News/9874741/US-ISM-Mfg-Prices-Paid-Actual-702-Forecast-71-Previous-752.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 15:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 ISM 제조업 구매 가격 지수, 실제 70.2 (예상 71, 전월 75.2)"
+  },
+  {
+    "guid": "9874740",
+    "title": "FinancialJuice: US ISM Mfg. New Orders Index Actual 56.9 (Forecast 55, Previous 55.5)",
+    "link": "https://www.financialjuice.com/News/9874740/US-ISM-Mfg-New-Orders-Index-Actual-569-Forecast-55-Previous-555.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 15:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 ISM 제조업 신규 수주 지수, 실제 56.9 (예상 55, 전월 55.5)"
+  },
+  {
+    "guid": "9874739",
+    "title": "FinancialJuice: NVIDIA CFO: The company absorbed some supply cost increases and passed some on to customers through pricing. $NVDA",
+    "link": "https://www.financialjuice.com/News/9874739/NVIDIA-CFO-The-company-absorbed-some-supply-cost-increases-and-passed-some-on-to-customers-through-pricing-NVDA.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 14:59:26 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 엔비디아(NVIDIA) 최고재무책임자(CFO): 회사는 공급 비용 상승분 중 일부를 자체적으로 흡수하고, 일부는 가격 인상을 통해 고객에게 전가했다. $NVDA"
+  },
+  {
+    "guid": "9874737",
+    "title": "FinancialJuice: NVIDIA CFO: NVIDIA 10-Q is coming soon. $NVDA",
+    "link": "https://www.financialjuice.com/News/9874737/NVIDIA-CFO-NVIDIA-10-Q-is-coming-soon-NVDA.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 14:58:10 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 엔비디아 CFO: 엔비디아 10-Q 보고서가 곧 공개될 예정입니다. $NVDA"
+  },
+  {
+    "guid": "9874736",
+    "title": "FinancialJuice: Iranian chief negotiator Ghalibaf: America must know that if the naval blockade continues, Iran will definitely take action - Fars News",
+    "link": "https://www.financialjuice.com/News/9874736/Iranian-chief-negotiator-Ghalibaf-America-must-know-that-if-the-naval-blockade-continues-Iran-will-definitely-take-action---Fars-News.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 14:57:15 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 이란 수석 협상가 갈리바프 “미국은 해상 봉쇄가 계속된다면 이란이 반드시 조치를 취할 것임을 알아야 한다” - 파르스 뉴스"
+  },
+  {
     "guid": "9874735",
     "title": "FinancialJuice: Nvidia CFO: Higher Cost of Capital Forcing Neocloud Customers to Reassess Expansion; Nvidia Being More Selective, Assessing Their Capital and Ability to Fund Compute $NVDA",
     "link": "https://www.financialjuice.com/News/9874735/Nvidia-CFO-Higher-Cost-of-Capital-Forcing-Neocloud-Customers-to-Reassess-Expansion-Nvidia-Being-More-Selective-Assessing-Their-Capital-and-Ability-to-Fund-Compute-NVDA.aspx?xy=rss](https://www.financialjuice.com/feed.ashx?xy=rss)",
