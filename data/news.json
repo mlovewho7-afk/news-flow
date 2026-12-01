@@ -1,5 +1,85 @@
 [
   {
+    "guid": "9873634",
+    "title": "FinancialJuice: Australia private sector house approvals drop 2.5% m/m in October, seasonally adjusted",
+    "link": "https://www.financialjuice.com/News/9873634/Australia-private-sector-house-approvals-drop-25-mm-in-October-seasonally-adjusted.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 00:30:11 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 10월 호주 민간 부문 주택 건축 허가 건수, 계절 조정 기준 전월 대비 2.5% 감소"
+  },
+  {
+    "guid": "9873633",
+    "title": "FinancialJuice: Australia Oct building approvals fall 1.1% m/m, seasonally adjusted",
+    "link": "https://www.financialjuice.com/News/9873633/Australia-Oct-building-approvals-fall-11-mm-seasonally-adjusted.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 00:30:11 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 호주 10월 건축 허가 건수, 계절 조정 기준 전월 대비 1.1% 감소"
+  },
+  {
+    "guid": "9873632",
+    "title": "FinancialJuice: Australia Q3 current account deficit A$37.7 billion, seasonally adjusted (Poll: deficit A$24.9 billion)",
+    "link": "https://www.financialjuice.com/News/9873632/Australia-Q3-current-account-deficit-A377-billion-seasonally-adjusted-Poll-deficit-A249-billion.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 00:30:11 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 호주의 3분기 경상수지 적자, 계절 조정 기준 377억 호주달러 (설문조사: 적자 249억 호주달러)"
+  },
+  {
+    "guid": "9873631",
+    "title": "FinancialJuice: Australia net exports drag on Q3 GDP by 0.9 percentage points: poll was -0.2 percentage points",
+    "link": "https://www.financialjuice.com/News/9873631/Australia-net-exports-drag-on-Q3-GDP-by-09-percentage-points-poll-was--02-percentage-points.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 00:30:11 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 호주의 순수출이 3분기 GDP 성장률을 0.9%포인트 끌어내렸다: 설문조사 예상치는 -0.2%포인트였다"
+  },
+  {
+    "guid": "9873630",
+    "title": "FinancialJuice: South Korea S&P Global November manufacturing PMI at 52.4 vs 51.3 in October",
+    "link": "https://www.financialjuice.com/News/9873630/South-Korea-SP-Global-November-manufacturing-PMI-at-524-vs-513-in-October.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 00:30:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 한국 S&P 글로벌 11월 제조업 PMI, 52.4로 집계… 10월 51.3 대비 상승"
+  },
+  {
+    "guid": "9873629",
+    "title": "FinancialJuice: Taiwan S&P Global November manufacturing PMI at 55.7 versus 54.9 in October",
+    "link": "https://www.financialjuice.com/News/9873629/Taiwan-SP-Global-November-manufacturing-PMI-at-557-versus-549-in-October.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 00:30:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 대만의 S&P 글로벌 11월 제조업 PMI가 55.7을 기록했으며, 이는 10월의 54.9보다 높은 수치다."
+  },
+  {
+    "guid": "9873628",
+    "title": "FinancialJuice: Japan s&p global november final manufacturing PMI at 53.6 vs flash 53.7",
+    "link": "https://www.financialjuice.com/News/9873628/Japan-sp-global-november-final-manufacturing-PMI-at-536-vs-flash-537.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 00:30:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본의 S&P 글로벌 11월 최종 제조업 PMI는 53.6을 기록했으며, 이는 속보치 53.7보다 낮은 수치다."
+  },
+  {
+    "guid": "9873625",
+    "title": "FinancialJuice: Australian Building Approvals Actual -1.1% (Forecast -3.6%, Previous 5.1%)",
+    "link": "https://www.financialjuice.com/News/9873625/Australian-Building-Approvals-Actual--11-Forecast--36-Previous-51.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 00:30:02 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 호주 건축 허가 건수, 실제 -1.1% (예상 -3.6%, 전월 5.1%)"
+  },
+  {
+    "guid": "9873624",
+    "title": "FinancialJuice: S. Korean Manufacturing PMI Actual 52.4 (Forecast -, Previous 51.3)",
+    "link": "https://www.financialjuice.com/News/9873624/S-Korean-Manufacturing-PMI-Actual-524-Forecast---Previous-513.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 00:30:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 한국 제조업 PMI 실제치 52.4 (예상치 -, 전월치 51.3)"
+  },
+  {
+    "guid": "9873623",
+    "title": "FinancialJuice: Japanese Mfg PMI Actual 53.6 (Forecast -, Previous 53.7)",
+    "link": "https://www.financialjuice.com/News/9873623/Japanese-Mfg-PMI-Actual-536-Forecast---Previous-537.aspx?xy=rss",
+    "pubDate": "Tue, 01 Dec 2026 00:30:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 제조업 PMI 실제치 53.6 (예상치 -, 전월치 53.7)"
+  },
+  {
     "guid": "9873622",
     "title": "FinancialJuice: US Southern Command: strike on vessel in Caribbean kills six people",
     "link": "https://www.financialjuice.com/News/9873622/US-Southern-Command-strike-on-vessel-in-Caribbean-kills-six-people.aspx?xy=rss",
