@@ -1,5 +1,85 @@
 [
   {
+    "guid": "9878358",
+    "title": "FinancialJuice: Russia summons ambassadors of France and Britain - Interfax.\n",
+    "link": "https://www.financialjuice.com/News/9878358/Russia-summons-ambassadors-of-France-and-Britain---Interfax.aspx?xy=rss",
+    "pubDate": "Thu, 03 Dec 2026 15:03:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 러시아, 프랑스와 영국 대사 소환 - 인터팩스.\n"
+  },
+  {
+    "guid": "9878340",
+    "title": "FinancialJuice: NVIDIA-backed BaseTen raises $3 billion to help firms run AI. $NVDA",
+    "link": "https://www.financialjuice.com/News/9878340/NVIDIA-backed-BaseTen-raises-3-billion-to-help-firms-run-AI-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 03 Dec 2026 15:01:42 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 엔비디아(NVIDIA)의 지원을 받는 BaseTen, 기업들의 AI 운영을 지원하기 위해 30억 달러를 조달했다. $NVDA"
+  },
+  {
+    "guid": "9878331",
+    "title": "FinancialJuice: US Durable Goods Revised Actual 0.2% (Forecast 0.2%, Previous 0.2%)",
+    "link": "https://www.financialjuice.com/News/9878331/US-Durable-Goods-Revised-Actual-02-Forecast-02-Previous-02.aspx?xy=rss",
+    "pubDate": "Thu, 03 Dec 2026 15:00:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 내구재 주문량 수정치 0.2% (예상 0.2%, 이전 0.2%)"
+  },
+  {
+    "guid": "9878330",
+    "title": "FinancialJuice: US Factory Orders MoM Actual 1.0% (Forecast 0.4%, Previous 1.8%, Revised 2%)",
+    "link": "https://www.financialjuice.com/News/9878330/US-Factory-Orders-MoM-Actual-10-Forecast-04-Previous-18-Revised-2.aspx?xy=rss",
+    "pubDate": "Thu, 03 Dec 2026 15:00:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 공장 수주 전월 대비 실제치 1.0% (예상치 0.4%, 전월치 1.8%, 수정치 2%)"
+  },
+  {
+    "guid": "9878332",
+    "title": "FinancialJuice: US Core Durable Goods Revised Actual 0.5% (Forecast 0.5%, Previous 0.5%)",
+    "link": "https://www.financialjuice.com/News/9878332/US-Core-Durable-Goods-Revised-Actual-05-Forecast-05-Previous-05.aspx?xy=rss",
+    "pubDate": "Thu, 03 Dec 2026 15:00:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 핵심 내구재 판매량 수정치 0.5% (예상치 0.5%, 전월치 0.5%)"
+  },
+  {
+    "guid": "9878329",
+    "title": "FinancialJuice: US ISM Services New Orders Actual 61.9 (Forecast 56.1, Previous 55.9)",
+    "link": "https://www.financialjuice.com/News/9878329/US-ISM-Services-New-Orders-Actual-619-Forecast-561-Previous-559.aspx?xy=rss",
+    "pubDate": "Thu, 03 Dec 2026 15:00:02 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 ISM 서비스업 신규 수주 지수, 실제 61.9 (예상 56.1, 전월 55.9)"
+  },
+  {
+    "guid": "9878328",
+    "title": "FinancialJuice: Binance: There is not yet evidence that blockchain cryptography broken; user crypto assets remain safe with no immediate action required.",
+    "link": "https://www.financialjuice.com/News/9878328/Binance-There-is-not-yet-evidence-that-blockchain-cryptography-broken-user-crypto-assets-remain-safe-with-no-immediate-action-required.aspx?xy=rss",
+    "pubDate": "Thu, 03 Dec 2026 15:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 바이낸스: 블록체인 암호화가 해킹당했다는 증거는 아직 없으며, 사용자의 암호화폐 자산은 여전히 안전하므로 당장 취해야 할 조치는 없습니다."
+  },
+  {
+    "guid": "9878327",
+    "title": "FinancialJuice: US ISM Services Prices Paid Actual 68.5 (Forecast 70.8, Previous 73.0)",
+    "link": "https://www.financialjuice.com/News/9878327/US-ISM-Services-Prices-Paid-Actual-685-Forecast-708-Previous-730.aspx?xy=rss",
+    "pubDate": "Thu, 03 Dec 2026 15:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 ISM 서비스업 지불 가격 지수, 실제 68.5 (예상 70.8, 이전 73.0)"
+  },
+  {
+    "guid": "9878326",
+    "title": "FinancialJuice: US ISM Services PMI Actual 55.8 (Forecast 54.6, Previous 54.5)",
+    "link": "https://www.financialjuice.com/News/9878326/US-ISM-Services-PMI-Actual-558-Forecast-546-Previous-545.aspx?xy=rss",
+    "pubDate": "Thu, 03 Dec 2026 15:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 ISM 서비스업 PMI 실제치 55.8 (예상치 54.6, 전월치 54.5)"
+  },
+  {
+    "guid": "9878325",
+    "title": "FinancialJuice: US ISM Services Employment Actual 48.9 (Forecast 51.4, Previous 51.4)",
+    "link": "https://www.financialjuice.com/News/9878325/US-ISM-Services-Employment-Actual-489-Forecast-514-Previous-514.aspx?xy=rss",
+    "pubDate": "Thu, 03 Dec 2026 15:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 ISM 서비스업 고용 지수 실제치 48.9 (예상치 51.4, 전월치 51.4)"
+  },
+  {
     "guid": "9878324",
     "title": "FinancialJuice: Binance conducts comprehensive review of cryptographic dependencies - Blog.",
     "link": "https://www.financialjuice.com/News/9878324/Binance-conducts-comprehensive-review-of-cryptographic-dependencies---Blog.aspx?xy=rss",
