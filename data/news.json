@@ -1,5 +1,149 @@
 [
   {
+    "guid": "9880150",
+    "title": "FinancialJuice: US Average Earnings YoY Actual 3.0% (Forecast 3%, Previous 3.1%, Revised 3.2%)",
+    "link": "https://www.financialjuice.com/News/9880150/US-Average-Earnings-YoY-Actual-30-Forecast-3-Previous-31-Revised-32.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:30:39 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 미국 평균 임금 전년 동기 대비 실제 3.0% (예상 3%, 이전 3.1%, 수정치 3.2%)"
+  },
+  {
+    "guid": "9880149",
+    "title": "FinancialJuice: US Unemployment Rate Actual 4.0% (Forecast 4.1%, Previous 4.1%)",
+    "link": "https://www.financialjuice.com/News/9880149/US-Unemployment-Rate-Actual-40-Forecast-41-Previous-41.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:30:39 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 미국 실업률 실제 4.0% (예상 4.1%, 전월 4.1%)"
+  },
+  {
+    "guid": "9880148",
+    "title": "FinancialJuice: US Average Workweek Hrs Actual 34.4 (Forecast 34.4, Previous 34.4)",
+    "link": "https://www.financialjuice.com/News/9880148/US-Average-Workweek-Hrs-Actual-344-Forecast-344-Previous-344.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:30:38 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 주당 평균 근로시간, 실제 34.4시간 (예상 34.4시간, 이전 34.4시간)"
+  },
+  {
+    "guid": "9880147",
+    "title": "FinancialJuice: US Labor Force Participation  Actual 61.8% (Forecast 61.9%, Previous 61.9%)",
+    "link": "https://www.financialjuice.com/News/9880147/US-Labor-Force-Participation--Actual-618-Forecast-619-Previous-619.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:30:38 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 노동력 참여율  실적 61.8% (예상 61.9%, 전월 61.9%)"
+  },
+  {
+    "guid": "9880146",
+    "title": "FinancialJuice: US Average Earnings MoM Actual 0.2% (Forecast 0.3%, Previous 0.4%)",
+    "link": "https://www.financialjuice.com/News/9880146/US-Average-Earnings-MoM-Actual-02-Forecast-03-Previous-04.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:30:38 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 미국 평균 임금 전월 대비 실제 0.2% (예상 0.3%, 이전 0.4%)"
+  },
+  {
+    "guid": "9880145",
+    "title": "FinancialJuice: US Private Payrolls Actual 6k (Forecast 89k, Previous 159k ,Revision 141k)",
+    "link": "https://www.financialjuice.com/News/9880145/US-Private-Payrolls-Actual-6k-Forecast-89k-Previous-159k-Revision-141k.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:30:38 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 민간 부문 고용 증가실적 6k (예상 89k, 전월 159k, 수정치 141k)"
+  },
+  {
+    "guid": "9880144",
+    "title": "FinancialJuice: US Government Payrolls Actual -12k (Forecast -, Previous 6k)",
+    "link": "https://www.financialjuice.com/News/9880144/US-Government-Payrolls-Actual--12k-Forecast---Previous-6k.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:30:38 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 정부 고용 통계 실제치 -12k (예상치 -, 전월치 6k)"
+  },
+  {
+    "guid": "9880143",
+    "title": "FinancialJuice: US Manufacturing Payrolls Actual 13k (Forecast 15k, Previous 19k ,Revision 20k)",
+    "link": "https://www.financialjuice.com/News/9880143/US-Manufacturing-Payrolls-Actual-13k-Forecast-15k-Previous-19k-Revision-20k.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:30:38 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 제조업 고용 증가분 실제 1.3만 명 (예상 1.5만 명, 전월 1.9만 명, 수정치 2.0만 명)"
+  },
+  {
+    "guid": "9880142",
+    "title": "FinancialJuice: US Nonfarm Payrolls Actual -6k (Forecast 90k, Previous 165k ,Revision 144k)",
+    "link": "https://www.financialjuice.com/News/9880142/US-Nonfarm-Payrolls-Actual--6k-Forecast-90k-Previous-165k-Revision-144k.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:30:38 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 비농업 부문 고용자 수 실제 -6천 명 (예상 9만 명, 전월 16만 5천 명, 수정치 14만 4천 명)"
+  },
+  {
+    "guid": "9880141",
+    "title": "FinancialJuice: Canadian Employment Change Actual 23.9k (Forecast 18k, Previous -4.7k)",
+    "link": "https://www.financialjuice.com/News/9880141/Canadian-Employment-Change-Actual-239k-Forecast-18k-Previous--47k.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:30:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 캐나다 고용 변화 실적이 23.9k를 기록했습니다 (예상치 18k, 전월 -4.7k)."
+  },
+  {
+    "guid": "9880140",
+    "title": "FinancialJuice: Canadian Average Hourly Earnings YoY Actual 2.3% (Forecast 2.2%, Previous 2.00%)",
+    "link": "https://www.financialjuice.com/News/9880140/Canadian-Average-Hourly-Earnings-YoY-Actual-23-Forecast-22-Previous-200.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:30:02 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 캐나다 평균 시간당 임금 전년 동기 대비 실제 2.3% (예상 2.2%, 이전 2.00%)"
+  },
+  {
+    "guid": "9880139",
+    "title": "FinancialJuice: Canadian Participation Rate Actual 64.7% (Forecast 64.8%, Previous 64.8%)",
+    "link": "https://www.financialjuice.com/News/9880139/Canadian-Participation-Rate-Actual-647-Forecast-648-Previous-648.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:30:01 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 캐나다 투표율, 실제 64.7% (예상 64.8%, 이전 64.8%)"
+  },
+  {
+    "guid": "9880138",
+    "title": "FinancialJuice: Canadian Unemployment Rate Actual 6.4% (Forecast 6.7%, Previous 6.7%)",
+    "link": "https://www.financialjuice.com/News/9880138/Canadian-Unemployment-Rate-Actual-64-Forecast-67-Previous-67.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:30:01 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 캐나다 실업률, 실제 6.4% (예상 6.7%, 이전 6.7%)"
+  },
+  {
+    "guid": "9880137",
+    "title": "FinancialJuice: trump on Nvidia: Told Republicans to do what you want to do. $NVDA",
+    "link": "https://www.financialjuice.com/News/9880137/trump-on-Nvidia-Told-Republicans-to-do-what-you-want-to-do-NVDA.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:29:47 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 트럼프, 엔비디아에 대해 “공화당원들은 하고 싶은 대로 하라”고 말했다. $NVDA"
+  },
+  {
+    "guid": "9880136",
+    "title": "FinancialJuice: Trump: Personally don't want to lose Huang.",
+    "link": "https://www.financialjuice.com/News/9880136/Trump-Personally-dont-want-to-lose-Huang.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:29:35 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프: 개인적으로는 황 씨를 잃고 싶지 않다."
+  },
+  {
+    "guid": "9880135",
+    "title": "FinancialJuice: Trump on Nvidia's Huang: Would say he should still be running the company. Personally, don't want to lose him. $NVDA",
+    "link": "https://www.financialjuice.com/News/9880135/Trump-on-Nvidias-Huang-Would-say-he-should-still-be-running-the-company-Personally-dont-want-to-lose-him-NVDA.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:29:28 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 트럼프, 엔비디아의 황에 대해: “그는 여전히 회사를 이끌어야 한다고 말하고 싶다. 개인적으로는 그를 잃고 싶지 않다.” $NVDA"
+  },
+  {
+    "guid": "9880134",
+    "title": "FinancialJuice: Trump: TSMC probably will do something in Texas.",
+    "link": "https://www.financialjuice.com/News/9880134/Trump-TSMC-probably-will-do-something-in-Texas.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:28:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “TSMC가 텍사스에서 뭔가 할 가능성이 높다.”"
+  },
+  {
+    "guid": "9880133",
+    "title": "FinancialJuice: Trump: Meeting TSMC today. $TSM",
+    "link": "https://www.financialjuice.com/News/9880133/Trump-Meeting-TSMC-today-TSM.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 13:27:45 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 트럼프: 오늘 TSMC와 회동. $TSM"
+  },
+  {
     "guid": "9880112",
     "title": "FinancialJuice: SK Hynix drops $45b NAND factory plan in upstate New York.",
     "link": "https://www.financialjuice.com/News/9880112/SK-Hynix-drops-45b-NAND-factory-plan-in-upstate-New-York.aspx?xy=rss",
