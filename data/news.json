@@ -1,5 +1,53 @@
 [
   {
+    "guid": "9880320",
+    "title": "FinancialJuice: Canadian Ivey PMI Actual 55.8 (Forecast -, Previous 58.3)",
+    "link": "https://www.financialjuice.com/News/9880320/Canadian-Ivey-PMI-Actual-558-Forecast---Previous-583.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 15:00:36 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 캐나다 아이비 PMI 실제치 55.8 (예상치 -, 전월치 58.3)"
+  },
+  {
+    "guid": "9880319",
+    "title": "FinancialJuice: University Michigan Condition Prelim Actual 50.8 (Forecast 53.1, Previous 49.4)",
+    "link": "https://www.financialjuice.com/News/9880319/University-Michigan-Condition-Prelim-Actual-508-Forecast-531-Previous-494.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 15:00:35 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미시간주립대 예비 실제치 50.8 (예측치 53.1, 이전치 49.4)"
+  },
+  {
+    "guid": "9880321",
+    "title": "FinancialJuice: University Michigan 1 Yr Inflation Prelim Actual 3.5% (Forecast 3.5%, Previous 3.7%)",
+    "link": "https://www.financialjuice.com/News/9880321/University-Michigan-1-Yr-Inflation-Prelim-Actual-35-Forecast-35-Previous-37.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 15:00:05 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 미시간대 1년 물가상승률 잠정치 3.5% (예상치 3.5%, 전월치 3.7%)"
+  },
+  {
+    "guid": "9880318",
+    "title": "FinancialJuice: University Michigan Expectations Prelim Actual 58.8 (Forecast 53.6, Previous 52.9)",
+    "link": "https://www.financialjuice.com/News/9880318/University-Michigan-Expectations-Prelim-Actual-588-Forecast-536-Previous-529.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 15:00:02 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미시간 대학교 기대치·예비치·실적 58.8 (예측치 53.6, 전월치 52.9)"
+  },
+  {
+    "guid": "9880317",
+    "title": "FinancialJuice: University Michigan Sentiment Prelim Actual 55.7 (Forecast 53.2, Previous 51.5)",
+    "link": "https://www.financialjuice.com/News/9880317/University-Michigan-Sentiment-Prelim-Actual-557-Forecast-532-Previous-515.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 15:00:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미시간대 소비자 심리지수 잠정치 55.7 (예상치 53.2, 전월치 51.5)"
+  },
+  {
+    "guid": "9880316",
+    "title": "FinancialJuice: University Michigan 5 Yr Inflation Prelim Actual 3.2% (Forecast 3.3%, Previous 3.3%)",
+    "link": "https://www.financialjuice.com/News/9880316/University-Michigan-5-Yr-Inflation-Prelim-Actual-32-Forecast-33-Previous-33.aspx?xy=rss",
+    "pubDate": "Fri, 04 Dec 2026 15:00:00 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 미시간대 5년물 인플레이션 잠정치 3.2% (예상치 3.3%, 전월치 3.3%)"
+  },
+  {
     "guid": "9880315",
     "title": "FinancialJuice: UBS FX Forecasts - FJElite",
     "link": "https://www.financialjuice.com/News/9880315/UBS-FX-Forecasts---FJElite.aspx?xy=rss",
