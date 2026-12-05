@@ -1,5 +1,69 @@
 [
   {
+    "guid": "9881606",
+    "title": "FinancialJuice: Anthropic: limited access to findings, enhanced security for top models, withholding methods and precise discovery dates",
+    "link": "https://www.financialjuice.com/News/9881606/Anthropic-limited-access-to-findings-enhanced-security-for-top-models-withholding-methods-and-precise-discovery-dates.aspx?xy=rss",
+    "pubDate": "Sat, 05 Dec 2026 17:27:28 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: Anthropic: 연구 결과에 대한 접근 제한, 최상위 모델의 보안 강화, 방법론 및 정확한 공개 일정은 비공개"
+  },
+  {
+    "guid": "9881605",
+    "title": "FinancialJuice: Anthropic: Both companies are enhancing safeguards around commercial and internal models to stop them from aiding development of new attacks on widely used cryptography",
+    "link": "https://www.financialjuice.com/News/9881605/Anthropic-Both-companies-are-enhancing-safeguards-around-commercial-and-internal-models-to-stop-them-from-aiding-development-of-new-attacks-on-widely-used-cryptography.aspx?xy=rss",
+    "pubDate": "Sat, 05 Dec 2026 17:26:46 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: Anthropic: 두 회사 모두 널리 사용되는 암호화 기술에 대한 새로운 공격 수단의 개발을 돕지 못하도록 상업용 및 내부 모델에 대한 보안 조치를 강화하고 있다."
+  },
+  {
+    "guid": "9881604",
+    "title": "FinancialJuice: Anthropic and OpenAI accelerate migration of own systems to first half of 2027",
+    "link": "https://www.financialjuice.com/News/9881604/Anthropic-and-OpenAI-accelerate-migration-of-own-systems-to-first-half-of-2027.aspx?xy=rss",
+    "pubDate": "Sat, 05 Dec 2026 17:25:57 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 앤트로픽과 오픈AI, 자사 시스템 이전 일정을 2027년 상반기로 앞당겨"
+  },
+  {
+    "guid": "9881603",
+    "title": "FinancialJuice: Anthropic: promptly notified US government of these vulnerabilities, collaborating closely with them",
+    "link": "https://www.financialjuice.com/News/9881603/Anthropic-promptly-notified-US-government-of-these-vulnerabilities-collaborating-closely-with-them.aspx?xy=rss",
+    "pubDate": "Sat, 05 Dec 2026 17:24:15 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 앤트로픽(Anthropic): 이러한 취약점을 미국 정부에 즉시 통보하고, 정부와 긴밀히 협력하고 있다"
+  },
+  {
+    "guid": "9881602",
+    "title": "FinancialJuice: Anthropic: strongly back accelerating the shift to post-quantum cryptography",
+    "link": "https://www.financialjuice.com/News/9881602/Anthropic-strongly-back-accelerating-the-shift-to-post-quantum-cryptography.aspx?xy=rss",
+    "pubDate": "Sat, 05 Dec 2026 17:24:15 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 앤트로픽(Anthropic), 양자 암호학 이후 기술로의 전환 가속화를 강력히 지지"
+  },
+  {
+    "guid": "9881601",
+    "title": "FinancialJuice: Anthropic: promptly notified US government of these vulnerabilities",
+    "link": "https://www.financialjuice.com/News/9881601/Anthropic-promptly-notified-US-government-of-these-vulnerabilities.aspx?xy=rss",
+    "pubDate": "Sat, 05 Dec 2026 17:23:48 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 앤트로픽, 해당 취약점에 대해 미국 정부에 즉시 통보했다"
+  },
+  {
+    "guid": "9881600",
+    "title": "FinancialJuice: Anthropic: recent tests on unreleased models reveal vulnerabilities in internet cryptography, researchers at Anthropic and OpenAI say",
+    "link": "https://www.financialjuice.com/News/9881600/Anthropic-recent-tests-on-unreleased-models-reveal-vulnerabilities-in-internet-cryptography-researchers-at-Anthropic-and-OpenAI-say.aspx?xy=rss",
+    "pubDate": "Sat, 05 Dec 2026 17:23:19 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 앤트로픽(Anthropic): 앤트로픽과 오픈AI(OpenAI) 연구진에 따르면, 아직 공개되지 않은 모델에 대한 최근 테스트 결과 인터넷 암호화 기술에 취약점이 드러났다."
+  },
+  {
+    "guid": "9881599",
+    "title": "FinancialJuice: Anthropic, OpenAI issue joint statement on recent progress in cryptography",
+    "link": "https://www.financialjuice.com/News/9881599/Anthropic-OpenAI-issue-joint-statement-on-recent-progress-in-cryptography.aspx?xy=rss",
+    "pubDate": "Sat, 05 Dec 2026 17:22:28 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 앤트로픽(Anthropic)과 오픈AI(OpenAI), 암호학 분야의 최근 진전에 관한 공동 성명 발표"
+  },
+  {
     "guid": "9881569",
     "title": "FinancialJuice: Musk: SpaceX sees GPU rental prices rise sharply for large high-quality networked blocks",
     "link": "https://www.financialjuice.com/News/9881569/Musk-SpaceX-sees-GPU-rental-prices-rise-sharply-for-large-high-quality-networked-blocks.aspx?xy=rss",
