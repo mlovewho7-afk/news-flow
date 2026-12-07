@@ -1,5 +1,53 @@
 [
   {
+    "guid": "9882505",
+    "title": "FinancialJuice: US Index Futures Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9882505/US-Index-Futures-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Mon, 07 Dec 2026 06:31:46 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 지수 선물의 내재 변동성"
+  },
+  {
+    "guid": "9882504",
+    "title": "FinancialJuice: Top S&P 500 Stock Names Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9882504/Top-SP-500-Stock-Names-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Mon, 07 Dec 2026 06:31:25 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: S&P 500 지수 구성 종목별 내재 변동성"
+  },
+  {
+    "guid": "9882503",
+    "title": "FinancialJuice: 120-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9882503/120-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Mon, 07 Dec 2026 06:30:44 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 120일 상관관계 행렬"
+  },
+  {
+    "guid": "9882498",
+    "title": "FinancialJuice: 90-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9882498/90-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Mon, 07 Dec 2026 06:30:20 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 90일 상관관계 행렬"
+  },
+  {
+    "guid": "9882497",
+    "title": "FinancialJuice: 60-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9882497/60-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Mon, 07 Dec 2026 06:29:54 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 60일 상관관계 행렬"
+  },
+  {
+    "guid": "9882496",
+    "title": "FinancialJuice: 30-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9882496/30-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Mon, 07 Dec 2026 06:29:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 30일 상관관계 행렬"
+  },
+  {
     "guid": "9882483",
     "title": "FinancialJuice: Japanese Leading Indicator Change Actual 0.4 (Forecast -, Previous -1.5)",
     "link": "https://www.financialjuice.com/News/9882483/Japanese-Leading-Indicator-Change-Actual-04-Forecast---Previous--15.aspx?xy=rss",
