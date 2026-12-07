@@ -1,5 +1,61 @@
 [
   {
+    "guid": "9883314",
+    "title": "FinancialJuice: US 6-Month Bill Auction",
+    "link": "https://www.financialjuice.com/News/9883314/US-6-Month-Bill-Auction.aspx?xy=rss",
+    "pubDate": "Mon, 07 Dec 2026 16:34:09 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 6개월 만기 국채 입찰"
+  },
+  {
+    "guid": "9883313",
+    "title": "FinancialJuice: ECB's Boone: No ECB official can take instructions from a government",
+    "link": "https://www.financialjuice.com/News/9883313/ECBs-Boone-No-ECB-official-can-take-instructions-from-a-government.aspx?xy=rss",
+    "pubDate": "Mon, 07 Dec 2026 16:33:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: ECB의 분: 어떤 ECB 관계자도 정부로부터 지시를 받을 수 없다"
+  },
+  {
+    "guid": "9883312",
+    "title": "FinancialJuice: US 3-Month Bill Auction",
+    "link": "https://www.financialjuice.com/News/9883312/US-3-Month-Bill-Auction.aspx?xy=rss",
+    "pubDate": "Mon, 07 Dec 2026 16:33:19 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 3개월 만기 국채 입찰"
+  },
+  {
+    "guid": "9883294",
+    "title": "FinancialJuice: US 3-Month Awarded High Actual 87.670% (Forecast -, Previous 13.500%)",
+    "link": "https://www.financialjuice.com/News/9883294/US-3-Month-Awarded-High-Actual-87670-Forecast---Previous-13500.aspx?xy=rss",
+    "pubDate": "Mon, 07 Dec 2026 16:32:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 3개월물 실수치 87.670% 기록 (예상 -, 전월 13.500%)"
+  },
+  {
+    "guid": "9883293",
+    "title": "FinancialJuice: US 6-Month Awarded High Actual 29.270% (Forecast -, Previous 67.430%)",
+    "link": "https://www.financialjuice.com/News/9883293/US-6-Month-Awarded-High-Actual-29270-Forecast---Previous-67430.aspx?xy=rss",
+    "pubDate": "Mon, 07 Dec 2026 16:32:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 6개월물 수익률, 29.270%로 사상 최고치 기록 (예상 -, 이전 67.430%)"
+  },
+  {
+    "guid": "9883295",
+    "title": "FinancialJuice: US 6-Month Bill Bid-to-Cover Actual 2.830 (Forecast -, Previous 2.970)",
+    "link": "https://www.financialjuice.com/News/9883295/US-6-Month-Bill-Bid-to-Cover-Actual-2830-Forecast---Previous-2970.aspx?xy=rss",
+    "pubDate": "Mon, 07 Dec 2026 16:32:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 6개월물 국채 입찰 경쟁률 실제 2.830 (예상 -, 이전 2.970)"
+  },
+  {
+    "guid": "9883292",
+    "title": "FinancialJuice: US 6-Month Bill High Yield Actual 4.390% (Forecast -, Previous 4.370%)",
+    "link": "https://www.financialjuice.com/News/9883292/US-6-Month-Bill-High-Yield-Actual-4390-Forecast---Previous-4370.aspx?xy=rss",
+    "pubDate": "Mon, 07 Dec 2026 16:32:42 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 미국 6개월물 국채 고수익률, 실제 4.390% (예상 -, 이전 4.370%)"
+  },
+  {
     "guid": "9883291",
     "title": "FinancialJuice: US 3-Month Bill High Yield Actual 4.255% (Forecast -, Previous 4.220%)",
     "link": "https://www.financialjuice.com/News/9883291/US-3-Month-Bill-High-Yield-Actual-4255-Forecast---Previous-4220.aspx?xy=rss",
