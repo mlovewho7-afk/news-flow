@@ -1,5 +1,77 @@
 [
   {
+    "guid": "9884411",
+    "title": "FinancialJuice: Fed Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9884411/Fed-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:25:05 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준 금리 결정 확률"
+  },
+  {
+    "guid": "9884410",
+    "title": "FinancialJuice: Commodities Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9884410/Commodities-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:23:32 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 원자재 내재 변동성"
+  },
+  {
+    "guid": "9884409",
+    "title": "FinancialJuice: FX Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9884409/FX-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:23:15 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 외환 시장 내재 변동성"
+  },
+  {
+    "guid": "9884408",
+    "title": "FinancialJuice: US Index Futures Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9884408/US-Index-Futures-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:22:55 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 지수 선물의 내재 변동성"
+  },
+  {
+    "guid": "9884407",
+    "title": "FinancialJuice: Top S&P 500 Stock Names Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9884407/Top-SP-500-Stock-Names-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:22:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: S&P 500 지수 구성 종목별 내재 변동성"
+  },
+  {
+    "guid": "9884406",
+    "title": "FinancialJuice: 120-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9884406/120-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:21:45 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 120일 상관관계 행렬"
+  },
+  {
+    "guid": "9884405",
+    "title": "FinancialJuice: 90-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9884405/90-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:21:21 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 90일 상관관계 행렬"
+  },
+  {
+    "guid": "9884404",
+    "title": "FinancialJuice: 60-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9884404/60-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:20:47 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 60일 상관관계 행렬"
+  },
+  {
+    "guid": "9884403",
+    "title": "FinancialJuice: 30-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9884403/30-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:20:21 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 30일 상관관계 행렬"
+  },
+  {
     "guid": "9884391",
     "title": "FinancialJuice: Dutch CPI YoY Actual 3.4% (Forecast 3.4%, Previous 3.7%)",
     "link": "https://www.financialjuice.com/News/9884391/Dutch-CPI-YoY-Actual-34-Forecast-34-Previous-37.aspx?xy=rss",
