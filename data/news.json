@@ -1,5 +1,61 @@
 [
   {
+    "guid": "9884418",
+    "title": "FinancialJuice: SNB Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9884418/SNB-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:27:37 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 스위스 국립은행(SNB) 금리 결정 확률"
+  },
+  {
+    "guid": "9884417",
+    "title": "FinancialJuice: RBNZ Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9884417/RBNZ-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:27:23 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 뉴질랜드 중앙은행(RBNZ) 금리 결정 확률"
+  },
+  {
+    "guid": "9884416",
+    "title": "FinancialJuice: RBA Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9884416/RBA-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:27:00 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 호주중앙은행(RBA) 금리 결정 확률"
+  },
+  {
+    "guid": "9884415",
+    "title": "FinancialJuice: BoJ Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9884415/BoJ-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:26:38 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행 금리 결정 확률"
+  },
+  {
+    "guid": "9884414",
+    "title": "FinancialJuice: BoC Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9884414/BoC-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:26:19 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 캐나다 중앙은행(BoC) 금리 결정 확률"
+  },
+  {
+    "guid": "9884413",
+    "title": "FinancialJuice: BoE Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9884413/BoE-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:25:48 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 영국 중앙은행(BoE) 금리 결정 확률"
+  },
+  {
+    "guid": "9884412",
+    "title": "FinancialJuice: ECB Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9884412/ECB-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Tue, 08 Dec 2026 06:25:26 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB 금리 결정 확률"
+  },
+  {
     "guid": "9884411",
     "title": "FinancialJuice: Fed Interest Rate Probabilities",
     "link": "https://www.financialjuice.com/News/9884411/Fed-Interest-Rate-Probabilities.aspx?xy=rss",
