@@ -1,5 +1,109 @@
 [
   {
+    "guid": "9886235",
+    "title": "FinancialJuice: SNB Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9886235/SNB-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Wed, 09 Dec 2026 06:27:14 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 스위스 국립은행(SNB) 금리 결정 확률"
+  },
+  {
+    "guid": "9886234",
+    "title": "FinancialJuice: RBNZ Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9886234/RBNZ-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Wed, 09 Dec 2026 06:26:52 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 뉴질랜드 중앙은행(RBNZ) 금리 결정 확률"
+  },
+  {
+    "guid": "9886233",
+    "title": "FinancialJuice: RBA Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9886233/RBA-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Wed, 09 Dec 2026 06:26:31 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 호주중앙은행(RBA) 금리 결정 확률"
+  },
+  {
+    "guid": "9886232",
+    "title": "FinancialJuice: BoJ Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9886232/BoJ-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Wed, 09 Dec 2026 06:26:12 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행 금리 결정 확률"
+  },
+  {
+    "guid": "9886231",
+    "title": "FinancialJuice: BoC Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9886231/BoC-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Wed, 09 Dec 2026 06:25:57 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 캐나다 중앙은행(BoC) 금리 결정 확률"
+  },
+  {
+    "guid": "9886230",
+    "title": "FinancialJuice: BoJ Gov Ueda: Raising rates will contribute to stably achieving 2% inflation",
+    "link": "https://www.financialjuice.com/News/9886230/BoJ-Gov-Ueda-Raising-rates-will-contribute-to-stably-achieving-2-inflation.aspx?xy=rss",
+    "pubDate": "Wed, 09 Dec 2026 06:25:49 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 금리 인상은 2% 인플레이션 목표를 안정적으로 달성하는 데 기여할 것"
+  },
+  {
+    "guid": "9886229",
+    "title": "FinancialJuice: BoE Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9886229/BoE-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Wed, 09 Dec 2026 06:25:32 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 영국 중앙은행(BoE) 금리 결정 확률"
+  },
+  {
+    "guid": "9886228",
+    "title": "FinancialJuice: ECB Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9886228/ECB-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Wed, 09 Dec 2026 06:25:09 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB 금리 결정 확률"
+  },
+  {
+    "guid": "9886227",
+    "title": "FinancialJuice: Fed Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9886227/Fed-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Wed, 09 Dec 2026 06:24:49 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준 금리 결정 확률"
+  },
+  {
+    "guid": "9886226",
+    "title": "FinancialJuice: BoJ Gov Ueda: Japan needs to boost supply capacity to achieve sustained growth",
+    "link": "https://www.financialjuice.com/News/9886226/BoJ-Gov-Ueda-Japan-needs-to-boost-supply-capacity-to-achieve-sustained-growth.aspx?xy=rss",
+    "pubDate": "Wed, 09 Dec 2026 06:24:28 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재 “일본은 지속 가능한 성장을 이루기 위해 공급 역량을 강화해야 한다”"
+  },
+  {
+    "guid": "9886225",
+    "title": "FinancialJuice: Commodities Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9886225/Commodities-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Wed, 09 Dec 2026 06:24:09 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 원자재 내재 변동성"
+  },
+  {
+    "guid": "9886224",
+    "title": "FinancialJuice: FX Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9886224/FX-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Wed, 09 Dec 2026 06:23:53 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 외환 시장 내재 변동성"
+  },
+  {
+    "guid": "9886223",
+    "title": "FinancialJuice: US Index Futures Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9886223/US-Index-Futures-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Wed, 09 Dec 2026 06:23:38 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 지수 선물의 내재 변동성"
+  },
+  {
     "guid": "9886222",
     "title": "FinancialJuice: Top S&P 500 Stock Names Implied Volatility",
     "link": "https://www.financialjuice.com/News/9886222/Top-SP-500-Stock-Names-Implied-Volatility.aspx?xy=rss",
