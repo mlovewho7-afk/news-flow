@@ -1,5 +1,805 @@
 [
   {
+    "guid": "9891396",
+    "title": "FinancialJuice: Saudi-led coalition: intercepted and destroyed two drones launched by Yemen's Houthis towards Riyadh, western regions",
+    "link": "https://www.financialjuice.com/News/9891396/Saudi-led-coalition-intercepted-and-destroyed-two-drones-launched-by-Yemens-Houthis-towards-Riyadh-western-regions.aspx?xy=rss",
+    "pubDate": "Sat, 12 Dec 2026 03:00:54 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 사우디 주도 연합군: 예멘 후티 반군이 리야드와 서부 지역을 향해 발사한 드론 2대를 요격해 격추했다"
+  },
+  {
+    "guid": "9891261",
+    "title": "FinancialJuice: US Senate approves bill to finance government through March 19, avoiding shutdown, sends to Trump to sign into law",
+    "link": "https://www.financialjuice.com/News/9891261/US-Senate-approves-bill-to-finance-government-through-March-19-avoiding-shutdown-sends-to-Trump-to-sign-into-law.aspx?xy=rss",
+    "pubDate": "Sat, 12 Dec 2026 01:56:13 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 상원이 3월 19일까지 정부 운영 자금을 지원하는 법안을 승인해 정부 셧다운을 피했으며, 이 법안을 트럼프 대통령에게 보내 서명을 통해 법으로 제정할 예정이다."
+  },
+  {
+    "guid": "9891260",
+    "title": "FinancialJuice: US legislation to avoid government shutdown Saturday secures enough Senate votes for passage; voting continues",
+    "link": "https://www.financialjuice.com/News/9891260/US-legislation-to-avoid-government-shutdown-Saturday-secures-enough-Senate-votes-for-passage-voting-continues.aspx?xy=rss",
+    "pubDate": "Sat, 12 Dec 2026 01:49:22 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 토요일 정부 셧다운을 막기 위한 미국 법안이 상원에서 통과에 필요한 표를 확보했으며, 표결은 계속되고 있다"
+  },
+  {
+    "guid": "9891221",
+    "title": "FinancialJuice: IMF: Pakistan allowed to draw around $1 billion and $205 million",
+    "link": "https://www.financialjuice.com/News/9891221/IMF-Pakistan-allowed-to-draw-around-1-billion-and-205-million.aspx?xy=rss",
+    "pubDate": "Sat, 12 Dec 2026 00:51:43 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: IMF, 파키스탄에 약 10억 달러와 2억 500만 달러 인출 허용"
+  },
+  {
+    "guid": "9891220",
+    "title": "FinancialJuice: IMF: executive board completes 2026 Article IV consultation with Pakistan",
+    "link": "https://www.financialjuice.com/News/9891220/IMF-executive-board-completes-2026-Article-IV-consultation-with-Pakistan.aspx?xy=rss",
+    "pubDate": "Sat, 12 Dec 2026 00:51:17 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: IMF, 집행이사회가 파키스탄과의 2026년 제4조 협의 완료"
+  },
+  {
+    "guid": "9891209",
+    "title": "FinancialJuice: US judge halts Trump administration rule ending housing aid for families with mixed immigration status",
+    "link": "https://www.financialjuice.com/News/9891209/US-judge-halts-Trump-administration-rule-ending-housing-aid-for-families-with-mixed-immigration-status.aspx?xy=rss",
+    "pubDate": "Sat, 12 Dec 2026 00:37:02 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 판사, 이민 신분이 서로 다른 가족에 대한 주택 지원 중단 규정을 중단시켰다"
+  },
+  {
+    "guid": "9891208",
+    "title": "FinancialJuice: OpenAI won't disclose hardware device in 2026 as planned: Fortune",
+    "link": "https://www.financialjuice.com/News/9891208/OpenAI-wont-disclose-hardware-device-in-2026-as-planned-Fortune.aspx?xy=rss",
+    "pubDate": "Sat, 12 Dec 2026 00:31:52 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI, 2026년 예정대로 하드웨어 기기 공개하지 않을 전망: Fortune"
+  },
+  {
+    "guid": "9891207",
+    "title": "FinancialJuice: UKMTO: all crew reported safe and accounted for, no environmental impact reported",
+    "link": "https://www.financialjuice.com/News/9891207/UKMTO-all-crew-reported-safe-and-accounted-for-no-environmental-impact-reported.aspx?xy=rss",
+    "pubDate": "Sat, 12 Dec 2026 00:26:52 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: UKMTO: 모든 선원이 무사히 확인되었으며, 환경에 미치는 영향은 보고되지 않았습니다."
+  },
+  {
+    "guid": "9891206",
+    "title": "FinancialJuice: Ukmto: tanker hit on port side by unidentified projectile while leaving Strait of Hormuz",
+    "link": "https://www.financialjuice.com/News/9891206/Ukmto-tanker-hit-on-port-side-by-unidentified-projectile-while-leaving-Strait-of-Hormuz.aspx?xy=rss",
+    "pubDate": "Sat, 12 Dec 2026 00:26:31 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: Ukmto: 유조선이 호르무즈 해협을 빠져나오던 중 신원 미상의 발사체에 좌현을 맞았다"
+  },
+  {
+    "guid": "9891205",
+    "title": "FinancialJuice: UKMTO: received delayed report of incident 15nm northeast of Khasab, Oman",
+    "link": "https://www.financialjuice.com/News/9891205/UKMTO-received-delayed-report-of-incident-15nm-northeast-of-Khasab-Oman.aspx?xy=rss",
+    "pubDate": "Sat, 12 Dec 2026 00:26:14 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: UKMTO, 오만 카사브 북동쪽 15해리 해상에서 발생한 사건에 대한 보고를 늦게 접수했다"
+  },
+  {
+    "guid": "9891191",
+    "title": "FinancialJuice: OpenAI trails Q4 business product revenue goal by 42% - WSJ",
+    "link": "https://www.financialjuice.com/News/9891191/OpenAI-trails-Q4-business-product-revenue-goal-by-42---WSJ.aspx?xy=rss",
+    "pubDate": "Sat, 12 Dec 2026 00:10:56 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI, 4분기 기업용 제품 매출 목표치보다 42% 미달 - WSJ"
+  },
+  {
+    "guid": "9891151",
+    "title": "FinancialJuice: IMF: arrangement permits Egypt authorities to access roughly $2.3 billion",
+    "link": "https://www.financialjuice.com/News/9891151/IMF-arrangement-permits-Egypt-authorities-to-access-roughly-23-billion.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 23:05:40 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: IMF, 이집트 당국이 약 23억 달러를 조달할 수 있도록 하는 협정 체결"
+  },
+  {
+    "guid": "9891150",
+    "title": "FinancialJuice: IMF: board finalizes select evaluations for Egypt",
+    "link": "https://www.financialjuice.com/News/9891150/IMF-board-finalizes-select-evaluations-for-Egypt.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 23:04:51 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: IMF, 이사회가 이집트에 대한 일부 평가를 최종 확정"
+  },
+  {
+    "guid": "9891109",
+    "title": "FinancialJuice: US Commerce department launches trade probe into imports of batteries and derivatives",
+    "link": "https://www.financialjuice.com/News/9891109/US-Commerce-department-launches-trade-probe-into-imports-of-batteries-and-derivatives.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 22:14:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 상무부, 배터리 및 관련 제품 수입에 대한 무역 조사 착수"
+  },
+  {
+    "guid": "9891108",
+    "title": "FinancialJuice: US commerce secretary launches probe into national security impact of battery imports and derivatives – Federal Register",
+    "link": "https://www.financialjuice.com/News/9891108/US-commerce-secretary-launches-probe-into-national-security-impact-of-battery-imports-and-derivatives--Federal-Register.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 22:07:04 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 상무장관, 배터리 수입 및 파생상품이 국가 안보에 미치는 영향에 대한 조사 착수 – 연방관보"
+  },
+  {
+    "guid": "9891091",
+    "title": "FinancialJuice: Cuba military action plan awaits Rubio and Trump approval - The Atlantic.",
+    "link": "https://www.financialjuice.com/News/9891091/Cuba-military-action-plan-awaits-Rubio-and-Trump-approval---The-Atlantic.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 21:58:26 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 쿠바 군사 작전 계획, 루비오와 트럼프의 승인을 기다리고 있다 - The Atlantic."
+  },
+  {
+    "guid": "9891073",
+    "title": "FinancialJuice: Microsoft released patches for two critical vulnerabilities. $MSFT",
+    "link": "https://www.financialjuice.com/News/9891073/Microsoft-released-patches-for-two-critical-vulnerabilities-MSFT.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 21:43:42 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 마이크로소프트가 두 가지 심각한 취약점에 대한 패치를 공개했습니다. $MSFT"
+  },
+  {
+    "guid": "9891072",
+    "title": "FinancialJuice: White House issues memo on AI, bolstering US cybersecurity.",
+    "link": "https://www.financialjuice.com/News/9891072/White-House-issues-memo-on-AI-bolstering-US-cybersecurity.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 21:42:56 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 백악관, AI 관련 지침 발표… 미국의 사이버 보안 강화."
+  },
+  {
+    "guid": "9891071",
+    "title": "FinancialJuice: Microsoft tracks active exploit of two critical vulnerabilities. $MSFT",
+    "link": "https://www.financialjuice.com/News/9891071/Microsoft-tracks-active-exploit-of-two-critical-vulnerabilities-MSFT.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 21:42:37 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 마이크로소프트, 두 가지 중대한 취약점에 대한 활발한 악용 사례 추적 중. $MSFT"
+  },
+  {
+    "guid": "9891070",
+    "title": "FinancialJuice: Week Ahead: 3 Interest Rates, 2 AI Earnings, and 1 G20 Meeting - FJElite",
+    "link": "https://www.financialjuice.com/News/9891070/Week-Ahead-3-Interest-Rates-2-AI-Earnings-and-1-G20-Meeting---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 21:42:03 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 이번 주 전망: 금리 발표 3건, AI 기업 실적 발표 2건, G20 회의 1건 - FJElite"
+  },
+  {
+    "guid": "9891068",
+    "title": "FinancialJuice: Nvidia is giving newer hires extra stock - Business Insider. $NVDA",
+    "link": "https://www.financialjuice.com/News/9891068/Nvidia-is-giving-newer-hires-extra-stock---Business-Insider-NVDA.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 21:35:57 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 엔비디아, 신입 사원들에게 추가 주식 지급 - Business Insider. $NVDA"
+  },
+  {
+    "guid": "9891054",
+    "title": "FinancialJuice: US SEC proposes changes to Biden-era short selling rules that responded to GameStop issue. $GME",
+    "link": "https://www.financialjuice.com/News/9891054/US-SEC-proposes-changes-to-Biden-era-short-selling-rules-that-responded-to-GameStop-issue-GME.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 21:23:26 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 미국 증권거래위원회(SEC), 게임스톱 사태에 대응해 제정된 바이든 행정부 시절 공매도 규정에 대한 개정안을 제안. $GME"
+  },
+  {
+    "guid": "9891053",
+    "title": "FinancialJuice: Fitch Ratings: Neutral 2027 North American corporate outlook amid rising AI and policy uncertainty\n",
+    "link": "https://www.financialjuice.com/News/9891053/Fitch-Ratings-Neutral-2027-North-American-corporate-outlook-amid-rising-AI-and-policy-uncertainty.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 21:21:34 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 피치 레이팅스, AI 확산과 정책 불확실성 고조 속 2027년 북미 기업 전망을 ‘중립’으로 평가\n"
+  },
+  {
+    "guid": "9891035",
+    "title": "FinancialJuice: MOC Imbalance",
+    "link": "https://www.financialjuice.com/News/9891035/MOC-Imbalance.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:50:31 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: MOC 불균형"
+  },
+  {
+    "guid": "9891034",
+    "title": "FinancialJuice: White House Reviewing Plan For AI Safety Institute - Politico",
+    "link": "https://www.financialjuice.com/News/9891034/White-House-Reviewing-Plan-For-AI-Safety-Institute---Politico.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:49:32 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 백악관, AI 안전 연구소 설립 계획 검토 중 - Politico"
+  },
+  {
+    "guid": "9891033",
+    "title": "FinancialJuice: White House weighs new industry-backed AI safety group - Politico",
+    "link": "https://www.financialjuice.com/News/9891033/White-House-weighs-new-industry-backed-AI-safety-group---Politico.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:48:31 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 백악관, 업계가 후원하는 새로운 AI 안전 기구 설립 검토 중 - Politico"
+  },
+  {
+    "guid": "9891030",
+    "title": "FinancialJuice: DXY CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891030/DXY-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:47:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 주간 DXY CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891020",
+    "title": "FinancialJuice: EUR CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891020/EUR-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:47:01 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 12월 8일 주간 유로화 CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891019",
+    "title": "FinancialJuice: AUD CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891019/AUD-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:46:31 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 주간 AUD CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891018",
+    "title": "FinancialJuice: JPY CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891018/JPY-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:46:05 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 12월 8일 주간 엔화 CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891017",
+    "title": "FinancialJuice: GBP CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891017/GBP-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:45:44 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 주간 GBP CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891014",
+    "title": "FinancialJuice: CHF CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891014/CHF-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:45:20 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 주간 CHF CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891013",
+    "title": "FinancialJuice: NZD CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891013/NZD-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:44:55 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 주간 NZD CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891012",
+    "title": "FinancialJuice: CAD CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891012/CAD-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:44:31 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 주간 CAD CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891011",
+    "title": "FinancialJuice: ZN CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891011/ZN-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:44:08 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 주간 ZN CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891010",
+    "title": "FinancialJuice: ZT CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891010/ZT-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:43:43 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 주간 ZT CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891009",
+    "title": "FinancialJuice: VIX CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891009/VIX-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:43:19 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 주간 VIX CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891008",
+    "title": "FinancialJuice: NQ CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891008/NQ-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:42:57 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 주간 NQ CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891007",
+    "title": "FinancialJuice: ES CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891007/ES-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:42:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 주간 ES CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891006",
+    "title": "FinancialJuice: WTI CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891006/WTI-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:42:12 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 주간 WTI CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891005",
+    "title": "FinancialJuice: Copper CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891005/Copper-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:41:40 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 주간 구리 CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891004",
+    "title": "FinancialJuice: Gold CFTC Positions Week of December 8th - FJElite",
+    "link": "https://www.financialjuice.com/News/9891004/Gold-CFTC-Positions-Week-of-December-8th---FJElite.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:41:19 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 주간 금 CFTC 포지션 - FJElite"
+  },
+  {
+    "guid": "9891003",
+    "title": "FinancialJuice: Zelenskiy: Ukraine supports holiday ceasefire proposed by Trump",
+    "link": "https://www.financialjuice.com/News/9891003/Zelenskiy-Ukraine-supports-holiday-ceasefire-proposed-by-Trump.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:33:17 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 젤렌스키 “우크라이나, 트럼프가 제안한 명절 휴전 지지한다”"
+  },
+  {
+    "guid": "9890995",
+    "title": "FinancialJuice: CFTC Positions in the Week Ended December 8th",
+    "link": "https://www.financialjuice.com/News/9890995/CFTC-Positions-in-the-Week-Ended-December-8th.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:30:34 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 8일 종료된 주의 CFTC 포지션 현황"
+  },
+  {
+    "guid": "9890992",
+    "title": "FinancialJuice: Monday FX Options Expiries",
+    "link": "https://www.financialjuice.com/News/9890992/Monday-FX-Options-Expiries.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:21:47 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 월요일 외환 옵션 만기일"
+  },
+  {
+    "guid": "9890975",
+    "title": "FinancialJuice: Fed to buy $10 billion of bills for reserve management.",
+    "link": "https://www.financialjuice.com/News/9890975/Fed-to-buy-10-billion-of-bills-for-reserve-management.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:03:02 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준, 준비금 관리를 위해 100억 달러 규모의 단기 국채 매입 예정."
+  },
+  {
+    "guid": "9890972",
+    "title": "FinancialJuice: New York Fed: Plans $12.4 bln of reinvestment purchases and $10 bln of reserve management purchases between Dec 14 and Jan 14.",
+    "link": "https://www.financialjuice.com/News/9890972/New-York-Fed-Plans-124-bln-of-reinvestment-purchases-and-10-bln-of-reserve-management-purchases-between-Dec-14-and-Jan-14.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:02:53 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 뉴욕 연방준비은행: 12월 14일부터 1월 14일까지 124억 달러 규모의 재투자 매입과 100억 달러 규모의 준비금 관리 매입을 계획하고 있다."
+  },
+  {
+    "guid": "9890966",
+    "title": "FinancialJuice: Fed's Cook: At least two or three more hikes are in order.",
+    "link": "https://www.financialjuice.com/News/9890966/Feds-Cook-At-least-two-or-three-more-hikes-are-in-order.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:02:03 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 쿡: 적어도 두세 차례의 추가 금리 인상이 필요할 전망이다."
+  },
+  {
+    "guid": "9890965",
+    "title": "FinancialJuice: Fed's Cook: Fed rate hikes so far have not been 'enough'.",
+    "link": "https://www.financialjuice.com/News/9890965/Feds-Cook-Fed-rate-hikes-so-far-have-not-been-enough.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 20:01:51 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 쿡, “지금까지의 연준 금리 인상은 ‘충분하지 않았다’.”"
+  },
+  {
+    "guid": "9890958",
+    "title": "FinancialJuice: Fed's Cook: Having regular conversations about AI-related cyber risk.",
+    "link": "https://www.financialjuice.com/News/9890958/Feds-Cook-Having-regular-conversations-about-AI-related-cyber-risk.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:59:07 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 쿡, “AI 관련 사이버 위험에 대해 정기적으로 논의하고 있다.”"
+  },
+  {
+    "guid": "9890955",
+    "title": "FinancialJuice: Fed's Cook: Does not see inflation expectations becoming unanchored in the US so far.",
+    "link": "https://www.financialjuice.com/News/9890955/Feds-Cook-Does-not-see-inflation-expectations-becoming-unanchored-in-the-US-so-far.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:54:48 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 쿡: 현재로서는 미국에서 인플레이션 기대치가 안정성을 잃을 것으로 보지 않는다."
+  },
+  {
+    "guid": "9890954",
+    "title": "FinancialJuice: Fed's Cook: My biggest fear is inflation expectations becoming unanchored\n",
+    "link": "https://www.financialjuice.com/News/9890954/Feds-Cook-My-biggest-fear-is-inflation-expectations-becoming-unanchored.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:54:01 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 쿡 “제 가장 큰 우려는 인플레이션 기대치가 안정성을 잃는 것입니다”\n"
+  },
+  {
+    "guid": "9890953",
+    "title": "FinancialJuice: Brent crude futures settle at $84.77/bbl, down $5.41, 6%.",
+    "link": "https://www.financialjuice.com/News/9890953/Brent-crude-futures-settle-at-8477bbl-down-541-6.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:52:44 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 브렌트 원유 선물 가격이 배럴당 84.77달러로 마감하며, 5.41달러(6%) 하락했다."
+  },
+  {
+    "guid": "9890942",
+    "title": "FinancialJuice: Fed's Cook: Markets are functioning based on a broad range of indicators\n",
+    "link": "https://www.financialjuice.com/News/9890942/Feds-Cook-Markets-are-functioning-based-on-a-broad-range-of-indicators.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:46:00 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 쿡 “시장은 광범위한 지표를 바탕으로 정상적으로 기능하고 있다”\n"
+  },
+  {
+    "guid": "9890941",
+    "title": "FinancialJuice: Fed's Cook: It seems as if the labor market is 'fairly stable'.",
+    "link": "https://www.financialjuice.com/News/9890941/Feds-Cook-It-seems-as-if-the-labor-market-is-fairly-stable.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:43:33 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 쿡: 노동시장이 ‘상당히 안정적’인 것으로 보인다."
+  },
+  {
+    "guid": "9890940",
+    "title": "FinancialJuice: Fed's Cook: Payroll signal has been hard to read, mainly watching the jobless rate right now.",
+    "link": "https://www.financialjuice.com/News/9890940/Feds-Cook-Payroll-signal-has-been-hard-to-read-mainly-watching-the-jobless-rate-right-now.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:43:22 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 쿡: 고용 지표는 해석하기 어려웠으며, 현재는 주로 실업률을 주시하고 있다."
+  },
+  {
+    "guid": "9890939",
+    "title": "FinancialJuice: Fed's Cook: Fed's main focus is on inflation, that drove decision on rates\n",
+    "link": "https://www.financialjuice.com/News/9890939/Feds-Cook-Feds-main-focus-is-on-inflation-that-drove-decision-on-rates.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:41:31 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 쿡, “연준의 주된 초점은 인플레이션에 있으며, 이것이 금리 결정의 근거가 되었다”\n"
+  },
+  {
+    "guid": "9890938",
+    "title": "FinancialJuice: Fed's Cook: Job market is broadly balanced\n",
+    "link": "https://www.financialjuice.com/News/9890938/Feds-Cook-Job-market-is-broadly-balanced.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:41:23 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 쿡 “고용 시장은 전반적으로 균형을 이루고 있다”\n"
+  },
+  {
+    "guid": "9890937",
+    "title": "FinancialJuice: Fed's Cook: Inflation has become more broad-based\n",
+    "link": "https://www.financialjuice.com/News/9890937/Feds-Cook-Inflation-has-become-more-broad-based.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:41:18 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 쿡 “인플레이션이 더욱 광범위해졌다”\n"
+  },
+  {
+    "guid": "9890936",
+    "title": "FinancialJuice: Fed's Waller: US must rely on productivity gains for growth\n",
+    "link": "https://www.financialjuice.com/News/9890936/Feds-Waller-US-must-rely-on-productivity-gains-for-growth.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:41:12 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원 “미국은 성장을 위해 생산성 향상에 의존해야 한다”\n"
+  },
+  {
+    "guid": "9890935",
+    "title": "FinancialJuice: Fed's Cook: Fed has to get inflation under control.",
+    "link": "https://www.financialjuice.com/News/9890935/Feds-Cook-Fed-has-to-get-inflation-under-control.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:40:56 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 쿡, “연준은 인플레이션을 억제해야 한다.”"
+  },
+  {
+    "guid": "9890934",
+    "title": "FinancialJuice: Fed's Waller: Monthly job growth of zero to 50k may be the \"new normal\"\n",
+    "link": "https://www.financialjuice.com/News/9890934/Feds-Waller-Monthly-job-growth-of-zero-to-50k-may-be-the-new-normal.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:39:52 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원, 월간 고용 증가폭 0~5만 명 수준이 “새로운 정상”이 될 수 있다고 밝혀\n"
+  },
+  {
+    "guid": "9890933",
+    "title": "FinancialJuice: Fed's Waller: Concerned there is not enough churn in the labor market, but that is not a problem monetary policy can address.",
+    "link": "https://www.financialjuice.com/News/9890933/Feds-Waller-Concerned-there-is-not-enough-churn-in-the-labor-market-but-that-is-not-a-problem-monetary-policy-can-address.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:39:46 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원: 노동 시장의 유동성이 충분하지 않다는 점에 우려를 표했으나, 이는 통화 정책으로 해결할 수 있는 문제가 아니라고 밝혔다."
+  },
+  {
+    "guid": "9890932",
+    "title": "FinancialJuice: Fed's Waller: Q4 growth may be around 2.5% range\n",
+    "link": "https://www.financialjuice.com/News/9890932/Feds-Waller-Q4-growth-may-be-around-25-range.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:39:02 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원, “4분기 성장률은 2.5% 전후가 될 전망”\n"
+  },
+  {
+    "guid": "9890917",
+    "title": "FinancialJuice: NYMEX Nat Gas Jan. futures settle at $3.9710/MMBTU\n",
+    "link": "https://www.financialjuice.com/News/9890917/NYMEX-Nat-Gas-Jan-futures-settle-at-39710MMBTU.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:32:18 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: NYMEX 천연가스 1월물 선물, MMBTU당 3.9710달러에 마감\n"
+  },
+  {
+    "guid": "9890915",
+    "title": "FinancialJuice: NYMEX diesel Jan. futures settle at $3.2193 a gallon\n",
+    "link": "https://www.financialjuice.com/News/9890915/NYMEX-diesel-Jan-futures-settle-at-32193-a-gallon.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:31:12 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: NYMEX 1월물 디젤 선물, 갤런당 3.2193달러에 마감\n"
+  },
+  {
+    "guid": "9890914",
+    "title": "FinancialJuice: NYMEX gasoline Jan. futures settle at $2.3563 a gallon\n",
+    "link": "https://www.financialjuice.com/News/9890914/NYMEX-gasoline-Jan-futures-settle-at-23563-a-gallon.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:31:06 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: NYMEX 1월 인도분 휘발유 선물, 갤런당 2.3563달러에 마감\n"
+  },
+  {
+    "guid": "9890913",
+    "title": "FinancialJuice: NYMEX WTI crude futures settle at $77.20 a barrel, down $4.71, 5.75%\n",
+    "link": "https://www.financialjuice.com/News/9890913/NYMEX-WTI-crude-futures-settle-at-7720-a-barrel-down-471-575.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:30:58 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: NYMEX WTI 원유 선물 가격이 배럴당 77.20달러로 마감하며, 4.71달러(5.75%) 하락했다.\n"
+  },
+  {
+    "guid": "9890910",
+    "title": "FinancialJuice: Fed's Waller: US households are facing a very high price-to-income ratio when it comes to buying a house; cutting interest rates won't automatically improve affordability\n",
+    "link": "https://www.financialjuice.com/News/9890910/Feds-Waller-US-households-are-facing-a-very-high-price-to-income-ratio-when-it-comes-to-buying-a-house-cutting-interest-rates-wont-automatically-improve-affordability.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:29:49 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원: 미국 가계는 주택 구매와 관련해 매우 높은 가격 대비 소득 비율에 직면해 있으며, 금리 인하만으로는 주택 구입 여력이 자동으로 개선되지는 않을 것이다\n"
+  },
+  {
+    "guid": "9890909",
+    "title": "FinancialJuice: Fed's Waller: On communications, don't see the need to throw out what is a useful tool.",
+    "link": "https://www.financialjuice.com/News/9890909/Feds-Waller-On-communications-dont-see-the-need-to-throw-out-what-is-a-useful-tool.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:27:38 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원: 의사소통과 관련해, 유용한 도구를 버릴 필요는 없다고 본다."
+  },
+  {
+    "guid": "9890908",
+    "title": "FinancialJuice: Fed's Waller: Biggest concern is how regulated banks are exposed to the AI boom and financing\n",
+    "link": "https://www.financialjuice.com/News/9890908/Feds-Waller-Biggest-concern-is-how-regulated-banks-are-exposed-to-the-AI-boom-and-financing.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:26:36 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원 “가장 큰 우려는 규제 대상 은행들이 AI 붐과 자금 조달에 어떻게 노출되어 있는가 하는 점”\n"
+  },
+  {
+    "guid": "9890907",
+    "title": "FinancialJuice: Fed's Waller: If there is a correction in AI through equities or corporate bonds that is fine, and involves losses that are part of capitalism\n",
+    "link": "https://www.financialjuice.com/News/9890907/Feds-Waller-If-there-is-a-correction-in-AI-through-equities-or-corporate-bonds-that-is-fine-and-involves-losses-that-are-part-of-capitalism.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:25:56 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원: 주식이나 회사채를 통해 AI 관련 조정 국면이 온다면 괜찮으며, 이에 따른 손실은 자본주의의 일부다\n"
+  },
+  {
+    "guid": "9890906",
+    "title": "FinancialJuice: Fed's Waller: Interest in CBDCs has waned; many countries are no longer seriously exploring the idea\n",
+    "link": "https://www.financialjuice.com/News/9890906/Feds-Waller-Interest-in-CBDCs-has-waned-many-countries-are-no-longer-seriously-exploring-the-idea.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:23:06 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원 “CBDC에 대한 관심이 사그라들었다; 많은 국가들이 더 이상 이 아이디어를 진지하게 검토하지 않고 있다”\n"
+  },
+  {
+    "guid": "9890905",
+    "title": "FinancialJuice: Fed's Waller: The Fed is 'on it' when it comes to cyber risk.",
+    "link": "https://www.financialjuice.com/News/9890905/Feds-Waller-The-Fed-is-on-it-when-it-comes-to-cyber-risk.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:21:23 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원, “사이버 위험에 대해 연준은 ‘대응 중’이다.”"
+  },
+  {
+    "guid": "9890904",
+    "title": "FinancialJuice: Fed's Waller: CPI report was softer but not where it needs to be\n",
+    "link": "https://www.financialjuice.com/News/9890904/Feds-Waller-CPI-report-was-softer-but-not-where-it-needs-to-be.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:20:17 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원 “CPI 보고서는 예상보다 낮았으나, 목표 수준에는 미치지 못했다”\n"
+  },
+  {
+    "guid": "9890903",
+    "title": "FinancialJuice: Fed's Waller: As long as the Fed is signalling to markets it is leaning towards higher rates, it will have the impact the Fed needs; shows communications helps.",
+    "link": "https://www.financialjuice.com/News/9890903/Feds-Waller-As-long-as-the-Fed-is-signalling-to-markets-it-is-leaning-towards-higher-rates-it-will-have-the-impact-the-Fed-needs-shows-communications-helps.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:20:12 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원: 연준이 시장에 금리 인상 쪽으로 기울고 있다는 신호를 보내는 한, 연준이 원하는 효과를 얻을 수 있을 것이며, 이는 의사소통이 도움이 된다는 점을 보여준다."
+  },
+  {
+    "guid": "9890902",
+    "title": "FinancialJuice: Fed's Waller: The Fed can 'do a few' rate hikes and see if inflation falls; if it does not, the Fed may have to do more.\n",
+    "link": "https://www.financialjuice.com/News/9890902/Feds-Waller-The-Fed-can-do-a-few-rate-hikes-and-see-if-inflation-falls-if-it-does-not-the-Fed-may-have-to-do-more.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:19:29 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원: 연준은 금리를 ‘몇 차례’ 인상해 보고 인플레이션이 떨어지는지 지켜볼 수 있으며, 만약 떨어지지 않는다면 더 강력한 조치를 취해야 할 수도 있다.\n"
+  },
+  {
+    "guid": "9890901",
+    "title": "FinancialJuice: Fed's Waller: Core inflation has not changed much and is still not getting where the Fed needs it to be.\n",
+    "link": "https://www.financialjuice.com/News/9890901/Feds-Waller-Core-inflation-has-not-changed-much-and-is-still-not-getting-where-the-Fed-needs-it-to-be.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:18:56 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원: 핵심 인플레이션은 큰 변동이 없으며, 여전히 연준이 목표로 하는 수준에 도달하지 못하고 있다.\n"
+  },
+  {
+    "guid": "9890896",
+    "title": "FinancialJuice: Fed's Waller: Can't assume more supply shocks won't emerge; 'looking through' individual supply shocks assumes no further shocks will arrive, could put inflation expectations at risk.",
+    "link": "https://www.financialjuice.com/News/9890896/Feds-Waller-Cant-assume-more-supply-shocks-wont-emerge-looking-through-individual-supply-shocks-assumes-no-further-shocks-will-arrive-could-put-inflation-expectations-at-risk.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:16:15 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원: 추가적인 공급 충격이 발생하지 않을 것이라고 가정해서는 안 된다; 개별적인 공급 충격을 ‘무시’하는 것은 향후 추가적인 충격이 없을 것이라는 전제를 바탕으로 한 것이며, 이는 인플레이션 기대치를 위태롭게 할 수 있다."
+  },
+  {
+    "guid": "9890895",
+    "title": "FinancialJuice: Fed's Cook: Markets are more volatile but the financial system 'remains resilient'; resilience tied to strong household and business balance sheets.",
+    "link": "https://www.financialjuice.com/News/9890895/Feds-Cook-Markets-are-more-volatile-but-the-financial-system-remains-resilient-resilience-tied-to-strong-household-and-business-balance-sheets.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:15:45 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연방준비제도(Fed)의 쿡: 시장 변동성은 커졌지만 금융 시스템은 ‘여전히 탄력적’이며, 이러한 탄력성은 가계와 기업의 견실한 재무 구조에 기인한다."
+  },
+  {
+    "guid": "9890894",
+    "title": "FinancialJuice: Fed's Cook does not comment on monetary policy outlook\n",
+    "link": "https://www.financialjuice.com/News/9890894/Feds-Cook-does-not-comment-on-monetary-policy-outlook.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:15:31 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 쿡, 통화정책 전망에 대해 언급하지 않아\n"
+  },
+  {
+    "guid": "9890892",
+    "title": "FinancialJuice: Fed's Cook: AI stability considerations include buildout, cyber risks.",
+    "link": "https://www.financialjuice.com/News/9890892/Feds-Cook-AI-stability-considerations-include-buildout-cyber-risks.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:15:23 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 쿡, “AI 안정성 고려 사항에는 인프라 구축 및 사이버 위험 등이 포함된다.”"
+  },
+  {
+    "guid": "9890891",
+    "title": "FinancialJuice: Fed's Waller: Need to see inflation declines sticking before cuts.",
+    "link": "https://www.financialjuice.com/News/9890891/Feds-Waller-Need-to-see-inflation-declines-sticking-before-cuts.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:14:43 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원: 금리 인하를 단행하기 전에는 인플레이션 하락세가 지속되는지 확인해야 한다."
+  },
+  {
+    "guid": "9890890",
+    "title": "FinancialJuice: Fed's Waller: Fed has been waiting for several years for price shocks to subside; that could still happen but Fed needs to make sure it would stick\n",
+    "link": "https://www.financialjuice.com/News/9890890/Feds-Waller-Fed-has-been-waiting-for-several-years-for-price-shocks-to-subside-that-could-still-happen-but-Fed-needs-to-make-sure-it-would-stick.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:13:39 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원: 연준은 수년 동안 물가 충격이 가라앉기를 기다려 왔으며, 여전히 그럴 가능성은 있지만 연준은 그 효과가 지속될지 확인해야 한다\n"
+  },
+  {
+    "guid": "9890889",
+    "title": "FinancialJuice: Fed's Waller: I won't say whether I expect two or three hikes in 2027.",
+    "link": "https://www.financialjuice.com/News/9890889/Feds-Waller-I-wont-say-whether-I-expect-two-or-three-hikes-in-2027.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:13:20 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원: “2027년에 금리 인상이 두 번일지 세 번일지에 대해서는 언급하지 않겠다.”"
+  },
+  {
+    "guid": "9890888",
+    "title": "FinancialJuice: Fed's Waller: A quarter point in December and a quarter point in January was equivalent to a larger hike in December.",
+    "link": "https://www.financialjuice.com/News/9890888/Feds-Waller-A-quarter-point-in-December-and-a-quarter-point-in-January-was-equivalent-to-a-larger-hike-in-December.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:13:03 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원: 12월에 0.25%포인트, 1월에 0.25%포인트 인상하는 것은 12월에 더 큰 폭으로 인상하는 것과 마찬가지였다."
+  },
+  {
+    "guid": "9890887",
+    "title": "FinancialJuice: Fed's Waller: I supported a 25 bps hike without dissent because the dot plot showed an appropriately hawkish signal.",
+    "link": "https://www.financialjuice.com/News/9890887/Feds-Waller-I-supported-a-25-bps-hike-without-dissent-because-the-dot-plot-showed-an-appropriately-hawkish-signal.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:12:14 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 월러 위원: “닷 플롯이 적절히 매파적인 신호를 보여주었기 때문에, 나는 반대 없이 25bp 금리 인상을 지지했다.”"
+  },
+  {
+    "guid": "9890886",
+    "title": "FinancialJuice: US: Implementing licensing requirement on certain critical quantum and semiconductor commodities, software and technologies essential to US national security - Federal Register.",
+    "link": "https://www.financialjuice.com/News/9890886/US-Implementing-licensing-requirement-on-certain-critical-quantum-and-semiconductor-commodities-software-and-technologies-essential-to-US-national-security---Federal-Register.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:03:20 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국: 미국 국가 안보에 필수적인 특정 핵심 양자 및 반도체 상품, 소프트웨어 및 기술에 대한 라이선스 요건 시행 - 연방관보."
+  },
+  {
+    "guid": "9890870",
+    "title": "FinancialJuice: OpenAI debuts new Astra AI model after backlash to prior update; GPT-6.3 Astra rolling out in API starting today, prices per mln tokens unchanged from GPT-6.2 Astra",
+    "link": "https://www.financialjuice.com/News/9890870/OpenAI-debuts-new-Astra-AI-model-after-backlash-to-prior-update-GPT-63-Astra-rolling-out-in-API-starting-today-prices-per-mln-tokens-unchanged-from-GPT-62-Astra.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:01:09 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI, 이전 업데이트에 대한 비판 여론 속에 새로운 Astra AI 모델 공개; GPT-6.3 Astra, 오늘부터 API를 통해 제공 시작, 100만 토큰당 가격은 GPT-6.2 Astra와 동일"
+  },
+  {
+    "guid": "9890868",
+    "title": "FinancialJuice: OpenAI debuts new Astra AI model after backlash to prior update",
+    "link": "https://www.financialjuice.com/News/9890868/OpenAI-debuts-new-Astra-AI-model-after-backlash-to-prior-update.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 19:00:21 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI, 이전 업데이트에 대한 비판 여론 속에 새로운 ‘아스트라(Astra)’ AI 모델 공개"
+  },
+  {
+    "guid": "9890866",
+    "title": "FinancialJuice: WATCH LIVE: Fed's Waller Speaks 2 PM ET",
+    "link": "https://www.financialjuice.com/News/9890866/WATCH-LIVE-Feds-Waller-Speaks-2-PM-ET.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 18:51:46 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 생중계 시청: 연준 월러 위원 연설, 동부 표준시 오후 2시"
+  },
+  {
+    "guid": "9890852",
+    "title": "FinancialJuice: Senator seeks Nvidia answer on preservation hold by Dec. 18. $NVDA",
+    "link": "https://www.financialjuice.com/News/9890852/Senator-seeks-Nvidia-answer-on-preservation-hold-by-Dec-18-NVDA.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 18:42:47 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 상원의원, 12월 18일까지 엔비디아에 보존 보류 조치에 대한 답변 요구. $NVDA"
+  },
+  {
+    "guid": "9890851",
+    "title": "FinancialJuice: Fitch Ratings: Global oil & gas prices will ease but support solid credit profiles",
+    "link": "https://www.financialjuice.com/News/9890851/Fitch-Ratings-Global-oil--gas-prices-will-ease-but-support-solid-credit-profiles.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 18:37:29 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 피치 레이팅스: 전 세계 석유·가스 가격은 하락하겠지만, 견고한 신용 등급은 유지될 전망"
+  },
+  {
+    "guid": "9890845",
+    "title": "FinancialJuice: US Energy Secretary Wright: The US asked for more ships in meeting with oil traders.",
+    "link": "https://www.financialjuice.com/News/9890845/US-Energy-Secretary-Wright-The-US-asked-for-more-ships-in-meeting-with-oil-traders.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 18:27:24 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 라이트 미국 에너지부 장관: 미국은 석유 거래업체들과의 회의에서 함정 증파를 요청했다."
+  },
+  {
+    "guid": "9890844",
+    "title": "FinancialJuice: US Energy Secretary Wright: US wants more oil tankers in the Strait of Hormuz.",
+    "link": "https://www.financialjuice.com/News/9890844/US-Energy-Secretary-Wright-US-wants-more-oil-tankers-in-the-Strait-of-Hormuz.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 18:25:47 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 라이트 미국 에너지부 장관: 미국은 호르무즈 해협에 유조선이 더 많이 투입되기를 원한다."
+  },
+  {
+    "guid": "9890843",
+    "title": "FinancialJuice: US Energy Secretary Wright: There is 'room' for US fuel prices to decrease further",
+    "link": "https://www.financialjuice.com/News/9890843/US-Energy-Secretary-Wright-There-is-room-for-US-fuel-prices-to-decrease-further.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 18:25:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 라이트 미국 에너지부 장관, “미국 유가가 더 하락할 ‘여지’가 있다”"
+  },
+  {
+    "guid": "9890841",
+    "title": "FinancialJuice: US Energy Secretary Wright: Mines are not a 'zero' issue in the Strait of Hormuz",
+    "link": "https://www.financialjuice.com/News/9890841/US-Energy-Secretary-Wright-Mines-are-not-a-zero-issue-in-the-Strait-of-Hormuz.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 18:23:15 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 라이트 미국 에너지부 장관: 호르무즈 해협에서 지뢰 문제는 ‘전혀 없는’ 문제가 아니다"
+  },
+  {
+    "guid": "9890825",
+    "title": "FinancialJuice: US Energy Secretary Wright sees permitting law speeding mines, pipes and transmission.",
+    "link": "https://www.financialjuice.com/News/9890825/US-Energy-Secretary-Wright-sees-permitting-law-speeding-mines-pipes-and-transmission.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 18:15:51 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 라이트 미국 에너지부 장관은 허가 관련 법안이 광산, 파이프라인 및 송전 시설 건설을 가속화할 것으로 전망했다."
+  },
+  {
+    "guid": "9890821",
+    "title": "FinancialJuice: TikTok no longer banned on Senate devices or network - Punchbowl",
+    "link": "https://www.financialjuice.com/News/9890821/TikTok-no-longer-banned-on-Senate-devices-or-network---Punchbowl.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 18:12:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 상원 기기 및 네트워크에서 틱톡 사용 금지 조치 해제 - Punchbowl"
+  },
+  {
+    "guid": "9890820",
+    "title": "FinancialJuice: US backs LATAM tech fund with up to $400 mln to counter China.",
+    "link": "https://www.financialjuice.com/News/9890820/US-backs-LATAM-tech-fund-with-up-to-400-mln-to-counter-China.aspx?xy=rss",
+    "pubDate": "Fri, 11 Dec 2026 18:11:57 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국, 중국에 대항하기 위해 라틴아메리카 기술 펀드에 최대 4억 달러 지원."
+  },
+  {
     "guid": "9890194",
     "title": "FinancialJuice: French government survives first of two no-confidence motions",
     "link": "https://www.financialjuice.com/News/9890194/French-government-survives-first-of-two-no-confidence-motions.aspx?xy=rss",
