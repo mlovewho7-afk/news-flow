@@ -1,5 +1,285 @@
 [
   {
+    "guid": "9892300",
+    "title": "FinancialJuice: China's Xi meets German chancellor in Miami: CCTV reports",
+    "link": "https://www.financialjuice.com/News/9892300/Chinas-Xi-meets-German-chancellor-in-Miami-CCTV-reports.aspx?xy=rss",
+    "pubDate": "Mon, 14 Dec 2026 00:03:15 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국 시진핑 주석, 마이애미에서 독일 총리와 회동…CCTV 보도"
+  },
+  {
+    "guid": "9892288",
+    "title": "FinancialJuice: Boj tankan: sentiment gauges for small manufacturers, non-manufacturers reach highest level since August 1991",
+    "link": "https://www.financialjuice.com/News/9892288/Boj-tankan-sentiment-gauges-for-small-manufacturers-non-manufacturers-reach-highest-level-since-August-1991.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:53:18 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행 탄칸: 중소기업 및 비제조업 부문의 경기 심리지수가 1991년 8월 이후 최고치를 기록"
+  },
+  {
+    "guid": "9892287",
+    "title": "FinancialJuice: BOJ Tankan: big non-manufacturers' confidence index reaches highest since June 2026",
+    "link": "https://www.financialjuice.com/News/9892287/BOJ-Tankan-big-non-manufacturers-confidence-index-reaches-highest-since-June-2026.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:52:36 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행 탄칸: 비제조업 부문 신뢰 지수, 2026년 6월 이후 최고치 기록"
+  },
+  {
+    "guid": "9892286",
+    "title": "FinancialJuice: BOJ Tankan: big makers’ sentiment index reaches highest since May 1991",
+    "link": "https://www.financialjuice.com/News/9892286/BOJ-Tankan-big-makers-sentiment-index-reaches-highest-since-May-1991.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:52:22 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행 탄칸: 대기업 경기 전망 지수, 1991년 5월 이후 최고치 기록"
+  },
+  {
+    "guid": "9892285",
+    "title": "FinancialJuice: Japanese Tankan Big Mfg Index Actual 27 (Forecast 26, Previous 24)",
+    "link": "https://www.financialjuice.com/News/9892285/Japanese-Tankan-Big-Mfg-Index-Actual-27-Forecast-26-Previous-24.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:51:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 탄칸 대형 제조업체 지수, 실제 27 (예상 26, 전월 24)"
+  },
+  {
+    "guid": "9892284",
+    "title": "FinancialJuice: Japanese Tankan Big Non-Mfg Index Actual 36 (Forecast 35, Previous 35)",
+    "link": "https://www.financialjuice.com/News/9892284/Japanese-Tankan-Big-Non-Mfg-Index-Actual-36-Forecast-35-Previous-35.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:50:59 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 탄칸 비제조업 지수 실제치 36 (예상치 35, 전월치 35)"
+  },
+  {
+    "guid": "9892283",
+    "title": "FinancialJuice: BoJ Tankan: December All Firms Financial Condition Index Climbs to +11 From September's +11",
+    "link": "https://www.financialjuice.com/News/9892283/BoJ-Tankan-December-All-Firms-Financial-Condition-Index-Climbs-to-11-From-Septembers-11.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:50:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행 탄칸 조사: 12월 전체 기업의 재무 상황 지수가 9월의 +11에서 +11로 상승"
+  },
+  {
+    "guid": "9892282",
+    "title": "FinancialJuice: BoJ tankan: Japan firms predict consumer prices to increase 2.5% annually in 3 years vs 2.6% in previous survey",
+    "link": "https://www.financialjuice.com/News/9892282/BoJ-tankan-Japan-firms-predict-consumer-prices-to-increase-25-annually-in-3-years-vs-26-in-previous-survey.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:50:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BoJ) 탄칸: 일본 기업들, 3년 후 소비자 물가 상승률을 연간 2.5%로 전망…이전 조사에서는 2.6%로 예상"
+  },
+  {
+    "guid": "9892281",
+    "title": "FinancialJuice: BOJ Tankan: Japan big manufacturers expect dollar to average 155.75 yen in FY2026/27",
+    "link": "https://www.financialjuice.com/News/9892281/BOJ-Tankan-Japan-big-manufacturers-expect-dollar-to-average-15575-yen-in-FY202627.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:50:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행 탄칸 조사: 일본 대형 제조업체들, 2026/27 회계연도 달러/엔 환율 평균 155.75엔 전망"
+  },
+  {
+    "guid": "9892280",
+    "title": "FinancialJuice: BoJ Tankan: December all firms employment index at -38",
+    "link": "https://www.financialjuice.com/News/9892280/BoJ-Tankan-December-all-firms-employment-index-at--38.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:50:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행 탄칸: 12월 전체 기업 고용 지수 -38"
+  },
+  {
+    "guid": "9892279",
+    "title": "FinancialJuice: BOJ Tankan: Japan all firms project euro averaging 178.38 yen for FY2026/27",
+    "link": "https://www.financialjuice.com/News/9892279/BOJ-Tankan-Japan-all-firms-project-euro-averaging-17838-yen-for-FY202627.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:50:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행 탄칸 조사: 일본 기업들, 2026/27 회계연도 유로화 평균 환율을 178.38엔으로 전망"
+  },
+  {
+    "guid": "9892278",
+    "title": "FinancialJuice: Boj tankan: Japan small firms expect fy2026/27 capex to drop 3.6% (poll: -1.8%)",
+    "link": "https://www.financialjuice.com/News/9892278/Boj-tankan-Japan-small-firms-expect-fy202627-capex-to-drop-36-poll--18.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:50:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행 탄칸 조사: 일본 중소기업들, 2026/27 회계연도 설비투자 3.6% 감소 전망 (설문조사: -1.8%)"
+  },
+  {
+    "guid": "9892277",
+    "title": "FinancialJuice: BOJ Dec Tankan corporate price outlook: Japan firms anticipate 2.5% consumer price increase in a year vs 2.6% before",
+    "link": "https://www.financialjuice.com/News/9892277/BOJ-Dec-Tankan-corporate-price-outlook-Japan-firms-anticipate-25-consumer-price-increase-in-a-year-vs-26-before.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:50:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ) 12월 탄칸 기업 물가 전망: 일본 기업들, 1년 후 소비자 물가 상승률을 2.5%로 전망…이전 전망치 2.6%에서 하향 조정"
+  },
+  {
+    "guid": "9892276",
+    "title": "FinancialJuice: BOJ tankan: Japan large companies forecast FY2026/27 capex up 11.4% (Poll: 11.5%)",
+    "link": "https://www.financialjuice.com/News/9892276/BOJ-tankan-Japan-large-companies-forecast-FY202627-capex-up-114-Poll-115.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:50:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ) 탄칸: 일본 대기업들, 2026/27 회계연도 설비투자 11.4% 증가 전망 (설문조사: 11.5%)"
+  },
+  {
+    "guid": "9892275",
+    "title": "FinancialJuice: boj tankan: december big manufacturers’ output capacity index drops to -4 from -2 in september",
+    "link": "https://www.financialjuice.com/News/9892275/boj-tankan-december-big-manufacturers-output-capacity-index-drops-to--4-from--2-in-september.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:50:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행 탄칸: 12월 대형 제조업체 생산능력 지수가 9월의 -2에서 -4로 하락"
+  },
+  {
+    "guid": "9892274",
+    "title": "FinancialJuice: BOJ Tankan: Japan major manufacturers forecast FY2026/27 recurring profits rise 22%",
+    "link": "https://www.financialjuice.com/News/9892274/BOJ-Tankan-Japan-major-manufacturers-forecast-FY202627-recurring-profits-rise-22.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:50:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행 탄칸 조사: 일본 주요 제조업체들, 2026/27 회계연도 경상이익 22% 증가 전망"
+  },
+  {
+    "guid": "9892273",
+    "title": "FinancialJuice: BOJ Tankan: Japan all firms forecast dollar averaging 155.36 yen for FY2026/27",
+    "link": "https://www.financialjuice.com/News/9892273/BOJ-Tankan-Japan-all-firms-forecast-dollar-averaging-15536-yen-for-FY202627.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:50:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행 탄칸 조사: 일본 기업들, 2026/27 회계연도 달러/엔 환율 평균 155.36엔 전망"
+  },
+  {
+    "guid": "9892267",
+    "title": "FinancialJuice: Trump: to meet with leaders of France and Italy",
+    "link": "https://www.financialjuice.com/News/9892267/Trump-to-meet-with-leaders-of-France-and-Italy.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:38:52 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프, 프랑스와 이탈리아 정상들과 회담 예정"
+  },
+  {
+    "guid": "9892258",
+    "title": "FinancialJuice: China's Xi meets EU's Costa and von der Leyen in Miami, Xinhua says",
+    "link": "https://www.financialjuice.com/News/9892258/Chinas-Xi-meets-EUs-Costa-and-von-der-Leyen-in-Miami-Xinhua-says.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 23:06:41 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 신화통신에 따르면, 중국의 시진핑 주석이 마이애미에서 EU의 코스타와 폰 데어 라이엔과 회동했다"
+  },
+  {
+    "guid": "9892235",
+    "title": "FinancialJuice: NZ actual electronic card retail sales decline 3.3% in November from year earlier",
+    "link": "https://www.financialjuice.com/News/9892235/NZ-actual-electronic-card-retail-sales-decline-33-in-November-from-year-earlier.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 21:45:04 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 뉴질랜드 11월 전자카드 소매 매출, 전년 동월 대비 3.3% 감소"
+  },
+  {
+    "guid": "9892234",
+    "title": "FinancialJuice: NZ s/adj electronic card retail sales decline 0.5% in Nov vs previous month",
+    "link": "https://www.financialjuice.com/News/9892234/NZ-sadj-electronic-card-retail-sales-decline-05-in-Nov-vs-previous-month.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 21:45:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 뉴질랜드 11월 계절 조정 전자 카드 소매 매출, 전월 대비 0.5% 감소"
+  },
+  {
+    "guid": "9892232",
+    "title": "FinancialJuice: Earthquake of magnitude 5.82 hits Gansu, China: GFZ",
+    "link": "https://www.financialjuice.com/News/9892232/Earthquake-of-magnitude-582-hits-Gansu-China-GFZ.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 21:20:21 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국 간쑤성에서 규모 5.82의 지진 발생: GFZ"
+  },
+  {
+    "guid": "9892217",
+    "title": "FinancialJuice: Microsoft on Azure storage issue: initial review finds no sign of cybersecurity breach",
+    "link": "https://www.financialjuice.com/News/9892217/Microsoft-on-Azure-storage-issue-initial-review-finds-no-sign-of-cybersecurity-breach.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 20:58:44 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 마이크로소프트, Azure 스토리지 문제에 대해 “초기 조사 결과 사이버 보안 침해 징후는 발견되지 않았다”고 밝혀"
+  },
+  {
+    "guid": "9892207",
+    "title": "FinancialJuice: US military: no vessels struck sea mines while passing internationally through Strait of Hormuz",
+    "link": "https://www.financialjuice.com/News/9892207/US-military-no-vessels-struck-sea-mines-while-passing-internationally-through-Strait-of-Hormuz.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 19:41:54 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 미군 “호르무즈 해협을 국제 항로로서 통과하는 동안 기뢰에 부딪힌 함정은 없었다”"
+  },
+  {
+    "guid": "9892197",
+    "title": "FinancialJuice: Microsoft: Azure storage facing disruptions across several regions",
+    "link": "https://www.financialjuice.com/News/9892197/Microsoft-Azure-storage-facing-disruptions-across-several-regions.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 19:08:59 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 마이크로소프트, Azure 스토리지 서비스 여러 지역에서 중단 사태 발생"
+  },
+  {
+    "guid": "9892168",
+    "title": "FinancialJuice: Israeli PM Eisenkot likely to meet Trump in Florida next week: senior Israeli official",
+    "link": "https://www.financialjuice.com/News/9892168/Israeli-PM-Eisenkot-likely-to-meet-Trump-in-Florida-next-week-senior-Israeli-official.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 17:36:52 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 이스라엘 고위 관계자 “아이젠코트 총리, 다음 주 플로리다에서 트럼프 대통령과 회동할 전망”"
+  },
+  {
+    "guid": "9892167",
+    "title": "FinancialJuice: Israeli PM Eisenkot to visit Trump in Mar-a-Lago next week: Israeli broadcaster",
+    "link": "https://www.financialjuice.com/News/9892167/Israeli-PM-Eisenkot-to-visit-Trump-in-Mar-a-Lago-next-week-Israeli-broadcaster.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 17:34:32 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 이스라엘 아이젠코트 총리, 다음 주 마라라고에서 트럼프 대통령과 회동 예정: 이스라엘 방송사"
+  },
+  {
+    "guid": "9892153",
+    "title": "FinancialJuice: Jordanian foreign minister to Israeli counterpart: Achieving progress requires addressing repercussions of former Israel government policies - Jordan state news agency",
+    "link": "https://www.financialjuice.com/News/9892153/Jordanian-foreign-minister-to-Israeli-counterpart-Achieving-progress-requires-addressing-repercussions-of-former-Israel-government-policies---Jordan-state-news-agency.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 16:29:46 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 요르단 외무장관, 이스라엘 외무장관에게 “진전을 이루려면 전 이스라엘 정부의 정책이 초래한 여파를 해결해야 한다”고 밝혀 - 요르단 국영 통신사"
+  },
+  {
+    "guid": "9892152",
+    "title": "FinancialJuice: Jordanian foreign minister tells Israeli counterpart: Jordan opposes displacement, stays committed to two-state solution - Jordan state news agency",
+    "link": "https://www.financialjuice.com/News/9892152/Jordanian-foreign-minister-tells-Israeli-counterpart-Jordan-opposes-displacement-stays-committed-to-two-state-solution---Jordan-state-news-agency.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 16:28:06 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 요르단 외무장관, 이스라엘 외무장관에게 “요르단은 주민 강제 이주를 반대하며, 두 국가 해결 방안에 대한 의지를 계속 유지할 것”이라고 밝혀 - 요르단 국영 통신사"
+  },
+  {
+    "guid": "9892151",
+    "title": "FinancialJuice: Republican Blake Miguez wins runoff in Louisiana's 6th congressional district, NBC News projects",
+    "link": "https://www.financialjuice.com/News/9892151/Republican-Blake-Miguez-wins-runoff-in-Louisianas-6th-congressional-district-NBC-News-projects.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 16:19:30 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: NBC 뉴스, 루이지애나주 제6선거구 결선 투표에서 공화당 블레이크 미게즈 후보 승리 전망"
+  },
+  {
+    "guid": "9892150",
+    "title": "FinancialJuice: Fed's Kashkari: No current signs that AI industry is a 'complete bubble' - CBS interview",
+    "link": "https://www.financialjuice.com/News/9892150/Feds-Kashkari-No-current-signs-that-AI-industry-is-a-complete-bubble---CBS-interview.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 16:19:30 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 카슈카리, “현재로서는 AI 산업이 ‘완전한 거품’이라는 징후는 없다” - CBS 인터뷰"
+  },
+  {
+    "guid": "9892147",
+    "title": "FinancialJuice: Saudi defense minister to meet Trump: urge reduction of tensions in Iran - Axios",
+    "link": "https://www.financialjuice.com/News/9892147/Saudi-defense-minister-to-meet-Trump-urge-reduction-of-tensions-in-Iran---Axios.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 16:02:32 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 사우디 국방장관, 트럼프 대통령과 회동 예정…이란 긴장 완화 촉구 - Axios"
+  },
+  {
+    "guid": "9892117",
+    "title": "FinancialJuice: Redlands Amazon employees launch Teamsters union drive",
+    "link": "https://www.financialjuice.com/News/9892117/Redlands-Amazon-employees-launch-Teamsters-union-drive.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 14:46:02 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 레드랜즈 아마존 직원들, 팀스터스 노조 결성 운동 전개"
+  },
+  {
+    "guid": "9892111",
+    "title": "FinancialJuice: EU's von der Leyen: spoke with Gadi Eisenkot, Israel's new PM, by phone to congratulate him on election",
+    "link": "https://www.financialjuice.com/News/9892111/EUs-von-der-Leyen-spoke-with-Gadi-Eisenkot-Israels-new-PM-by-phone-to-congratulate-him-on-election.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 14:27:58 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: EU의 폰 데어 라이엔 위원장, 이스라엘의 신임 총리 가디 아이젠코트와 전화 통화를 통해 당선 축하 인사 전해"
+  },
+  {
+    "guid": "9892110",
+    "title": "FinancialJuice: U.S.-China AI dialogue stalled ahead of Xi-Trump meeting in Miami: FT",
+    "link": "https://www.financialjuice.com/News/9892110/US-China-AI-dialogue-stalled-ahead-of-Xi-Trump-meeting-in-Miami-FT.aspx?xy=rss",
+    "pubDate": "Sun, 13 Dec 2026 14:21:12 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 마이애미에서 열릴 시진핑-트럼프 회담을 앞두고 미·중 AI 대화가 교착 상태에 빠졌다: FT"
+  },
+  {
     "guid": "9891821",
     "title": "FinancialJuice: India govt: Canada-India trade pact covers goods, services, digital commerce, FDI; signing planned for 2027",
     "link": "https://www.financialjuice.com/News/9891821/India-govt-Canada-India-trade-pact-covers-goods-services-digital-commerce-FDI-signing-planned-for-2027.aspx?xy=rss",
