@@ -1,5 +1,805 @@
 [
   {
+    "guid": "9897284",
+    "title": "FinancialJuice: The US probes unauthorized drone near Doral after the G20 summit - CBS.",
+    "link": "https://www.financialjuice.com/News/9897284/The-US-probes-unauthorized-drone-near-Doral-after-the-G20-summit---CBS.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 17:40:43 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: G20 정상회의 이후, 미국 당국이 도랄 인근에서 발견된 무단 비행 드론을 조사 중 - CBS."
+  },
+  {
+    "guid": "9897283",
+    "title": "FinancialJuice: Mexico and Arizona sign a pact to boost the semiconductor industry.",
+    "link": "https://www.financialjuice.com/News/9897283/Mexico-and-Arizona-sign-a-pact-to-boost-the-semiconductor-industry.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 17:40:12 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 멕시코와 애리조나주, 반도체 산업 활성화를 위한 협정 체결."
+  },
+  {
+    "guid": "9897267",
+    "title": "FinancialJuice: Jeffries proposes no tax breaks for data centers - Punchbowl.",
+    "link": "https://www.financialjuice.com/News/9897267/Jeffries-proposes-no-tax-breaks-for-data-centers---Punchbowl.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 17:32:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 제프리스, 데이터 센터에 대한 세제 혜택 배제 제안 - Punchbowl."
+  },
+  {
+    "guid": "9897264",
+    "title": "FinancialJuice: Jeffries releases 'AI Bill of Rights' - Punchbowl; to be transformed into a House Resolution hitting the floor in January, with 10 pillars from AI safety to consumer, worker, student and creator protections.",
+    "link": "https://www.financialjuice.com/News/9897264/Jeffries-releases-AI-Bill-of-Rights---Punchbowl-to-be-transformed-into-a-House-Resolution-hitting-the-floor-in-January-with-10-pillars-from-AI-safety-to-consumer-worker-student-and-creator-protections.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 17:30:07 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 제프리스, ‘AI 권리장전’ 발표 - Punchbowl; 이 문서는 1월에 하원 본회의에 상정될 하원 결의안으로 전환될 예정이며, AI 안전부터 소비자, 근로자, 학생 및 창작자 보호에 이르는 10가지 핵심 원칙을 담고 있다."
+  },
+  {
+    "guid": "9897234",
+    "title": "FinancialJuice: Iran's IRGC claims 4 oil tankers hit mines in Hormuz on Wednesday - Tasnim.",
+    "link": "https://www.financialjuice.com/News/9897234/Irans-IRGC-claims-4-oil-tankers-hit-mines-in-Hormuz-on-Wednesday---Tasnim.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:59:41 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 이란 혁명수비대(IRGC), 수요일 호르무즈 해협에서 유조선 4척이 기뢰에 부딪혔다고 주장 - 타스님."
+  },
+  {
+    "guid": "9897233",
+    "title": "FinancialJuice: The DOJ is investigating a possible breach - Forbes",
+    "link": "https://www.financialjuice.com/News/9897233/The-DOJ-is-investigating-a-possible-breach---Forbes.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:59:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미 법무부, 보안 침해 가능성 조사 중 - 포브스"
+  },
+  {
+    "guid": "9897232",
+    "title": "FinancialJuice: The DOJ hit in AI-powered cyberattack wave - Forbes",
+    "link": "https://www.financialjuice.com/News/9897232/The-DOJ-hit-in-AI-powered-cyberattack-wave---Forbes.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:58:12 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: AI 기반 사이버 공격 물결에 휩쓸린 미 법무부 - 포브스"
+  },
+  {
+    "guid": "9897231",
+    "title": "FinancialJuice: JPMorgan and BofA's portion of the funding will be guaranteed by Nippon Export and Investment Insurance to minimize risk of losses - Nikkei $BAC $JPM",
+    "link": "https://www.financialjuice.com/News/9897231/JPMorgan-and-BofAs-portion-of-the-funding-will-be-guaranteed-by-Nippon-Export-and-Investment-Insurance-to-minimize-risk-of-losses---Nikkei-BAC-JPM.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:56:09 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 손실 위험을 최소화하기 위해 JP모건과 뱅크오브아메리카가 조달한 자금의 일부는 일본수출투자보험공사가 보증할 예정이다 - 닛케이 $BAC $JPM"
+  },
+  {
+    "guid": "9897230",
+    "title": "FinancialJuice: Financing is expected to be split evenly among the American lenders and the state-backed Japan bank for international cooperation - Nikkei $BAC $JPM",
+    "link": "https://www.financialjuice.com/News/9897230/Financing-is-expected-to-be-split-evenly-among-the-American-lenders-and-the-state-backed-Japan-bank-for-international-cooperation---Nikkei-BAC-JPM.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:55:53 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 자금 조달은 미국 대출 기관들과 일본 정부가 지원하는 국제협력은행(JBIC)이 균등하게 분담할 것으로 예상된다 - 닛케이 $BAC $JPM"
+  },
+  {
+    "guid": "9897229",
+    "title": "FinancialJuice: Both companies to part in lending for 2 semiconductor plants in New York State under $550 bln in US investments that Japan pledged under tariff deal- Nikkei $BAC $JPM",
+    "link": "https://www.financialjuice.com/News/9897229/Both-companies-to-part-in-lending-for-2-semiconductor-plants-in-New-York-State-under-550-bln-in-US-investments-that-Japan-pledged-under-tariff-deal--Nikkei-BAC-JPM.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:55:36 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 일본이 관세 협정에 따라 약속한 5,500억 달러 규모의 미국 투자 계획의 일환으로, 양사가 뉴욕주 내 2개 반도체 공장 건설 자금 조달에 참여하기로 했다 - 닛케이 $BAC $JPM"
+  },
+  {
+    "guid": "9897228",
+    "title": "FinancialJuice: JPMorgan and BofA to finance $21bn Japan-backed chip fabs in New York - Nikkei $BAC $JPM",
+    "link": "https://www.financialjuice.com/News/9897228/JPMorgan-and-BofA-to-finance-21bn-Japan-backed-chip-fabs-in-New-York---Nikkei-BAC-JPM.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:55:06 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: JP모건과 뱅크오브아메리카, 뉴욕에 건설될 일본 지원 반도체 공장 210억 달러 규모 자금 조달 - 닛케이 $BAC $JPM"
+  },
+  {
+    "guid": "9897227",
+    "title": "FinancialJuice: UKMTO: Vessel reportedly hit by projectile on December 16th",
+    "link": "https://www.financialjuice.com/News/9897227/UKMTO-Vessel-reportedly-hit-by-projectile-on-December-16th.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:52:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: UKMTO: 12월 16일 선박이 발사체에 피격된 것으로 전해짐"
+  },
+  {
+    "guid": "9897226",
+    "title": "FinancialJuice: UKMTO gets report confirming attack on tanker off Djibouti\n",
+    "link": "https://www.financialjuice.com/News/9897226/UKMTO-gets-report-confirming-attack-on-tanker-off-Djibouti.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:52:23 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: UKMTO, 지부티 인근 해상에서 유조선 공격이 있었다는 사실을 확인하는 보고서를 접수\n"
+  },
+  {
+    "guid": "9897225",
+    "title": "FinancialJuice: OpenAI executives have discussed making its IPO filing public as early as late February - The Information",
+    "link": "https://www.financialjuice.com/News/9897225/OpenAI-executives-have-discussed-making-its-IPO-filing-public-as-early-as-late-February---The-Information.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:49:08 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI 경영진이 빠르면 2월 말경 IPO 신청서를 공개하는 방안을 논의했다 - The Information"
+  },
+  {
+    "guid": "9897224",
+    "title": "FinancialJuice: OpenAI executives discussed springtime IPO - The Information.",
+    "link": "https://www.financialjuice.com/News/9897224/OpenAI-executives-discussed-springtime-IPO---The-Information.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:48:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI 경영진, 봄철 기업공개(IPO) 논의 - The Information."
+  },
+  {
+    "guid": "9897180",
+    "title": "FinancialJuice: Google to let parents limit AI in search via Family Link $GOOGL",
+    "link": "https://www.financialjuice.com/News/9897180/Google-to-let-parents-limit-AI-in-search-via-Family-Link-GOOGL.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:21:40 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 구글, ‘패밀리 링크’를 통해 부모가 검색 시 AI 사용 제한할 수 있도록 할 예정 $GOOGL"
+  },
+  {
+    "guid": "9897179",
+    "title": "FinancialJuice: Goldman, Apollo weigh $17 billion chip debt deal for Anthropic. $GS $ANT",
+    "link": "https://www.financialjuice.com/News/9897179/Goldman-Apollo-weigh-17-billion-chip-debt-deal-for-Anthropic-GS-ANT.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:20:37 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 골드만삭스와 아폴로, 앤트로픽을 위한 170억 달러 규모 반도체 부채 거래 검토 중. $GS $ANT"
+  },
+  {
+    "guid": "9897178",
+    "title": "FinancialJuice: Iran's President: We are at economic war with the US and EU - Tasnim\n",
+    "link": "https://www.financialjuice.com/News/9897178/Irans-President-We-are-at-economic-war-with-the-US-and-EU---Tasnim.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:18:46 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 이란 대통령 “우리는 미국 및 EU와 경제 전쟁 중” - 타스님\n"
+  },
+  {
+    "guid": "9897160",
+    "title": "FinancialJuice: Iran's President: Working to open trade routes via neighbors; 75%-80% of the country's trade was by sea\n",
+    "link": "https://www.financialjuice.com/News/9897160/Irans-President-Working-to-open-trade-routes-via-neighbors-75-80-of-the-countrys-trade-was-by-sea.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:16:38 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 이란 대통령, 인접국을 통한 무역로 개척에 힘쓰고 있다; 이란 무역의 75%~80%가 해상 무역이었다\n"
+  },
+  {
+    "guid": "9897154",
+    "title": "FinancialJuice: The labor department to work with firms including Anthropic and Nvidia - AP $NVDA $ANT",
+    "link": "https://www.financialjuice.com/News/9897154/The-labor-department-to-work-with-firms-including-Anthropic-and-Nvidia---AP-NVDA-ANT.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:09:35 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 노동부, 앤트로픽(Anthropic) 및 엔비디아(Nvidia) 등 기업들과 협력 예정 - AP $NVDA $ANT"
+  },
+  {
+    "guid": "9897153",
+    "title": "FinancialJuice: US launches initiative to monitor how AI is shaping the economy; initial analysis from new 'SI Workforce Hub' shows AI transforming jobs instead of eliminating them - AP.\n",
+    "link": "https://www.financialjuice.com/News/9897153/US-launches-initiative-to-monitor-how-AI-is-shaping-the-economy-initial-analysis-from-new-SI-Workforce-Hub-shows-AI-transforming-jobs-instead-of-eliminating-them---AP.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:06:12 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국, AI가 경제에 미치는 영향을 모니터링하기 위한 계획 발표; 새로 출범한 ‘SI Workforce Hub’의 초기 분석에 따르면 AI는 일자리를 없애는 대신 변화시키고 있는 것으로 나타났다 - AP.\n"
+  },
+  {
+    "guid": "9897152",
+    "title": "FinancialJuice: Google: Gemini Titan priced at $6 per mln input tokens, $30 per mln output tokens - Blog $GOOGL",
+    "link": "https://www.financialjuice.com/News/9897152/Google-Gemini-Titan-priced-at-6-per-mln-input-tokens-30-per-mln-output-tokens---Blog-GOOGL.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:03:28 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 구글: 제미니 타이탄, 입력 토큰 100만 개당 6달러, 출력 토큰 100만 개당 30달러로 책정 - 블로그 $GOOGL"
+  },
+  {
+    "guid": "9897141",
+    "title": "FinancialJuice: French Economy to grow 0.3% in 4Q/2026 - INSEE ",
+    "link": "https://www.financialjuice.com/News/9897141/French-Economy-to-grow-03-in-4Q2026---INSEE-.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:02:11 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 2026년 4분기 프랑스 경제, 0.3% 성장 전망 - INSEE "
+  },
+  {
+    "guid": "9897140",
+    "title": "FinancialJuice: Google: Introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. $GOOGL",
+    "link": "https://www.financialjuice.com/News/9897140/Google-Introducing-Gemini-Titanium-our-frontier-cybersecurity-model-with-state-of-the-art-performance-for-cyber-defense-GOOGL.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:01:55 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 구글: 사이버 방어를 위한 최첨단 성능을 갖춘 당사의 최첨단 사이버 보안 모델, ‘제미니 티타늄(Gemini Titanium)’을 소개합니다. $GOOGL"
+  },
+  {
+    "guid": "9897139",
+    "title": "FinancialJuice: French unemployment to rise to 8.5% by mid 2027 - INSEE ",
+    "link": "https://www.financialjuice.com/News/9897139/French-unemployment-to-rise-to-85-by-mid-2027---INSEE-.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:01:39 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 2027년 중반까지 프랑스 실업률 8.5%로 상승할 전망 - INSEE "
+  },
+  {
+    "guid": "9897137",
+    "title": "FinancialJuice: French economy to grow 0.1% each in Q1 and Q2 2027 - INSEE\n",
+    "link": "https://www.financialjuice.com/News/9897137/French-economy-to-grow-01-each-in-Q1-and-Q2-2027---INSEE.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 16:00:41 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 2027년 1분기 및 2분기 프랑스 경제, 각각 0.1% 성장 전망 - INSEE\n"
+  },
+  {
+    "guid": "9897132",
+    "title": "FinancialJuice: Texas approves Chevron power plant permit for data center; plant would power Microsoft data center. $CVX $MSFT",
+    "link": "https://www.financialjuice.com/News/9897132/Texas-approves-Chevron-power-plant-permit-for-data-center-plant-would-power-Microsoft-data-center-CVX-MSFT.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:57:21 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 텍사스주, 데이터 센터용 셰브론 발전소 허가 승인… 해당 발전소는 마이크로소프트 데이터 센터에 전력을 공급할 예정. $CVX $MSFT"
+  },
+  {
+    "guid": "9897131",
+    "title": "FinancialJuice: Arm: Working with partners to bring the model hardware standard to more devices & developer tools as we prepare to open source it",
+    "link": "https://www.financialjuice.com/News/9897131/Arm-Working-with-partners-to-bring-the-model-hardware-standard-to-more-devices--developer-tools-as-we-prepare-to-open-source-it.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:56:04 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: Arm: 오픈소스화를 준비하며, 파트너사와 협력해 모델 하드웨어 표준을 더 많은 기기와 개발자 도구로 확대하고 있습니다."
+  },
+  {
+    "guid": "9897130",
+    "title": "FinancialJuice: Arm Holdings: Arm and Anthropic join forces to connect AI agents to the physical world; extend MHS pact to robotics, industry automation. $ANT\n\n",
+    "link": "https://www.financialjuice.com/News/9897130/Arm-Holdings-Arm-and-Anthropic-join-forces-to-connect-AI-agents-to-the-physical-world-extend-MHS-pact-to-robotics-industry-automation-ANT.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:52:07 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: Arm Holdings: Arm과 Anthropic, AI 에이전트를 물리적 세계와 연결하기 위해 협력; MHS 협약을 로봇 공학 및 산업 자동화 분야로 확대. $ANT\n\n"
+  },
+  {
+    "guid": "9897114",
+    "title": "FinancialJuice: Oil and natural gas production rose at faster pace in Q4; oil and gas activity in Texas, Louisiana and New Mexico grew at slower pace - Dallas Fed Survey.",
+    "link": "https://www.financialjuice.com/News/9897114/Oil-and-natural-gas-production-rose-at-faster-pace-in-Q4-oil-and-gas-activity-in-Texas-Louisiana-and-New-Mexico-grew-at-slower-pace---Dallas-Fed-Survey.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:46:38 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 4분기 석유 및 천연가스 생산 증가세가 가속화되었으며, 텍사스, 루이지애나, 뉴멕시코주의 석유·가스 활동 증가세는 둔화되었다 - 댈러스 연방준비은행 조사."
+  },
+  {
+    "guid": "9897110",
+    "title": "FinancialJuice: Google to let schools opt out of AI Mode and pay $1 billion to settle FTC claims over AI and children's data - FTC Official $GOOGL\n",
+    "link": "https://www.financialjuice.com/News/9897110/Google-to-let-schools-opt-out-of-AI-Mode-and-pay-1-billion-to-settle-FTC-claims-over-AI-and-childrens-data---FTC-Official-GOOGL.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:40:04 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 구글, 학교들이 AI 모드 사용을 거부할 수 있도록 허용하고, AI 및 아동 데이터 관련 FTC 소송을 해결하기 위해 10억 달러를 지급하기로 함 - FTC 관계자 $GOOGL\n"
+  },
+  {
+    "guid": "9897109",
+    "title": "FinancialJuice: UKMTO: Received multiple reports from verified sources of an incident within the Fujairah anchorage in UAE.",
+    "link": "https://www.financialjuice.com/News/9897109/UKMTO-Received-multiple-reports-from-verified-sources-of-an-incident-within-the-Fujairah-anchorage-in-UAE.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:35:49 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: UKMTO: 아랍에미리트(UAE) 푸자이라 정박지 내에서 발생한 사건에 대해 신뢰할 수 있는 소식통들로부터 여러 건의 보고를 접수했습니다."
+  },
+  {
+    "guid": "9897084",
+    "title": "FinancialJuice: EIA Crude Cushing Inventories  Actual -0.257M (Forecast -, Previous -0.530M)",
+    "link": "https://www.financialjuice.com/News/9897084/EIA-Crude-Cushing-Inventories--Actual--0257M-Forecast---Previous--0530M.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:30:22 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: EIA 쿠싱 원유 재고  실적 -0.257M (예상 -, 전월 -0.530M)"
+  },
+  {
+    "guid": "9897083",
+    "title": "FinancialJuice: EIA Distillate Inventories Actual 0.637M (Forecast 1.8M, Previous 5.890M)",
+    "link": "https://www.financialjuice.com/News/9897083/EIA-Distillate-Inventories-Actual-0637M-Forecast-18M-Previous-5890M.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:30:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: EIA 증류유 재고 실적이 0.637M로 집계됨 (예상치 1.8M, 전월치 5.890M)"
+  },
+  {
+    "guid": "9897082",
+    "title": "FinancialJuice: EIA Gasoline Inventories Actual 3.109M (Forecast 2.8M, Previous 4.420M)",
+    "link": "https://www.financialjuice.com/News/9897082/EIA-Gasoline-Inventories-Actual-3109M-Forecast-28M-Previous-4420M.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:30:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: EIA 휘발유 재고 실적이 310만 9천으로 집계됨 (예상치 280만, 전월치 442만)"
+  },
+  {
+    "guid": "9897081",
+    "title": "FinancialJuice: EIA Crude Oil Inventories Actual -2.074M (Forecast 2.17M, Previous 2.360M)",
+    "link": "https://www.financialjuice.com/News/9897081/EIA-Crude-Oil-Inventories-Actual--2074M-Forecast-217M-Previous-2360M.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:30:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: EIA 원유 재고 실적이 -2.074M을 기록했습니다 (예상치 2.17M, 전월치 2.360M)."
+  },
+  {
+    "guid": "9897080",
+    "title": "FinancialJuice: Tesla seeks driverless vehicle testing permit in California; application under review - California DMV. $TSLA",
+    "link": "https://www.financialjuice.com/News/9897080/Tesla-seeks-driverless-vehicle-testing-permit-in-California-application-under-review---California-DMV-TSLA.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:29:27 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 테슬라, 캘리포니아주에서 자율주행차 시험 운행 허가 신청… 캘리포니아주 차량국(DMV)에서 심사 중. $TSLA"
+  },
+  {
+    "guid": "9897079",
+    "title": "FinancialJuice: Samsung's new Texas fabs will make advanced chips at the 2-nanometer node or better - CNBC.",
+    "link": "https://www.financialjuice.com/News/9897079/Samsungs-new-Texas-fabs-will-make-advanced-chips-at-the-2-nanometer-node-or-better---CNBC.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:24:31 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 삼성의 텍사스 신규 파운드리에서는 2나노미터 노드 또는 그보다 더 미세한 공정의 첨단 칩을 생산할 예정이다 - CNBC."
+  },
+  {
+    "guid": "9897078",
+    "title": "FinancialJuice: Senator Warren: Nvidia chips potentially went to Chinese military $NVDA",
+    "link": "https://www.financialjuice.com/News/9897078/Senator-Warren-Nvidia-chips-potentially-went-to-Chinese-military-NVDA.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:21:56 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 워런 상원의원: 엔비디아 칩이 중국 군에 공급되었을 가능성 $NVDA"
+  },
+  {
+    "guid": "9897077",
+    "title": "FinancialJuice: German, French industry groups call for united European response to stop US MATCH Act - Joint Statement.",
+    "link": "https://www.financialjuice.com/News/9897077/German-French-industry-groups-call-for-united-European-response-to-stop-US-MATCH-Act---Joint-Statement.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:21:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 독일·프랑스 산업계 단체들, 미국 ‘MATCH 법안’ 저지를 위한 유럽 차원의 공동 대응 촉구 - 공동 성명."
+  },
+  {
+    "guid": "9897076",
+    "title": "FinancialJuice: Senator Warren: Lutnick to be asked about China getting Nvidia chips $NVDA",
+    "link": "https://www.financialjuice.com/News/9897076/Senator-Warren-Lutnick-to-be-asked-about-China-getting-Nvidia-chips-NVDA.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:20:38 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 워런 상원의원, 루트닉에게 중국이 엔비디아 칩을 확보한 경위에 대해 질의할 예정 $NVDA"
+  },
+  {
+    "guid": "9897075",
+    "title": "FinancialJuice: Samsung ups Texas investment to $133b; to build three more chip fabs in Texas - CNBC\n",
+    "link": "https://www.financialjuice.com/News/9897075/Samsung-ups-Texas-investment-to-133b-to-build-three-more-chip-fabs-in-Texas---CNBC.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:19:54 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 삼성, 텍사스 투자 규모를 1,330억 달러로 확대… 텍사스에 반도체 공장 3곳 추가 건설 예정 - CNBC\n"
+  },
+  {
+    "guid": "9897074",
+    "title": "FinancialJuice: Crypto Fear and Greed Index: 6/100 = Extreme Fear",
+    "link": "https://www.financialjuice.com/News/9897074/Crypto-Fear-and-Greed-Index-6100--Extreme-Fear.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:18:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 암호화폐 공포·탐욕 지수: 6/100 = 극심한 공포"
+  },
+  {
+    "guid": "9897073",
+    "title": "FinancialJuice: Fear and Greed Index: 21/100 = Extreme Fear",
+    "link": "https://www.financialjuice.com/News/9897073/Fear-and-Greed-Index-21100--Extreme-Fear.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:17:54 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 공포와 탐욕 지수: 21/100 = 극심한 공포"
+  },
+  {
+    "guid": "9897049",
+    "title": "FinancialJuice: Saudi oil loadings in Persian Gulf highest in three weeks despite surge of Iranian tanker attacks; four supertankers seen berthed at Ras Tanura, most since Nov. 22 - Satellite images.",
+    "link": "https://www.financialjuice.com/News/9897049/Saudi-oil-loadings-in-Persian-Gulf-highest-in-three-weeks-despite-surge-of-Iranian-tanker-attacks-four-supertankers-seen-berthed-at-Ras-Tanura-most-since-Nov-22---Satellite-images.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:14:11 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 이란의 유조선 공격이 급증했음에도 불구하고 페르시아만에서의 사우디 원유 선적량이 3주 만에 최고치를 기록했으며, 위성 사진에 따르면 라스 타누라에 초대형 유조선 4척이 정박해 있는 것으로 확인되었는데, 이는 11월 22일 이후 가장 많은 수치다."
+  },
+  {
+    "guid": "9897048",
+    "title": "FinancialJuice: China's Wang Yi: China views Europe as a partner, not a rival",
+    "link": "https://www.financialjuice.com/News/9897048/Chinas-Wang-Yi-China-views-Europe-as-a-partner-not-a-rival.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:09:40 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국의 왕이: 중국은 유럽을 경쟁 상대가 아닌 파트너로 간주한다"
+  },
+  {
+    "guid": "9897047",
+    "title": "FinancialJuice: China's Wang Yi: China seeks coordination, not major-power rule.",
+    "link": "https://www.financialjuice.com/News/9897047/Chinas-Wang-Yi-China-seeks-coordination-not-major-power-rule.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:07:08 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국의 왕이: 중국은 강대국 주도 체제가 아닌 협력을 추구한다."
+  },
+  {
+    "guid": "9897046",
+    "title": "FinancialJuice: China's Wang Yi: Xi's G20 trip strengthens global ties - Xinhua",
+    "link": "https://www.financialjuice.com/News/9897046/Chinas-Wang-Yi-Xis-G20-trip-strengthens-global-ties---Xinhua.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:06:48 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국의 왕이, “시진핑 주석의 G20 방문이 글로벌 유대 강화” - 신화통신"
+  },
+  {
+    "guid": "9897045",
+    "title": "FinancialJuice: China's Wang Yi: Xi and Trump agree to expand list of cooperation.",
+    "link": "https://www.financialjuice.com/News/9897045/Chinas-Wang-Yi-Xi-and-Trump-agree-to-expand-list-of-cooperation.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:06:22 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국의 왕이, 시진핑과 트럼프가 협력 분야 확대에 합의했다."
+  },
+  {
+    "guid": "9897044",
+    "title": "FinancialJuice: China's Wang Yi: Xi and Trump agree to keep dialogue on trade\n",
+    "link": "https://www.financialjuice.com/News/9897044/Chinas-Wang-Yi-Xi-and-Trump-agree-to-keep-dialogue-on-trade.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:05:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국의 왕이, “시진핑 주석과 트럼프 대통령이 무역 문제에 대한 대화를 지속하기로 합의했다”\n"
+  },
+  {
+    "guid": "9897041",
+    "title": "FinancialJuice: OpenAI faces resistance from some banks on an expanded credit line; some banks are wary about exposure to AI firms with a long path to profit - Sources.",
+    "link": "https://www.financialjuice.com/News/9897041/OpenAI-faces-resistance-from-some-banks-on-an-expanded-credit-line-some-banks-are-wary-about-exposure-to-AI-firms-with-a-long-path-to-profit---Sources.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:04:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI가 신용 한도 확대와 관련해 일부 은행들의 반대에 직면하고 있다. 소식통에 따르면, 일부 은행들은 수익 창출까지 오랜 시간이 걸리는 AI 기업들에 대한 노출을 우려하고 있다."
+  },
+  {
+    "guid": "9897022",
+    "title": "FinancialJuice: China's President Xi concludes G20 trip, leaves Miami for Beijing - CCTV.",
+    "link": "https://www.financialjuice.com/News/9897022/Chinas-President-Xi-concludes-G20-trip-leaves-Miami-for-Beijing---CCTV.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:01:38 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 시진핑 중국 국가주석, G20 일정 마치고 마이애미에서 베이징으로 출발 - CCTV."
+  },
+  {
+    "guid": "9897021",
+    "title": "FinancialJuice: Bechtel to complete Intel's Arizona chipmaking facility. $INTC",
+    "link": "https://www.financialjuice.com/News/9897021/Bechtel-to-complete-Intels-Arizona-chipmaking-facility-INTC.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:00:43 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 베크텔, 인텔의 애리조나 반도체 생산 시설 완공 예정. $INTC"
+  },
+  {
+    "guid": "9897013",
+    "title": "FinancialJuice: US Business Inventories MoM Actual 0.7% (Forecast 0.7%, Previous 0.5%)",
+    "link": "https://www.financialjuice.com/News/9897013/US-Business-Inventories-MoM-Actual-07-Forecast-07-Previous-05.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:00:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 기업 재고 전월 대비 실제치 0.7% (예상 0.7%, 전월 0.5%)"
+  },
+  {
+    "guid": "9897012",
+    "title": "FinancialJuice: US NAHB Housing Market Index Actual 24 (Forecast 25, Previous 25)",
+    "link": "https://www.financialjuice.com/News/9897012/US-NAHB-Housing-Market-Index-Actual-24-Forecast-25-Previous-25.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 15:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 NAHB 주택시장 지수, 실제 24 (예상 25, 전월 25)"
+  },
+  {
+    "guid": "9897010",
+    "title": "FinancialJuice: Fed's Bowman: Important to adjust policy gradually when we do",
+    "link": "https://www.financialjuice.com/News/9897010/Feds-Bowman-Important-to-adjust-policy-gradually-when-we-do.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:57:25 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 “정책을 조정할 때는 점진적으로 진행하는 것이 중요하다”"
+  },
+  {
+    "guid": "9897009",
+    "title": "FinancialJuice: Fed's Bowman: We don't have the ability to collect all data on AI debt",
+    "link": "https://www.financialjuice.com/News/9897009/Feds-Bowman-We-dont-have-the-ability-to-collect-all-data-on-AI-debt.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:55:43 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 “AI 부채에 관한 모든 데이터를 수집할 수 있는 역량이 없다”"
+  },
+  {
+    "guid": "9897002",
+    "title": "FinancialJuice: OPEC's Group's Secretary-General: Iraq isn’t leaving OPEC",
+    "link": "https://www.financialjuice.com/News/9897002/OPECs-Groups-Secretary-General-Iraq-isnt-leaving-OPEC.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:45:23 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OPEC 사무총장, “이라크는 OPEC을 탈퇴하지 않을 것”"
+  },
+  {
+    "guid": "9896997",
+    "title": "FinancialJuice: US S&P Manufacturing PMI Flash Actual 52.2 (Forecast 54, Previous 53.8)",
+    "link": "https://www.financialjuice.com/News/9896997/US-SP-Manufacturing-PMI-Flash-Actual-522-Forecast-54-Previous-538.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:45:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 S&P 제조업 PMI 속보치 52.2 (예상치 54, 전월치 53.8)"
+  },
+  {
+    "guid": "9896996",
+    "title": "FinancialJuice: US S&P Composite PMI Flash  Actual 51.3 (Forecast 54.2, Previous 53.7)",
+    "link": "https://www.financialjuice.com/News/9896996/US-SP-Composite-PMI-Flash--Actual-513-Forecast-542-Previous-537.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:45:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 S&P 종합 PMI 속보치  실적 51.3 (예상 54.2, 전월 53.7)"
+  },
+  {
+    "guid": "9896995",
+    "title": "FinancialJuice: US S&P Services PMI Flash Actual 51.7 (Forecast 54.4, Previous 53.8)",
+    "link": "https://www.financialjuice.com/News/9896995/US-SP-Services-PMI-Flash-Actual-517-Forecast-544-Previous-538.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:45:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 S&P 서비스업 PMI 속보치 51.7 (예상치 54.4, 전월치 53.8)"
+  },
+  {
+    "guid": "9896994",
+    "title": "FinancialJuice: Fed's Bowman: Expect to see inflation relax as energy prices ebb",
+    "link": "https://www.financialjuice.com/News/9896994/Feds-Bowman-Expect-to-see-inflation-relax-as-energy-prices-ebb.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:44:51 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 “에너지 가격 하락에 따라 인플레이션이 완화될 것으로 예상된다”"
+  },
+  {
+    "guid": "9896993",
+    "title": "FinancialJuice: The UAE exit doesn’t make a big difference to OPEC - Secretary General.",
+    "link": "https://www.financialjuice.com/News/9896993/The-UAE-exit-doesnt-make-a-big-difference-to-OPEC---Secretary-General.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:43:19 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 아랍에미리트(UAE)의 탈퇴는 OPEC에 큰 영향을 미치지 않는다 - 사무총장."
+  },
+  {
+    "guid": "9896992",
+    "title": "FinancialJuice: OPEC Chief: There is “absolutely not’ any oil surplus expected.",
+    "link": "https://www.financialjuice.com/News/9896992/OPEC-Chief-There-is-absolutely-not-any-oil-surplus-expected.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:39:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OPEC 사무총장, “석유 공급 과잉은 ‘절대’ 없을 것”이라고 전망."
+  },
+  {
+    "guid": "9896991",
+    "title": "FinancialJuice: Fed's Bowman: There is no dynamism in the job market.",
+    "link": "https://www.financialjuice.com/News/9896991/Feds-Bowman-There-is-no-dynamism-in-the-job-market.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:38:46 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 “노동시장에 활력이 없다.”"
+  },
+  {
+    "guid": "9896990",
+    "title": "FinancialJuice: Fed's Bowman: Fed rate hikes are tightening financial conditions.",
+    "link": "https://www.financialjuice.com/News/9896990/Feds-Bowman-Fed-rate-hikes-are-tightening-financial-conditions.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:37:28 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼, “연준의 금리 인상이 금융 여건을 긴축시키고 있다.”"
+  },
+  {
+    "guid": "9896989",
+    "title": "FinancialJuice: Fed's Bowman: Shouldn't use rates to affect a particular sector",
+    "link": "https://www.financialjuice.com/News/9896989/Feds-Bowman-Shouldnt-use-rates-to-affect-a-particular-sector.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:35:54 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 “금리를 이용해 특정 부문에 영향을 주어서는 안 된다”"
+  },
+  {
+    "guid": "9896988",
+    "title": "FinancialJuice: Fed's Bowman: Impact of rates on AI build-out an open question",
+    "link": "https://www.financialjuice.com/News/9896988/Feds-Bowman-Impact-of-rates-on-AI-build-out-an-open-question.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:35:38 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼, “금리 인상이 AI 인프라 확충에 미칠 영향은 아직 미지수”"
+  },
+  {
+    "guid": "9896987",
+    "title": "FinancialJuice: Fed's Bowman: I wouldn't object to altering or getting rid of dots.",
+    "link": "https://www.financialjuice.com/News/9896987/Feds-Bowman-I-wouldnt-object-to-altering-or-getting-rid-of-dots.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:33:19 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 “점(dot)을 수정하거나 없애는 데 반대하지 않을 것”"
+  },
+  {
+    "guid": "9896984",
+    "title": "FinancialJuice: Fed's Bowman: Fed rate projections are a distraction.",
+    "link": "https://www.financialjuice.com/News/9896984/Feds-Bowman-Fed-rate-projections-are-a-distraction.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:32:39 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼, “연준의 금리 전망은 주의를 분산시키는 요소일 뿐이다.”"
+  },
+  {
+    "guid": "9896971",
+    "title": "FinancialJuice: Fed's Bowman: Fed is working hard to ensure its systems are robust for cybersecurity risks\n",
+    "link": "https://www.financialjuice.com/News/9896971/Feds-Bowman-Fed-is-working-hard-to-ensure-its-systems-are-robust-for-cybersecurity-risks.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:30:37 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼, “연준은 사이버 보안 위험에 대비해 시스템의 견고성을 확보하기 위해 최선을 다하고 있다”\n"
+  },
+  {
+    "guid": "9896970",
+    "title": "FinancialJuice: MOO Imbalance",
+    "link": "https://www.financialjuice.com/News/9896970/MOO-Imbalance.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:30:35 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: MOO 불균형"
+  },
+  {
+    "guid": "9896963",
+    "title": "FinancialJuice: Fed's Bowman: Conditions could change materially to the upside or downside in 2027; the Fed must be responsive \n",
+    "link": "https://www.financialjuice.com/News/9896963/Feds-Bowman-Conditions-could-change-materially-to-the-upside-or-downside-in-2027-the-Fed-must-be-responsive-.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:27:44 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 위원 “2027년에는 상황이 호전되거나 악화될 가능성이 크다; 연준은 이에 유연하게 대응해야 한다” \n"
+  },
+  {
+    "guid": "9896962",
+    "title": "FinancialJuice: Fed's Bowman: Inflation is too high and price pressures are well above target.",
+    "link": "https://www.financialjuice.com/News/9896962/Feds-Bowman-Inflation-is-too-high-and-price-pressures-are-well-above-target.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:25:41 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 위원: 인플레이션이 너무 높고 물가 상승 압력이 목표치를 훨씬 상회하고 있다."
+  },
+  {
+    "guid": "9896961",
+    "title": "FinancialJuice: Fed's Bowman: I won't reveal if the outlier 2027 rate projection was hers.",
+    "link": "https://www.financialjuice.com/News/9896961/Feds-Bowman-I-wont-reveal-if-the-outlier-2027-rate-projection-was-hers.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:25:30 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 위원: 2027년 금리 전망치 중 이례적인 수치가 자신의 예측인지 여부는 밝히지 않겠다."
+  },
+  {
+    "guid": "9896960",
+    "title": "FinancialJuice: Fed's Bowman: It's important to see how financial conditions react to past hikes before making the next move.",
+    "link": "https://www.financialjuice.com/News/9896960/Feds-Bowman-Its-important-to-see-how-financial-conditions-react-to-past-hikes-before-making-the-next-move.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:25:13 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 위원: 다음 조치를 취하기 전에 과거 금리 인상에 대해 금융 여건이 어떻게 반응하는지 지켜보는 것이 중요하다."
+  },
+  {
+    "guid": "9896959",
+    "title": "FinancialJuice: Fed's Bowman: Conditions could change to the upside or downside in 2027\n",
+    "link": "https://www.financialjuice.com/News/9896959/Feds-Bowman-Conditions-could-change-to-the-upside-or-downside-in-2027.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:24:58 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 “2027년에는 상황이 호전되거나 악화될 수 있다”\n"
+  },
+  {
+    "guid": "9896958",
+    "title": "FinancialJuice: Fed's Bowman: I supported last week's rate hike.",
+    "link": "https://www.financialjuice.com/News/9896958/Feds-Bowman-I-supported-last-weeks-rate-hike.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:24:43 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 위원: “저는 지난주 금리 인상을 지지했습니다.”"
+  },
+  {
+    "guid": "9896957",
+    "title": "FinancialJuice: Fed's Bowman: Important to give energy markets time to adjust.\n",
+    "link": "https://www.financialjuice.com/News/9896957/Feds-Bowman-Important-to-give-energy-markets-time-to-adjust.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:23:23 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼, “에너지 시장이 적응할 시간을 주는 것이 중요하다.”\n"
+  },
+  {
+    "guid": "9896956",
+    "title": "FinancialJuice: Fed's Bowman: Important to watch conditions before hiking again\n",
+    "link": "https://www.financialjuice.com/News/9896956/Feds-Bowman-Important-to-watch-conditions-before-hiking-again.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:22:51 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 “추가 금리 인상 전 시장 상황을 주시하는 것이 중요하다”\n"
+  },
+  {
+    "guid": "9896955",
+    "title": "FinancialJuice: French PM survives all of Wednesday's censure votes on budget \n",
+    "link": "https://www.financialjuice.com/News/9896955/French-PM-survives-all-of-Wednesdays-censure-votes-on-budget-.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:20:17 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 프랑스 총리, 수요일 예산안 관련 모든 불신임 표결에서 살아남아 \n"
+  },
+  {
+    "guid": "9896954",
+    "title": "FinancialJuice: Micron and Apple Expand US-Made Memory Partnership, include $8.5B Commitments $AAPL $MU",
+    "link": "https://www.financialjuice.com/News/9896954/Micron-and-Apple-Expand-US-Made-Memory-Partnership-include-85B-Commitments-AAPL-MU.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:19:15 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 마이크론과 애플, 미국산 메모리 협력 확대… 85억 달러 규모 투자 약속 포함 $AAPL $MU"
+  },
+  {
+    "guid": "9896953",
+    "title": "FinancialJuice: Micron and Apple: 5G modem solution production seen beginning 2028 $AAPL",
+    "link": "https://www.financialjuice.com/News/9896953/Micron-and-Apple-5G-modem-solution-production-seen-beginning-2028-AAPL.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:18:24 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 마이크론과 애플: 5G 모뎀 솔루션 생산, 2028년 시작될 전망 $AAPL"
+  },
+  {
+    "guid": "9896935",
+    "title": "FinancialJuice: US Industrial Production YoY Actual 1.8% (Forecast -, Previous 1.70%)",
+    "link": "https://www.financialjuice.com/News/9896935/US-Industrial-Production-YoY-Actual-18-Forecast---Previous-170.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:17:18 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 산업생산 전년 동기 대비 실제 1.8% (예상 -, 이전 1.70%)"
+  },
+  {
+    "guid": "9896934",
+    "title": "FinancialJuice: Micron to Produce First US LPDDR5X, Invest $1B+ in Manassas From 2028 - Apple $AAPL $MU",
+    "link": "https://www.financialjuice.com/News/9896934/Micron-to-Produce-First-US-LPDDR5X-Invest-1B-in-Manassas-From-2028---Apple-AAPL-MU.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:16:21 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 마이크론, 미국 최초의 LPDDR5X 생산 예정… 2028년부터 매나사스에 10억 달러 이상 투자 - 애플 $AAPL $MU"
+  },
+  {
+    "guid": "9896933",
+    "title": "FinancialJuice: JPMorgan: Hawkish Fed Seen as Biggest Risk to Equities Amid Market Deleveraging - FJElite",
+    "link": "https://www.financialjuice.com/News/9896933/JPMorgan-Hawkish-Fed-Seen-as-Biggest-Risk-to-Equities-Amid-Market-Deleveraging---FJElite.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:16:02 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: JP모건: 시장 디레버리징 속에서 매파적인 연준이 주식 시장의 최대 위험 요인으로 꼽혀 - FJElite"
+  },
+  {
+    "guid": "9896932",
+    "title": "FinancialJuice: Micron and Apple expand partnership with American-made memory $AAPL \n",
+    "link": "https://www.financialjuice.com/News/9896932/Micron-and-Apple-expand-partnership-with-American-made-memory-AAPL-.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:15:49 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 마이크론과 애플, 미국산 메모리를 통해 파트너십 확대 $AAPL \n"
+  },
+  {
+    "guid": "9896927",
+    "title": "FinancialJuice: US Industrial Production MoM Actual -0.1% (Forecast 0.1%, Previous -0.4%)",
+    "link": "https://www.financialjuice.com/News/9896927/US-Industrial-Production-MoM-Actual--01-Forecast-01-Previous--04.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:15:18 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 산업생산 전월 대비 실제 -0.1% (예상 0.1%, 전월 -0.4%)"
+  },
+  {
+    "guid": "9896926",
+    "title": "FinancialJuice: US Manufacturing Output MoM Actual -0.2% (Forecast 0.1%, Previous 0.3%)",
+    "link": "https://www.financialjuice.com/News/9896926/US-Manufacturing-Output-MoM-Actual--02-Forecast-01-Previous-03.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:15:18 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 제조업 생산량 전월 대비 실제 -0.2% (예상 0.1%, 전월 0.3%)"
+  },
+  {
+    "guid": "9896925",
+    "title": "FinancialJuice: US Capacity Utilization Actual 76.7% (Forecast 76.8%, Previous 76.4%)",
+    "link": "https://www.financialjuice.com/News/9896925/US-Capacity-Utilization-Actual-767-Forecast-768-Previous-764.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:15:18 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 설비 가동률 실제치 76.7% (예상치 76.8%, 전월치 76.4%)"
+  },
+  {
+    "guid": "9896924",
+    "title": "FinancialJuice: Goldman Sachs: Core PPI Beats Expectations as Energy Drags Headline Lower - FJElite",
+    "link": "https://www.financialjuice.com/News/9896924/Goldman-Sachs-Core-PPI-Beats-Expectations-as-Energy-Drags-Headline-Lower---FJElite.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:14:42 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 골드만삭스: 에너지 부문이 전체 지수를 끌어내린 가운데 핵심 PPI는 예상치를 상회 - FJElite"
+  },
+  {
+    "guid": "9896923",
+    "title": "FinancialJuice: Goldman Sachs: AI Augmentation Lifting Jobs While Substitution Weighs on Hiring - FJElite",
+    "link": "https://www.financialjuice.com/News/9896923/Goldman-Sachs-AI-Augmentation-Lifting-Jobs-While-Substitution-Weighs-on-Hiring---FJElite.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:12:19 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 골드만삭스: AI를 통한 업무 증강은 일자리 창출에 기여하지만, AI에 의한 대체 현상은 채용에 부담을 주고 있다 - FJElite"
+  },
+  {
+    "guid": "9896922",
+    "title": "FinancialJuice: Security researchers push back on AI labs' encryption limits",
+    "link": "https://www.financialjuice.com/News/9896922/Security-researchers-push-back-on-AI-labs-encryption-limits.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:09:35 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 보안 연구진들, AI 연구소의 암호화 제한에 반발"
+  },
+  {
+    "guid": "9896921",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick held up model releases in November - The Information",
+    "link": "https://www.financialjuice.com/News/9896921/US-Commerce-Secretary-Lutnick-held-up-model-releases-in-November---The-Information.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:08:41 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관, 지난 11월 모델 출시를 보류했다 - The Information"
+  },
+  {
+    "guid": "9896920",
+    "title": "FinancialJuice: Fed's Bowman: Possible inflation pressures unwind quickly in 2027",
+    "link": "https://www.financialjuice.com/News/9896920/Feds-Bowman-Possible-inflation-pressures-unwind-quickly-in-2027.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:06:33 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 “2027년에는 잠재적인 인플레이션 압력이 빠르게 해소될 것”"
+  },
+  {
+    "guid": "9896918",
+    "title": "FinancialJuice: Fed's Bowman: Lowering inflation remains my top priority",
+    "link": "https://www.financialjuice.com/News/9896918/Feds-Bowman-Lowering-inflation-remains-my-top-priority.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:06:10 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 “인플레이션 억제가 여전히 최우선 과제”"
+  },
+  {
+    "guid": "9896917",
+    "title": "FinancialJuice: Fed's Bowman: Unemployment rate overstates health of labor market",
+    "link": "https://www.financialjuice.com/News/9896917/Feds-Bowman-Unemployment-rate-overstates-health-of-labor-market.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:05:54 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 “실업률은 노동시장의 건전성을 과대평가하고 있다”"
+  },
+  {
+    "guid": "9896916",
+    "title": "FinancialJuice: Fed's Bowman: More restrictive policy could slow AI build-out",
+    "link": "https://www.financialjuice.com/News/9896916/Feds-Bowman-More-restrictive-policy-could-slow-AI-build-out.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:05:36 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼, “더 긴축적인 통화정책이 AI 인프라 확충을 늦출 수 있다”"
+  },
+  {
+    "guid": "9896915",
+    "title": "FinancialJuice: Fed's Bowman: Prepared to adjust views on appropriate policy path as conditions require",
+    "link": "https://www.financialjuice.com/News/9896915/Feds-Bowman-Prepared-to-adjust-views-on-appropriate-policy-path-as-conditions-require.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:05:17 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼, “상황에 따라 적절한 정책 방향에 대한 견해를 조정할 준비가 되어 있다”"
+  },
+  {
+    "guid": "9896914",
+    "title": "FinancialJuice: Fed's Bowman: Data-center investment returns seem centered on a few large firms, some of which have governance questions which will pose additional risk",
+    "link": "https://www.financialjuice.com/News/9896914/Feds-Bowman-Data-center-investment-returns-seem-centered-on-a-few-large-firms-some-of-which-have-governance-questions-which-will-pose-additional-risk.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 14:05:03 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 보우먼 위원: 데이터센터 투자 수익은 소수의 대기업에 집중된 것으로 보이며, 이들 중 일부는 지배구조 문제가 있어 추가적인 위험 요인이 될 전망이다"
+  },
+  {
     "guid": "9896209",
     "title": "FinancialJuice: Russian defence ministry: conducted extensive strike on Ukraine’s military targets",
     "link": "https://www.financialjuice.com/News/9896209/Russian-defence-ministry-conducted-extensive-strike-on-Ukraines-military-targets.aspx?xy=rss",
