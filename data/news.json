@@ -1,5 +1,805 @@
 [
   {
+    "guid": "9896209",
+    "title": "FinancialJuice: Russian defence ministry: conducted extensive strike on Ukraine’s military targets",
+    "link": "https://www.financialjuice.com/News/9896209/Russian-defence-ministry-conducted-extensive-strike-on-Ukraines-military-targets.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 05:09:34 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 러시아 국방부, 우크라이나 군사 목표물에 대한 대규모 공습 실시"
+  },
+  {
+    "guid": "9896208",
+    "title": "FinancialJuice: EU and UK near steel tariff agreement: Brussels trade negotiator",
+    "link": "https://www.financialjuice.com/News/9896208/EU-and-UK-near-steel-tariff-agreement-Brussels-trade-negotiator.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 05:02:49 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: EU와 영국, 철강 관세 합의 임박: 브뤼셀 무역 협상가"
+  },
+  {
+    "guid": "9896180",
+    "title": "FinancialJuice: India HSBC December manufacturing flash PMI at 56.5, beats forecast 55.9",
+    "link": "https://www.financialjuice.com/News/9896180/India-HSBC-December-manufacturing-flash-PMI-at-565-beats-forecast-559.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 05:00:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 인도 HSBC 12월 제조업 속보 PMI 56.5로, 예상치 55.9를 상회"
+  },
+  {
+    "guid": "9896179",
+    "title": "FinancialJuice: India HSBC December composite flash PMI at 58.2, surpassing forecast of 56.5",
+    "link": "https://www.financialjuice.com/News/9896179/India-HSBC-December-composite-flash-PMI-at-582-surpassing-forecast-of-565.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 05:00:04 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 인도 HSBC 12월 종합 PMI 속보치가 58.2를 기록하며, 56.5였던 전망치를 상회했다"
+  },
+  {
+    "guid": "9896178",
+    "title": "FinancialJuice: India HSBC December services flash PMI at 57.6, beating forecast 55.8",
+    "link": "https://www.financialjuice.com/News/9896178/India-HSBC-December-services-flash-PMI-at-576-beating-forecast-558.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 05:00:04 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 인도 HSBC 12월 서비스업 잠정치 PMI, 57.6을 기록하며 예상치 55.8을 상회"
+  },
+  {
+    "guid": "9896170",
+    "title": "FinancialJuice: South Korea official: potential Trump-Kim discussions may arise at Lee-Trump summit",
+    "link": "https://www.financialjuice.com/News/9896170/South-Korea-official-potential-Trump-Kim-discussions-may-arise-at-Lee-Trump-summit.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 04:33:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 한국 정부 관계자: 이명박-트럼프 정상회담에서 트럼프-김정은 간 논의 가능성이 제기될 수 있다"
+  },
+  {
+    "guid": "9896145",
+    "title": "FinancialJuice: Fireworks approaches $32 billion valuation in funding round led by Atreides, Valor - The Information",
+    "link": "https://www.financialjuice.com/News/9896145/Fireworks-approaches-32-billion-valuation-in-funding-round-led-by-Atreides-Valor---The-Information.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 04:12:09 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: Fireworks, Atreides와 Valor가 주도한 투자 라운드에서 기업 가치 320억 달러에 육박 - The Information"
+  },
+  {
+    "guid": "9896144",
+    "title": "FinancialJuice: Trump exchanged views on Japan, Korean Peninsula: Xinhua",
+    "link": "https://www.financialjuice.com/News/9896144/Trump-exchanged-views-on-Japan-Korean-Peninsula-Xinhua.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 04:08:30 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프, 일본·한반도 문제에 대해 의견을 교환했다: 신화통신"
+  },
+  {
+    "guid": "9896143",
+    "title": "FinancialJuice: Both sides agreed to proceed with chip collaboration: Xinhua",
+    "link": "https://www.financialjuice.com/News/9896143/Both-sides-agreed-to-proceed-with-chip-collaboration-Xinhua.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 04:07:48 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 양측, 반도체 협력 추진에 합의: 신화통신"
+  },
+  {
+    "guid": "9896142",
+    "title": "FinancialJuice: China finance ministry offers 6-month bills at 1.0159% yield: traders",
+    "link": "https://www.financialjuice.com/News/9896142/China-finance-ministry-offers-6-month-bills-at-10159-yield-traders.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 04:07:11 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 중국 재무부, 수익률 1.0159%의 6개월 만기 국채 발행…거래원들"
+  },
+  {
+    "guid": "9896141",
+    "title": "FinancialJuice: Xi outlines China's stance on Taiwan: Xinhua",
+    "link": "https://www.financialjuice.com/News/9896141/Xi-outlines-Chinas-stance-on-Taiwan-Xinhua.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 04:07:11 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 시진핑, 대만에 대한 중국의 입장을 밝히다: 신화통신"
+  },
+  {
+    "guid": "9896140",
+    "title": "FinancialJuice: Should respect each other's essential interests, key concerns: Xinhua",
+    "link": "https://www.financialjuice.com/News/9896140/Should-respect-each-others-essential-interests-key-concerns-Xinhua.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 04:07:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 신화통신 “서로의 핵심 이익과 주요 관심사를 존중해야 한다”"
+  },
+  {
+    "guid": "9896139",
+    "title": "FinancialJuice: China, U.S. should stay dedicated to constructive strategic stability relationship: Xinhua",
+    "link": "https://www.financialjuice.com/News/9896139/China-US-should-stay-dedicated-to-constructive-strategic-stability-relationship-Xinhua.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 04:06:23 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국과 미국, 건설적인 전략적 안정 관계 유지에 전념해야: 신화통신"
+  },
+  {
+    "guid": "9896138",
+    "title": "FinancialJuice: Xi: this year marks a historic, landmark year in China-US relations - Xinhua",
+    "link": "https://www.financialjuice.com/News/9896138/Xi-this-year-marks-a-historic-landmark-year-in-China-US-relations---Xinhua.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 04:05:56 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 시진핑 “올해는 미중 관계에 있어 역사적이고 획기적인 해” - 신화통신"
+  },
+  {
+    "guid": "9896137",
+    "title": "FinancialJuice: Trump has in-depth exchange on China-U.S. relations, common concerns, and reaches key consensus: Xinhua",
+    "link": "https://www.financialjuice.com/News/9896137/Trump-has-in-depth-exchange-on-China-US-relations-common-concerns-and-reaches-key-consensus-Xinhua.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 04:05:14 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프, 미중 관계 및 공동 관심사에 대해 심도 있는 의견을 나누고 핵심 합의 도출: 신화통신"
+  },
+  {
+    "guid": "9896129",
+    "title": "FinancialJuice: Nvidia CEO Jensen Huang admits to relations with more foreign women, sparking concerns - NYT",
+    "link": "https://www.financialjuice.com/News/9896129/Nvidia-CEO-Jensen-Huang-admits-to-relations-with-more-foreign-women-sparking-concerns---NYT.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 03:57:59 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 엔비디아 CEO 젠슨 황, 더 많은 외국인 여성들과의 관계를 인정해 우려 불러일으켜 - NYT"
+  },
+  {
+    "guid": "9896128",
+    "title": "FinancialJuice: New York attorney general investigates Nvidia over Huang’s interests, Megaspeed transactions - WSJ",
+    "link": "https://www.financialjuice.com/News/9896128/New-York-attorney-general-investigates-Nvidia-over-Huangs-interests-Megaspeed-transactions---WSJ.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 03:57:59 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 뉴욕주 법무장관, 황의 이해관계 및 메가스피드 거래와 관련해 엔비디아 조사 착수 - WSJ"
+  },
+  {
+    "guid": "9896110",
+    "title": "FinancialJuice: Missile strike on industrial site in Russia's Perm injures five, governor says",
+    "link": "https://www.financialjuice.com/News/9896110/Missile-strike-on-industrial-site-in-Russias-Perm-injures-five-governor-says.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 03:42:57 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 러시아 페름의 산업 단지에 미사일 공격으로 5명 부상…주지사 발표"
+  },
+  {
+    "guid": "9896109",
+    "title": "FinancialJuice: China's onshore yuan declines to 6.711 per dollar, lowest since Sept. 28",
+    "link": "https://www.financialjuice.com/News/9896109/Chinas-onshore-yuan-declines-to-6711-per-dollar-lowest-since-Sept-28.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 03:42:18 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 중국 온쇼어 위안화, 달러당 6.711까지 하락… 9월 28일 이후 최저치 기록"
+  },
+  {
+    "guid": "9896108",
+    "title": "FinancialJuice: China finance ministry offers 2-month bills at 0.9401% yield: traders",
+    "link": "https://www.financialjuice.com/News/9896108/China-finance-ministry-offers-2-month-bills-at-09401-yield-traders.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 03:42:09 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 중국 재무부, 수익률 0.9401%의 2개월 만기 국채 발행…거래원들"
+  },
+  {
+    "guid": "9896107",
+    "title": "FinancialJuice: Taiwan stocks gain over 2%",
+    "link": "https://www.financialjuice.com/News/9896107/Taiwan-stocks-gain-over-2.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 03:41:16 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 대만 증시, 2% 이상 상승"
+  },
+  {
+    "guid": "9896083",
+    "title": "FinancialJuice: Taiwan stocks rebound to trade 1% higher",
+    "link": "https://www.financialjuice.com/News/9896083/Taiwan-stocks-rebound-to-trade-1-higher.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 03:09:09 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 대만 증시, 반등하며 1% 상승세 기록"
+  },
+  {
+    "guid": "9896043",
+    "title": "FinancialJuice: China finance ministry auctions 1-month deposits at 1.30% yield: statement",
+    "link": "https://www.financialjuice.com/News/9896043/China-finance-ministry-auctions-1-month-deposits-at-130-yield-statement.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 02:32:10 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 중국 재무부, 수익률 1.30%의 1개월 만기 예금 채권 경매 실시: 성명서"
+  },
+  {
+    "guid": "9896042",
+    "title": "FinancialJuice: China's offshore yuan CNH dips to 6.716 per dollar, weakest since Oct. 2",
+    "link": "https://www.financialjuice.com/News/9896042/Chinas-offshore-yuan-CNH-dips-to-6716-per-dollar-weakest-since-Oct-2.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 02:20:56 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 중국의 역외 위안화(CNH)가 달러당 6.716까지 하락하며 10월 2일 이후 최저치를 기록했다."
+  },
+  {
+    "guid": "9895937",
+    "title": "FinancialJuice: China's onshore yuan slides to 6.7072 per dollar, weakest since Sept. 30",
+    "link": "https://www.financialjuice.com/News/9895937/Chinas-onshore-yuan-slides-to-67072-per-dollar-weakest-since-Sept-30.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 01:42:56 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 중국 온쇼어 위안화, 달러당 6.7072까지 하락… 9월 30일 이후 최저치 기록"
+  },
+  {
+    "guid": "9895925",
+    "title": "FinancialJuice: South Korea's won drops 1% against dollar",
+    "link": "https://www.financialjuice.com/News/9895925/South-Koreas-won-drops-1-against-dollar.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 01:21:52 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 한국 원화, 달러 대비 1% 하락"
+  },
+  {
+    "guid": "9895924",
+    "title": "FinancialJuice: China cbank pumps 53.5 billion yuan via overnight reverse repos at 1.25%: statement",
+    "link": "https://www.financialjuice.com/News/9895924/China-cbank-pumps-535-billion-yuan-via-overnight-reverse-repos-at-125-statement.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 01:21:52 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 중국 중앙은행, 1.25% 금리의 하루 만기 역레포를 통해 535억 위안 유동성 공급: 성명서"
+  },
+  {
+    "guid": "9895910",
+    "title": "FinancialJuice: Taiwan shares fall over 2%",
+    "link": "https://www.financialjuice.com/News/9895910/Taiwan-shares-fall-over-2.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 01:07:56 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 대만 증시, 2% 이상 하락"
+  },
+  {
+    "guid": "9895907",
+    "title": "FinancialJuice: Taiwan overnight interbank rate opens at 0.805% versus previous session at 0.805%",
+    "link": "https://www.financialjuice.com/News/9895907/Taiwan-overnight-interbank-rate-opens-at-0805-versus-previous-session-at-0805.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 01:00:54 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 대만 일일 은행간 금리가 0.805%로 개장했으며, 이는 전 거래일 수준인 0.805%와 동일하다."
+  },
+  {
+    "guid": "9895900",
+    "title": "FinancialJuice: South Korea's Lee to meet Trump at Mar-a-Lago: Blue House official",
+    "link": "https://www.financialjuice.com/News/9895900/South-Koreas-Lee-to-meet-Trump-at-Mar-a-Lago-Blue-House-official.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 00:41:44 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 한국 이명박 전 대통령, 마라라고에서 트럼프와 회동 예정: 청와대 관계자"
+  },
+  {
+    "guid": "9895899",
+    "title": "FinancialJuice: South Korea's won drops 1% against dollar",
+    "link": "https://www.financialjuice.com/News/9895899/South-Koreas-won-drops-1-against-dollar.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 00:35:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 한국 원화, 달러 대비 1% 하락"
+  },
+  {
+    "guid": "9895880",
+    "title": "FinancialJuice: Japan S&P Global December flash manufacturing PMI at 54.8 vs 53.6 in November",
+    "link": "https://www.financialjuice.com/News/9895880/Japan-SP-Global-December-flash-manufacturing-PMI-at-548-vs-536-in-November.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 00:30:02 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 S&P 글로벌 12월 제조업 PMI 잠정치, 54.8로 집계… 11월 53.6 대비 상승"
+  },
+  {
+    "guid": "9895879",
+    "title": "FinancialJuice: Japanese Mfg PMI Flash Actual 54.8 (Forecast -, Previous 53.6)",
+    "link": "https://www.financialjuice.com/News/9895879/Japanese-Mfg-PMI-Flash-Actual-548-Forecast---Previous-536.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 00:30:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 제조업 PMI 속보치 54.8 (예상 -, 이전 53.6)"
+  },
+  {
+    "guid": "9895878",
+    "title": "FinancialJuice: Japanese Composite PMI Flash Actual 53 (Forecast -, Previous 51.7)",
+    "link": "https://www.financialjuice.com/News/9895878/Japanese-Composite-PMI-Flash-Actual-53-Forecast---Previous-517.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 00:30:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 종합 PMI 속보치 53 (예상치 -, 이전치 51.7)"
+  },
+  {
+    "guid": "9895877",
+    "title": "FinancialJuice: US Treasury's Bessent confirms extension of swap line with Argentina",
+    "link": "https://www.financialjuice.com/News/9895877/US-Treasurys-Bessent-confirms-extension-of-swap-line-with-Argentina.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 00:29:13 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 미국 재무부의 베센트, 아르헨티나와의 스왑 라인 연장 확인"
+  },
+  {
+    "guid": "9895876",
+    "title": "FinancialJuice: China PBOC to set yuan midpoint at 6.6960 per dollar: Estimate",
+    "link": "https://www.financialjuice.com/News/9895876/China-PBOC-to-set-yuan-midpoint-at-66960-per-dollar-Estimate.aspx?xy=rss",
+    "pubDate": "Wed, 16 Dec 2026 00:22:00 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 중국 인민은행, 위안화 중간 환율을 1달러당 6.6960으로 책정할 전망"
+  },
+  {
+    "guid": "9895857",
+    "title": "FinancialJuice: OpenAI privately urged Congress to scrutinize US data sales to Chinese AI firms: Business Insider",
+    "link": "https://www.financialjuice.com/News/9895857/OpenAI-privately-urged-Congress-to-scrutinize-US-data-sales-to-Chinese-AI-firms-Business-Insider.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:54:40 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 오픈AI, 미국 의회에 중국 AI 기업들에 대한 미국 데이터 판매를 면밀히 조사할 것을 비공개적으로 촉구했다: 비즈니스 인사이더"
+  },
+  {
+    "guid": "9895856",
+    "title": "FinancialJuice: Japan Nov exports rise 11.5% year/year: MOF (poll 15.1%)",
+    "link": "https://www.financialjuice.com/News/9895856/Japan-Nov-exports-rise-115-yearyear-MOF-poll-151.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:50:12 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 11월 수출, 전년 동기 대비 11.5% 증가: 재무성 (예상치 15.1%)"
+  },
+  {
+    "guid": "9895855",
+    "title": "FinancialJuice: Japan Oct core machinery orders rise 6.6% yr/yr, missing poll of 9.5%",
+    "link": "https://www.financialjuice.com/News/9895855/Japan-Oct-core-machinery-orders-rise-66-yryr-missing-poll-of-95.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:50:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 10월 핵심 기계 수주, 전년 동기 대비 6.6% 증가…예상치 9.5%에는 미달"
+  },
+  {
+    "guid": "9895854",
+    "title": "FinancialJuice: Japan Nov exports to Asia climb 15.5% year/year: MOF",
+    "link": "https://www.financialjuice.com/News/9895854/Japan-Nov-exports-to-Asia-climb-155-yearyear-MOF.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:50:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 재무부, 11월 아시아 지역 수출이 전년 동기 대비 15.5% 증가했다고 발표"
+  },
+  {
+    "guid": "9895853",
+    "title": "FinancialJuice: Japan Nov exports to China rise 8.8% year/year: MOF",
+    "link": "https://www.financialjuice.com/News/9895853/Japan-Nov-exports-to-China-rise-88-yearyear-MOF.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:50:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 재무성, 11월 대중 수출 전년 동기 대비 8.8% 증가"
+  },
+  {
+    "guid": "9895846",
+    "title": "FinancialJuice: Japanese Total Trade Balance Actual -1,216.6B (Forecast -602.05B, Previous -476.5B)",
+    "link": "https://www.financialjuice.com/News/9895846/Japanese-Total-Trade-Balance-Actual--12166B-Forecast--60205B-Previous--4765B.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:50:04 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 총무역수지 실제치 -1,216.6B (예상치 -602.05B, 전월치 -476.5B)"
+  },
+  {
+    "guid": "9895852",
+    "title": "FinancialJuice: Japan Nov exports to EU climb 8.9% year/year: MOF",
+    "link": "https://www.financialjuice.com/News/9895852/Japan-Nov-exports-to-EU-climb-89-yearyear-MOF.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:50:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 재무부, 11월 EU 수출이 전년 동기 대비 8.9% 증가했다고 발표"
+  },
+  {
+    "guid": "9895851",
+    "title": "FinancialJuice: Japan Nov trade balance -1.22 trillion yen: MOF (poll: -602.1 billion yen)",
+    "link": "https://www.financialjuice.com/News/9895851/Japan-Nov-trade-balance--122-trillion-yen-MOF-poll--6021-billion-yen.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:50:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 11월 무역수지 -1조 2,200억 엔: 재무성 (예상치: -6,021억 엔)"
+  },
+  {
+    "guid": "9895850",
+    "title": "FinancialJuice: Japan Nov imports rise 27.5% year/year, Ministry of Finance: poll forecast 25.7%",
+    "link": "https://www.financialjuice.com/News/9895850/Japan-Nov-imports-rise-275-yearyear-Ministry-of-Finance-poll-forecast-257.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:50:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 11월 수입, 전년 동기 대비 27.5% 증가… 재무성 발표, 설문조사 예상치는 25.7%"
+  },
+  {
+    "guid": "9895849",
+    "title": "FinancialJuice: Japan Oct core machinery orders rise 0.5% m/m versus 1.3% forecast",
+    "link": "https://www.financialjuice.com/News/9895849/Japan-Oct-core-machinery-orders-rise-05-mm-versus-13-forecast.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:50:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 10월 핵심 기계 수주, 전월 대비 0.5% 증가…예상치 1.3% 하회"
+  },
+  {
+    "guid": "9895848",
+    "title": "FinancialJuice: Japan November exports to US rise 6.6% year on year: MOF",
+    "link": "https://www.financialjuice.com/News/9895848/Japan-November-exports-to-US-rise-66-year-on-year-MOF.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:50:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 재무성, 11월 대미 수출이 전년 동기 대비 6.6% 증가했다고 발표"
+  },
+  {
+    "guid": "9895844",
+    "title": "FinancialJuice: Japanese Exports YoY Actual 11.5% (Forecast 15.2%, Previous 20.5%)",
+    "link": "https://www.financialjuice.com/News/9895844/Japanese-Exports-YoY-Actual-115-Forecast-152-Previous-205.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:50:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 수출 전년 동기 대비 실제 11.5% (예상 15.2%, 이전 20.5%)"
+  },
+  {
+    "guid": "9895843",
+    "title": "FinancialJuice: Japanese Imports YoY Actual 27.5% (Forecast 25%, Previous 21.6%)",
+    "link": "https://www.financialjuice.com/News/9895843/Japanese-Imports-YoY-Actual-275-Forecast-25-Previous-216.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:50:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 수입액 전년 동기 대비 실제 27.5% (예상 25%, 이전 21.6%)"
+  },
+  {
+    "guid": "9895842",
+    "title": "FinancialJuice: Japanese Core Machinery Orders MoM Actual 0.5% (Forecast 1.5%, Previous -0.3%)",
+    "link": "https://www.financialjuice.com/News/9895842/Japanese-Core-Machinery-Orders-MoM-Actual-05-Forecast-15-Previous--03.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:50:02 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 핵심 기계 수주, 전월 대비 실제 0.5% (예상 1.5%, 전월 -0.3%)"
+  },
+  {
+    "guid": "9895841",
+    "title": "FinancialJuice: Japanese Core Machinery Orders YoY Actual 6.6% (Forecast 10.2%, Previous 13.4%)",
+    "link": "https://www.financialjuice.com/News/9895841/Japanese-Core-Machinery-Orders-YoY-Actual-66-Forecast-102-Previous-134.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:50:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 핵심 기계 수주, 전년 동기 대비 6.6% 증가 (예상 10.2%, 전월 13.4%)"
+  },
+  {
+    "guid": "9895840",
+    "title": "FinancialJuice: IMF staff report: trims Argentina 2027 GDP growth forecast to 3.0% from 3.5% in October WEO",
+    "link": "https://www.financialjuice.com/News/9895840/IMF-staff-report-trims-Argentina-2027-GDP-growth-forecast-to-30-from-35-in-October-WEO.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:49:58 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: IMF 직원 보고서: 아르헨티나의 2027년 GDP 성장률 전망치를 지난 10월 세계경제전망(WEO)에서 제시한 3.5%에서 3.0%로 하향 조정"
+  },
+  {
+    "guid": "9895839",
+    "title": "FinancialJuice: IMF staff report: cuts Argentina 2026 GDP forecast to 1.0% from 2.1% in October WEO",
+    "link": "https://www.financialjuice.com/News/9895839/IMF-staff-report-cuts-Argentina-2026-GDP-forecast-to-10-from-21-in-October-WEO.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:48:21 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: IMF 직원 보고서: 아르헨티나의 2026년 GDP 성장률 전망치를 지난 10월 세계경제전망(WEO)에서 제시한 2.1%에서 1.0%로 하향 조정"
+  },
+  {
+    "guid": "9895833",
+    "title": "FinancialJuice: IMF staff report: Argentina's cash primary surplus projected at 1.4% of GDP in 2026, stable in 2027",
+    "link": "https://www.financialjuice.com/News/9895833/IMF-staff-report-Argentinas-cash-primary-surplus-projected-at-14-of-GDP-in-2026-stable-in-2027.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:44:24 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: IMF 직원 보고서: 2026년 아르헨티나의 현금 기준 1차 흑자, GDP 대비 1.4%로 전망… 2027년에는 안정세 유지"
+  },
+  {
+    "guid": "9895832",
+    "title": "FinancialJuice: IMF staff report: projects Argentina's end-2027 inflation at 20% versus previous 12.5% estimate",
+    "link": "https://www.financialjuice.com/News/9895832/IMF-staff-report-projects-Argentinas-end-2027-inflation-at-20-versus-previous-125-estimate.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:42:52 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: IMF 직원 보고서: 아르헨티나의 2027년 말 인플레이션율을 기존 전망치인 12.5%에서 20%로 상향 조정"
+  },
+  {
+    "guid": "9895831",
+    "title": "FinancialJuice: IMF staff report: Argentina missed end-June primary surplus goal by 574 billion pesos",
+    "link": "https://www.financialjuice.com/News/9895831/IMF-staff-report-Argentina-missed-end-June-primary-surplus-goal-by-574-billion-pesos.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:41:54 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: IMF 직원 보고서: 아르헨티나, 6월 말 1차 재정 흑자 목표치에서 5,740억 페소 미달"
+  },
+  {
+    "guid": "9895830",
+    "title": "FinancialJuice: IMF staff report: Argentina's 2027 financing baseline includes $5 billion in local-law foreign currency bonds, $1.2 billion in loans supported by official creditors",
+    "link": "https://www.financialjuice.com/News/9895830/IMF-staff-report-Argentinas-2027-financing-baseline-includes-5-billion-in-local-law-foreign-currency-bonds-12-billion-in-loans-supported-by-official-creditors.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:39:08 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: IMF 직원 보고서: 아르헨티나의 2027년 자금 조달 기준 시나리오에는 현지 법에 따라 발행된 외화 채권 50억 달러와 공식 채권자들이 지원하는 대출 12억 달러가 포함되어 있다"
+  },
+  {
+    "guid": "9895829",
+    "title": "FinancialJuice: IMF staff report: argentina financing baseline excludes foreign-law bond sales in 2027, $10 billion in 2028",
+    "link": "https://www.financialjuice.com/News/9895829/IMF-staff-report-argentina-financing-baseline-excludes-foreign-law-bond-sales-in-2027-10-billion-in-2028.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:38:18 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: IMF 직원 보고서: 아르헨티나 자금 조달 기준 시나리오에는 2027년 외국법 적용 채권 발행 및 2028년 100억 달러 규모의 발행이 제외됨"
+  },
+  {
+    "guid": "9895828",
+    "title": "FinancialJuice: Japan PM Takaichi: told China's Xi Japan ready to assist in earthquake relief efforts",
+    "link": "https://www.financialjuice.com/News/9895828/Japan-PM-Takaichi-told-Chinas-Xi-Japan-ready-to-assist-in-earthquake-relief-efforts.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:36:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 타카이치 일본 총리, 중국의 시진핑 주석에게 일본이 지진 구호 활동에 협력할 준비가 되어 있다고 전해"
+  },
+  {
+    "guid": "9895827",
+    "title": "FinancialJuice: IMF: Argentina implements further changes to draw new investment flows",
+    "link": "https://www.financialjuice.com/News/9895827/IMF-Argentina-implements-further-changes-to-draw-new-investment-flows.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:34:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: IMF, 아르헨티나가 새로운 투자 유입을 유도하기 위해 추가 개혁을 시행 중"
+  },
+  {
+    "guid": "9895826",
+    "title": "FinancialJuice: IMF on Argentina: alterations to fx regime since second review have been limited",
+    "link": "https://www.financialjuice.com/News/9895826/IMF-on-Argentina-alterations-to-fx-regime-since-second-review-have-been-limited.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:34:06 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: IMF, 아르헨티나에 대해 “2차 검토 이후 외환 제도 변경은 제한적이었다”고 평가"
+  },
+  {
+    "guid": "9895825",
+    "title": "FinancialJuice: Japan PM Takaichi: requested Trump’s aid to free Japanese journalist held by Russia",
+    "link": "https://www.financialjuice.com/News/9895825/Japan-PM-Takaichi-requested-Trumps-aid-to-free-Japanese-journalist-held-by-Russia.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:33:40 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 타카이치 일본 총리, 러시아에 억류된 일본인 기자의 석방을 위해 트럼프 대통령에게 지원을 요청"
+  },
+  {
+    "guid": "9895824",
+    "title": "FinancialJuice: IMF on Argentina: also approved waiver for missing end-June 2026 performance target",
+    "link": "https://www.financialjuice.com/News/9895824/IMF-on-Argentina-also-approved-waiver-for-missing-end-June-2026-performance-target.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:32:44 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: IMF, 아르헨티나 관련: 2026년 6월 말 성과 목표 미달에 대한 면제 조치도 승인"
+  },
+  {
+    "guid": "9895823",
+    "title": "FinancialJuice: IMF: structural and institutional reform agenda in Argentina has intensified with approval of enhanced central bank charter",
+    "link": "https://www.financialjuice.com/News/9895823/IMF-structural-and-institutional-reform-agenda-in-Argentina-has-intensified-with-approval-of-enhanced-central-bank-charter.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:32:36 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: IMF, 중앙은행 헌장 개정안 승인에 따라 아르헨티나의 구조적·제도적 개혁 과제가 본격화되었다"
+  },
+  {
+    "guid": "9895812",
+    "title": "FinancialJuice: IMF on Argentina: board decision allows immediate payout of about $900 million",
+    "link": "https://www.financialjuice.com/News/9895812/IMF-on-Argentina-board-decision-allows-immediate-payout-of-about-900-million.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:32:10 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: IMF, 아르헨티나 관련: 이사회 결정에 따라 약 9억 달러 즉시 지급 가능"
+  },
+  {
+    "guid": "9895811",
+    "title": "FinancialJuice: IMF: board finishes third evaluation of extended arrangement under extended fund facility with Argentina",
+    "link": "https://www.financialjuice.com/News/9895811/IMF-board-finishes-third-evaluation-of-extended-arrangement-under-extended-fund-facility-with-Argentina.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:31:43 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: IMF, 아르헨티나와의 확장금융기금(EFF) 하에서 체결된 확장 협정에 대한 제3차 평가를 이사회가 마무리했다"
+  },
+  {
+    "guid": "9895807",
+    "title": "FinancialJuice: Japan PM Takaichi tells Trump Japan to reveal new national security strategy soon",
+    "link": "https://www.financialjuice.com/News/9895807/Japan-PM-Takaichi-tells-Trump-Japan-to-reveal-new-national-security-strategy-soon.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:30:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 타카이치 일본 총리, 트럼프에게 일본이 조만간 새로운 국가안보전략을 발표할 것이라고 전해"
+  },
+  {
+    "guid": "9895805",
+    "title": "FinancialJuice: Japan PM Takaichi: outlined Japan’s planned update to national security strategy to President Trump",
+    "link": "https://www.financialjuice.com/News/9895805/Japan-PM-Takaichi-outlined-Japans-planned-update-to-national-security-strategy-to-President-Trump.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:28:43 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 타카이치 일본 총리, 트럼프 대통령에게 일본의 국가안보전략 개정 계획을 설명"
+  },
+  {
+    "guid": "9895804",
+    "title": "FinancialJuice: Australian court directs two Cofco subsidiaries to pay A$15 million for manipulating wheat futures prices",
+    "link": "https://www.financialjuice.com/News/9895804/Australian-court-directs-two-Cofco-subsidiaries-to-pay-A15-million-for-manipulating-wheat-futures-prices.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:27:09 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 호주 법원, 밀 선물 가격 조작 혐의로 코프코(Cofco) 계열사 2곳에 1,500만 호주 달러 배상 명령"
+  },
+  {
+    "guid": "9895803",
+    "title": "FinancialJuice: Japan PM Takaichi calls on EU to treat Japan-made electric vehicles same as those built in EU",
+    "link": "https://www.financialjuice.com/News/9895803/Japan-PM-Takaichi-calls-on-EU-to-treat-Japan-made-electric-vehicles-same-as-those-built-in-EU.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:26:48 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 타카이치 일본 총리, EU에 일본산 전기차에 대해 EU산 전기차와 동등한 대우를 해줄 것을 촉구"
+  },
+  {
+    "guid": "9895802",
+    "title": "FinancialJuice: Japan PM Takaichi: called on G20 for unified response to critical mineral supply limits",
+    "link": "https://www.financialjuice.com/News/9895802/Japan-PM-Takaichi-called-on-G20-for-unified-response-to-critical-mineral-supply-limits.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:25:24 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 타카이치 일본 총리, G20에 핵심 광물 공급 제한에 대한 통합 대응 촉구"
+  },
+  {
+    "guid": "9895801",
+    "title": "FinancialJuice: Japan PM Takaichi flagged concerns over arbitrary export limits on critical minerals, urged coordinated action at G20 meeting",
+    "link": "https://www.financialjuice.com/News/9895801/Japan-PM-Takaichi-flagged-concerns-over-arbitrary-export-limits-on-critical-minerals-urged-coordinated-action-at-G20-meeting.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:21:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 타카이치 일본 총리, 핵심 광물에 대한 자의적인 수출 제한에 대한 우려를 제기하며 G20 회의에서 공동 대응을 촉구했다"
+  },
+  {
+    "guid": "9895781",
+    "title": "FinancialJuice: alkami technology: product, engineering, and support to operate as single unit under Benjamin Conant, chief product and technology officer",
+    "link": "https://www.financialjuice.com/News/9895781/alkami-technology-product-engineering-and-support-to-operate-as-single-unit-under-Benjamin-Conant-chief-product-and-technology-officer.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:04:21 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 알카미 테크놀로지: 제품, 엔지니어링, 지원 부서가 최고 제품·기술 책임자(CPTO)인 벤자민 코넌트의 지휘 아래 하나의 조직으로 통합 운영될 예정"
+  },
+  {
+    "guid": "9895780",
+    "title": "FinancialJuice: Alkami Technology combines commercial, operations, and growth teams under Nathaniel Harley",
+    "link": "https://www.financialjuice.com/News/9895780/Alkami-Technology-combines-commercial-operations-and-growth-teams-under-Nathaniel-Harley.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:03:07 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 알카미 테크놀로지가 네이선리얼 할리(Nathaniel Harley)의 지휘 아래 영업, 운영, 성장 팀을 통합했다"
+  },
+  {
+    "guid": "9895771",
+    "title": "FinancialJuice: Korea's Nov unemployment rate unadjusted 2.6% vs 2.5% in Oct: data ministry",
+    "link": "https://www.financialjuice.com/News/9895771/Koreas-Nov-unemployment-rate-unadjusted-26-vs-25-in-Oct-data-ministry.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:00:03 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 통계청 발표에 따르면, 한국의 11월 실업률(계절 조정 전)은 2.6%로, 10월의 2.5%보다 상승했다."
+  },
+  {
+    "guid": "9895770",
+    "title": "FinancialJuice: S.Korea's November employment rises 94,000 year on year vs 139,000 in October: data ministry",
+    "link": "https://www.financialjuice.com/News/9895770/SKoreas-November-employment-rises-94000-year-on-year-vs-139000-in-October-data-ministry.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:00:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 한국 11월 고용 증가폭, 전년 동기 대비 9만 4천 명… 10월 13만 9천 명 대비 감소: 고용노동부"
+  },
+  {
+    "guid": "9895769",
+    "title": "FinancialJuice: S. Korean Unemployment Rate Actual 2.6% (Forecast 2.5%, Previous 2.5%)",
+    "link": "https://www.financialjuice.com/News/9895769/S-Korean-Unemployment-Rate-Actual-26-Forecast-25-Previous-25.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 23:00:00 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 한국 실업률, 실제 2.6% (예상 2.5%, 전월 2.5%)"
+  },
+  {
+    "guid": "9895768",
+    "title": "FinancialJuice: Trump: Putin wants to broker deal with Russia, Zelenskiy less convinced",
+    "link": "https://www.financialjuice.com/News/9895768/Trump-Putin-wants-to-broker-deal-with-Russia-Zelenskiy-less-convinced.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:56:36 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “푸틴, 러시아와의 협상 중재 원해… 젤렌스키, 그다지 확신하지 않아”"
+  },
+  {
+    "guid": "9895767",
+    "title": "FinancialJuice: Trump: Zelenskiy must face an election",
+    "link": "https://www.financialjuice.com/News/9895767/Trump-Zelenskiy-must-face-an-election.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:48:22 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “젤렌스키 대통령은 선거에 나서야 한다”"
+  },
+  {
+    "guid": "9895756",
+    "title": "FinancialJuice: Trump on Zelenskiy: If he wants to resign, let him",
+    "link": "https://www.financialjuice.com/News/9895756/Trump-on-Zelenskiy-If-he-wants-to-resign-let-him.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:41:46 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프, 젤렌스키에 대해 “사임하고 싶다면 그렇게 하도록 놔둬라”"
+  },
+  {
+    "guid": "9895755",
+    "title": "FinancialJuice: Trump: Nvidia situation has definitely damaged the economy",
+    "link": "https://www.financialjuice.com/News/9895755/Trump-Nvidia-situation-has-definitely-damaged-the-economy.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:37:09 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “엔비디아 사태가 경제에 확실히 타격을 입혔다”"
+  },
+  {
+    "guid": "9895754",
+    "title": "FinancialJuice: Japan PM Takaichi talks with US President Trump for about 35 minutes on sidelines of G20, NHK reports citing Japan government",
+    "link": "https://www.financialjuice.com/News/9895754/Japan-PM-Takaichi-talks-with-US-President-Trump-for-about-35-minutes-on-sidelines-of-G20-NHK-reports-citing-Japan-government.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:36:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: NHK가 일본 정부를 인용해 보도한 바에 따르면, 타카이치 일본 총리가 G20 회의 기간 중 트럼프 미국 대통령과 약 35분간 비공식 회담을 가졌다."
+  },
+  {
+    "guid": "9895753",
+    "title": "FinancialJuice: Trump: spoke with Xi about Nvidia's Huang",
+    "link": "https://www.financialjuice.com/News/9895753/Trump-spoke-with-Xi-about-Nvidias-Huang.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:35:26 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프, 엔비디아의 황에 대해 시 주석과 논의했다"
+  },
+  {
+    "guid": "9895734",
+    "title": "FinancialJuice: Trump: my ties with Putin are positive",
+    "link": "https://www.financialjuice.com/News/9895734/Trump-my-ties-with-Putin-are-positive.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:31:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “푸틴과의 관계는 긍정적이다”"
+  },
+  {
+    "guid": "9895722",
+    "title": "FinancialJuice: Amazon to face labor grievance over Chicago-area delivery drivers, NLRB emails reveal",
+    "link": "https://www.financialjuice.com/News/9895722/Amazon-to-face-labor-grievance-over-Chicago-area-delivery-drivers-NLRB-emails-reveal.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:20:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: NLRB 이메일 공개로 드러난 아마존, 시카고 지역 배송 기사들의 노동 불만 제기에 직면할 전망"
+  },
+  {
+    "guid": "9895708",
+    "title": "FinancialJuice: Trump: there is a chance we will do them jointly",
+    "link": "https://www.financialjuice.com/News/9895708/Trump-there-is-a-chance-we-will-do-them-jointly.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:17:16 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “두 가지를 함께 진행할 가능성이 있다”"
+  },
+  {
+    "guid": "9895707",
+    "title": "FinancialJuice: Trump: AI guardrails may be key topic in discussions with China’s Xi",
+    "link": "https://www.financialjuice.com/News/9895707/Trump-AI-guardrails-may-be-key-topic-in-discussions-with-Chinas-Xi.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:16:31 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “AI 규제 방안, 중국 시진핑 주석과의 논의에서 핵심 의제가 될 수 있다”"
+  },
+  {
+    "guid": "9895705",
+    "title": "FinancialJuice: Grand jury declines to indict former FBI director James Comey over classified leak last week: source",
+    "link": "https://www.financialjuice.com/News/9895705/Grand-jury-declines-to-indict-former-FBI-director-James-Comey-over-classified-leak-last-week-source.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:14:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 대배심, 지난주 기밀 유출 사건과 관련해 제임스 코미 전 FBI 국장에 대한 기소를 기각했다: 소식통"
+  },
+  {
+    "guid": "9895704",
+    "title": "FinancialJuice: Trump: Venezuela to free all political detainees",
+    "link": "https://www.financialjuice.com/News/9895704/Trump-Venezuela-to-free-all-political-detainees.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:10:41 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “베네수엘라, 모든 정치적 수감자 석방할 것”"
+  },
+  {
+    "guid": "9895685",
+    "title": "FinancialJuice: Australian Services PMI Flash Actual 42.4 (Forecast -, Previous 46.3)",
+    "link": "https://www.financialjuice.com/News/9895685/Australian-Services-PMI-Flash-Actual-424-Forecast---Previous-463.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 호주 서비스업 PMI 속보치 42.4 (예상치 -, 이전치 46.3)"
+  },
+  {
+    "guid": "9895684",
+    "title": "FinancialJuice: Australian Composite PMI Flash Actual 42.4 (Forecast -, Previous 46.3)",
+    "link": "https://www.financialjuice.com/News/9895684/Australian-Composite-PMI-Flash-Actual-424-Forecast---Previous-463.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 호주 종합 PMI 속보치 42.4 (예상치 -, 전월치 46.3)"
+  },
+  {
+    "guid": "9895683",
+    "title": "FinancialJuice: Australian Manufacturing PMI Flash Actual 45.7 (Forecast -, Previous 49.1)",
+    "link": "https://www.financialjuice.com/News/9895683/Australian-Manufacturing-PMI-Flash-Actual-457-Forecast---Previous-491.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 22:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 호주 제조업 PMI 속보치 45.7 (예상치 -, 이전치 49.1)"
+  },
+  {
+    "guid": "9895682",
+    "title": "FinancialJuice: Trump: Will talk about AI with China’s President Xi.",
+    "link": "https://www.financialjuice.com/News/9895682/Trump-Will-talk-about-AI-with-Chinas-President-Xi.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 21:59:07 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “중국 시진핑 주석과 인공지능(AI)에 대해 논의할 것”"
+  },
+  {
+    "guid": "9895681",
+    "title": "FinancialJuice: President Trump Hosts a Press Conference\n",
+    "link": "https://www.financialjuice.com/News/9895681/President-Trump-Hosts-a-Press-Conference.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 21:51:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 대통령, 기자회견 주재\n"
+  },
+  {
+    "guid": "9895680",
+    "title": "FinancialJuice: Google: Releasing Gemini Decision 2, our latest decision model - Blog; costs $0.10 per 1m input tokens\n",
+    "link": "https://www.financialjuice.com/News/9895680/Google-Releasing-Gemini-Decision-2-our-latest-decision-model---Blog-costs-010-per-1m-input-tokens.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 21:50:18 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 구글, 최신 의사결정 모델 ‘Gemini Decision 2’ 출시 - 블로그; 입력 토큰 100만 개당 0.10달러의 비용이 발생합니다\n"
+  },
+  {
+    "guid": "9895677",
+    "title": "FinancialJuice: US API Distillate Stock Change Actual 0.255M (Forecast -, Previous 5.3M)",
+    "link": "https://www.financialjuice.com/News/9895677/US-API-Distillate-Stock-Change-Actual-0255M-Forecast---Previous-53M.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 21:46:39 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 API 증류유 재고 변동량, 실제 0.255M (예상 -, 전월 5.3M)"
+  },
+  {
+    "guid": "9895676",
+    "title": "FinancialJuice: US API Gasoline Stock Change Actual 0.495M (Forecast -, Previous 5.1M)",
+    "link": "https://www.financialjuice.com/News/9895676/US-API-Gasoline-Stock-Change-Actual-0495M-Forecast---Previous-51M.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 21:46:28 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 API 휘발유 재고 변동량, 실제 0.495M (예상 -, 전월 5.1M)"
+  },
+  {
+    "guid": "9895675",
+    "title": "FinancialJuice: US API Cushing Stock Change Actual -0.695M (Forecast -, Previous -0.4M)",
+    "link": "https://www.financialjuice.com/News/9895675/US-API-Cushing-Stock-Change-Actual--0695M-Forecast---Previous--04M.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 21:46:17 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 API 쿠싱 재고 변동 실적 -0.695M (예상 -, 전월 -0.4M)"
+  },
+  {
+    "guid": "9895674",
+    "title": "FinancialJuice: US API Crude Stock Change Actual -1.432M (Forecast 0.5M, Previous 2.2M)",
+    "link": "https://www.financialjuice.com/News/9895674/US-API-Crude-Stock-Change-Actual--1432M-Forecast-05M-Previous-22M.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 21:45:54 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 API 원유 재고 변동량, 실제 -143만 배럴 (예상 50만 배럴, 전월 220만 배럴)"
+  },
+  {
+    "guid": "9895670",
+    "title": "FinancialJuice: Anthropic: Believe embedded evaluation should be required across the industry, urge policymakers to pass such laws in 2027. $ANT",
+    "link": "https://www.financialjuice.com/News/9895670/Anthropic-Believe-embedded-evaluation-should-be-required-across-the-industry-urge-policymakers-to-pass-such-laws-in-2027-ANT.aspx?xy=rss",
+    "pubDate": "Tue, 15 Dec 2026 21:37:51 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 앤트로픽(Anthropic), 업계 전반에 걸쳐 내장형 평가가 의무화되어야 한다고 주장하며, 정책 입안자들에게 2027년까지 관련 법안을 통과시킬 것을 촉구. $ANT"
+  },
+  {
     "guid": "9894853",
     "title": "FinancialJuice: JPMorgan cuts target price of Chevron to $222 from $261",
     "link": "https://www.financialjuice.com/News/9894853/JPMorgan-cuts-target-price-of-Chevron-to-222-from-261.aspx?xy=rss",
