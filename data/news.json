@@ -1,5 +1,805 @@
 [
   {
+    "guid": "9899342",
+    "title": "FinancialJuice: Microsoft withheld Copilot figure after seat growth slowed sharply; ended September with ~38m paid seats for Copilot - The Information.",
+    "link": "https://www.financialjuice.com/News/9899342/Microsoft-withheld-Copilot-figure-after-seat-growth-slowed-sharply-ended-September-with-38m-paid-seats-for-Copilot---The-Information.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 17:22:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 마이크로소프트, 코파일럿 사용자 수 증가세가 급격히 둔화되자 관련 수치 공개를 보류… 9월 말 기준 코파일럿 유료 사용자 수 약 3,800만 명 기록 - The Information."
+  },
+  {
+    "guid": "9899341",
+    "title": "FinancialJuice: US State Department takes some systems offline following 'potential security incident' - Internal Memo.",
+    "link": "https://www.financialjuice.com/News/9899341/US-State-Department-takes-some-systems-offline-following-potential-security-incident---Internal-Memo.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 17:21:46 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 국무부, ‘잠재적 보안 사고’로 일부 시스템 가동 중단 - 내부 메모."
+  },
+  {
+    "guid": "9899340",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick hearing is over.",
+    "link": "https://www.financialjuice.com/News/9899340/US-Commerce-Secretary-Lutnick-hearing-is-over.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 17:19:12 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관의 청문회가 끝났다."
+  },
+  {
+    "guid": "9899339",
+    "title": "FinancialJuice: US AG Blanche: Not aware of any immediate Alice Huang charges.\n",
+    "link": "https://www.financialjuice.com/News/9899339/US-AG-Blanche-Not-aware-of-any-immediate-Alice-Huang-charges.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 17:18:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 블랑쉬 미국 법무장관: 앨리스 황에 대한 당면한 기소 사항은 없는 것으로 알고 있다.\n"
+  },
+  {
+    "guid": "9899322",
+    "title": "FinancialJuice: US Senator Tim Scott: Will propose codifying the affiliates rule.\n",
+    "link": "https://www.financialjuice.com/News/9899322/US-Senator-Tim-Scott-Will-propose-codifying-the-affiliates-rule.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 17:16:44 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 팀 스콧 미국 상원의원: 제휴사 규정을 법제화할 것을 제안할 예정이다.\n"
+  },
+  {
+    "guid": "9899319",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: US Treasury Secretary Bessent is in charge of export control policy, and he is an implementer.",
+    "link": "https://www.financialjuice.com/News/9899319/US-Commerce-Secretary-Lutnick-US-Treasury-Secretary-Bessent-is-in-charge-of-export-control-policy-and-he-is-an-implementer.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 17:09:48 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 베센트 미국 재무장관이 수출 통제 정책을 총괄하고 있으며, 그는 이를 실행하는 역할을 맡고 있다."
+  },
+  {
+    "guid": "9899318",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Trump, Bessent, and Greer lead China export controls.",
+    "link": "https://www.financialjuice.com/News/9899318/US-Commerce-Secretary-Lutnick-Trump-Bessent-and-Greer-lead-China-export-controls.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 17:09:14 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 트럼프, 베센트, 그리어가 중국의 수출 통제 조치를 주도하고 있다."
+  },
+  {
+    "guid": "9899317",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Jensen Huang was no fan of my actions. $NVDA",
+    "link": "https://www.financialjuice.com/News/9899317/US-Commerce-Secretary-Lutnick-Jensen-Huang-was-no-fan-of-my-actions-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 17:08:33 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 젠슨 황은 내 행보를 달가워하지 않았다. $NVDA"
+  },
+  {
+    "guid": "9899316",
+    "title": "FinancialJuice: Lawmakers write tech firms including Meta and SpaceXAI - Politico. $SPCX $META",
+    "link": "https://www.financialjuice.com/News/9899316/Lawmakers-write-tech-firms-including-Meta-and-SpaceXAI---Politico-SPCX-META.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 17:04:47 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 의원들, 메타와 스페이스XAI 등 기술 기업들에 서한 보내 - Politico. $SPCX $META"
+  },
+  {
+    "guid": "9899315",
+    "title": "FinancialJuice: OpenAI, Google, and Meta queried over AI threat to privacy - Politico. $GOOGL $META",
+    "link": "https://www.financialjuice.com/News/9899315/OpenAI-Google-and-Meta-queried-over-AI-threat-to-privacy---Politico-GOOGL-META.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 17:04:13 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: OpenAI, 구글, 메타, AI가 사생활에 미치는 위협에 대해 질의받다 - Politico. $GOOGL $META"
+  },
+  {
+    "guid": "9899314",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: You can't let Nvidia and AMD off the hook. They must know where their chips are. $NVDA $AMD",
+    "link": "https://www.financialjuice.com/News/9899314/US-Commerce-Secretary-Lutnick-You-cant-let-Nvidia-and-AMD-off-the-hook-They-must-know-where-their-chips-are-NVDA-AMD.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 17:03:40 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 엔비디아와 AMD를 그냥 내버려 둘 수는 없다. 두 회사는 자사 칩의 행방을 반드시 파악하고 있어야 한다. $NVDA $AMD"
+  },
+  {
+    "guid": "9899310",
+    "title": "FinancialJuice: UK's PM Burnham: Have developed good personal relations with Trump.",
+    "link": "https://www.financialjuice.com/News/9899310/UKs-PM-Burnham-Have-developed-good-personal-relations-with-Trump.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 17:00:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 버넘 영국 총리, “트럼프 대통령과 좋은 개인적 관계를 쌓았다.”"
+  },
+  {
+    "guid": "9899309",
+    "title": "FinancialJuice: US 30-yr fixed rate mortgage averages 7.15% in Dec 17 week vs 7.23% prior week - Freddie Mac.",
+    "link": "https://www.financialjuice.com/News/9899309/US-30-yr-fixed-rate-mortgage-averages-715-in-Dec-17-week-vs-723-prior-week---Freddie-Mac.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 17:00:23 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 프레디 맥에 따르면, 12월 17일 주 미국 30년 만기 고정금리 모기지 평균 금리는 전주 7.23% 대비 7.15%를 기록했다."
+  },
+  {
+    "guid": "9899307",
+    "title": "FinancialJuice: Israeli FM Lapid visited Abu Dhabi, met with Emirati FM - Axios.",
+    "link": "https://www.financialjuice.com/News/9899307/Israeli-FM-Lapid-visited-Abu-Dhabi-met-with-Emirati-FM---Axios.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:58:13 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 라피드 이스라엘 외무장관, 아부다비 방문해 아랍에미리트 외무장관과 회동 - Axios."
+  },
+  {
+    "guid": "9899306",
+    "title": "FinancialJuice: Fitch Ratings: Rising AI use could pressure European banks' deposit costs",
+    "link": "https://www.financialjuice.com/News/9899306/Fitch-Ratings-Rising-AI-use-could-pressure-European-banks-deposit-costs.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:57:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 피치 레이팅스: AI 활용 증가로 유럽 은행들의 예금 조달 비용에 부담이 가중될 수 있다"
+  },
+  {
+    "guid": "9899305",
+    "title": "FinancialJuice: UK's PM Burnham: The UK state is quite bloated at the national level.",
+    "link": "https://www.financialjuice.com/News/9899305/UKs-PM-Burnham-The-UK-state-is-quite-bloated-at-the-national-level.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:49:14 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 버넘 영국 총리: 영국 정부는 국가 차원에서 상당히 비대해져 있다."
+  },
+  {
+    "guid": "9899290",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: If China ever attacks Taiwan, we are in big trouble.",
+    "link": "https://www.financialjuice.com/News/9899290/US-Commerce-Secretary-Lutnick-If-China-ever-attacks-Taiwan-we-are-in-big-trouble.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:45:58 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: “만약 중국이 대만을 공격한다면, 우리는 큰 곤경에 처하게 될 것이다.”"
+  },
+  {
+    "guid": "9899283",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Never asked staff to delay, narrow, or discontinue probe or enforcement action involving Megaspeed",
+    "link": "https://www.financialjuice.com/News/9899283/US-Commerce-Secretary-Lutnick-Never-asked-staff-to-delay-narrow-or-discontinue-probe-or-enforcement-action-involving-Megaspeed.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:39:30 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 메가스피드와 관련된 조사나 집행 조치를 지연하거나, 범위를 축소하거나, 중단하도록 직원들에게 요청한 적이 없다"
+  },
+  {
+    "guid": "9899280",
+    "title": "FinancialJuice: US 4-Week Bill Auction",
+    "link": "https://www.financialjuice.com/News/9899280/US-4-Week-Bill-Auction.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:33:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 4주물 국채 입찰"
+  },
+  {
+    "guid": "9899279",
+    "title": "FinancialJuice: Traders add to BoE rate bets; favor three 25bps hikes next year.",
+    "link": "https://www.financialjuice.com/News/9899279/Traders-add-to-BoE-rate-bets-favor-three-25bps-hikes-next-year.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:32:55 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 트레이더들, 영란은행(BoE) 금리 인상 전망에 대한 베팅을 확대하며, 내년에 25bps 인상 3회를 예상하고 있다."
+  },
+  {
+    "guid": "9899268",
+    "title": "FinancialJuice: US 4-Week Bill High Yield Actual 4.135% (Forecast -, Previous 4.105%)",
+    "link": "https://www.financialjuice.com/News/9899268/US-4-Week-Bill-High-Yield-Actual-4135-Forecast---Previous-4105.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:31:53 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 미국 4주물 국채 고수익률 실제 4.135% (예상 -, 이전 4.105%)"
+  },
+  {
+    "guid": "9899267",
+    "title": "FinancialJuice: US 4-Week Bill Bid-to-Cover Actual 2.94 (Forecast -, Previous 2.920)",
+    "link": "https://www.financialjuice.com/News/9899267/US-4-Week-Bill-Bid-to-Cover-Actual-294-Forecast---Previous-2920.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:31:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 4주물 단기국채 입찰 경쟁률 실제 2.94 (예상 -, 이전 2.920)"
+  },
+  {
+    "guid": "9899263",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Don't know if Jensen Huang was aligned with Alice Huang on smuggling. $NVDA",
+    "link": "https://www.financialjuice.com/News/9899263/US-Commerce-Secretary-Lutnick-Dont-know-if-Jensen-Huang-was-aligned-with-Alice-Huang-on-smuggling-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:30:12 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 젠슨 황이 밀수 사건과 관련해 앨리스 황과 공모했는지는 알 수 없다. $NVDA"
+  },
+  {
+    "guid": "9899262",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Sure, Jensen Huang should be investigated $NVDA",
+    "link": "https://www.financialjuice.com/News/9899262/US-Commerce-Secretary-Lutnick-Sure-Jensen-Huang-should-be-investigated-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:29:32 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: “물론, 젠슨 황은 조사를 받아야 한다” $NVDA"
+  },
+  {
+    "guid": "9899261",
+    "title": "FinancialJuice: UKMTO: Received multiple reports from verified sources of an incident within the Fujairah anchorage in the UAE.",
+    "link": "https://www.financialjuice.com/News/9899261/UKMTO-Received-multiple-reports-from-verified-sources-of-an-incident-within-the-Fujairah-anchorage-in-the-UAE.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:29:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: UKMTO: 아랍에미리트(UAE) 푸자이라 정박지 내에서 발생한 사건에 대해 신뢰할 수 있는 소식통들로부터 여러 건의 보고를 접수했습니다."
+  },
+  {
+    "guid": "9899260",
+    "title": "FinancialJuice: Grok Build: Introducing Grok build for Android",
+    "link": "https://www.financialjuice.com/News/9899260/Grok-Build-Introducing-Grok-build-for-Android.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:24:35 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: Grok Build: 안드로이드용 Grok Build 소개"
+  },
+  {
+    "guid": "9899259",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Didn't blacklist Megaspeed because of active probe",
+    "link": "https://www.financialjuice.com/News/9899259/US-Commerce-Secretary-Lutnick-Didnt-blacklist-Megaspeed-because-of-active-probe.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:22:40 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관, “메가스피드를 블랙리스트에 올린 것은 현재 진행 중인 조사 때문이 아니다”"
+  },
+  {
+    "guid": "9899258",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: I think China blocked H200s at the border. $NVDA",
+    "link": "https://www.financialjuice.com/News/9899258/US-Commerce-Secretary-Lutnick-I-think-China-blocked-H200s-at-the-border-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:19:30 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 중국이 국경에서 H200의 반입을 차단한 것으로 보입니다. $NVDA"
+  },
+  {
+    "guid": "9899257",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Not sure 127,000 H200s ever made it into China $NVDA\n",
+    "link": "https://www.financialjuice.com/News/9899257/US-Commerce-Secretary-Lutnick-Not-sure-127000-H200s-ever-made-it-into-China-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:19:20 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 12만 7천 대의 H200이 중국에 실제로 들어갔는지는 확실치 않다 $NVDA\n"
+  },
+  {
+    "guid": "9899252",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick blames US Treasury Secretary Bessent and USTR Greer for suspending affiliate rule",
+    "link": "https://www.financialjuice.com/News/9899252/US-Commerce-Secretary-Lutnick-blames-US-Treasury-Secretary-Bessent-and-USTR-Greer-for-suspending-affiliate-rule.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:17:54 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관이 제휴사 규정 유예 조치에 대해 베센트 미국 재무장관과 그리어 미국 무역대표부(USTR) 대표를 비난했다"
+  },
+  {
+    "guid": "9899234",
+    "title": "FinancialJuice: Fed bids for 4-week bills total $8.2 bln",
+    "link": "https://www.financialjuice.com/News/9899234/Fed-bids-for-4-week-bills-total-82-bln.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:15:32 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준, 4주 만기 국채 입찰 총액 82억 달러"
+  },
+  {
+    "guid": "9899233",
+    "title": "FinancialJuice: US Energy Secretary Wright: Talks with China on oil are in early stages.",
+    "link": "https://www.financialjuice.com/News/9899233/US-Energy-Secretary-Wright-Talks-with-China-on-oil-are-in-early-stages.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:15:25 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 라이트 미국 에너지부 장관: 중국과의 원유 관련 협상은 초기 단계에 있다."
+  },
+  {
+    "guid": "9899228",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Staff never talked to me about megaspeed, smuggling",
+    "link": "https://www.financialjuice.com/News/9899228/US-Commerce-Secretary-Lutnick-Staff-never-talked-to-me-about-megaspeed-smuggling.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:14:39 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 직원들이 초고속 인터넷이나 밀수 문제에 대해 나에게 한 번도 언급한 적이 없다"
+  },
+  {
+    "guid": "9899227",
+    "title": "FinancialJuice: US Energy Secretary Wright: Any deal to send China crude oil would be  business deals, not government to government",
+    "link": "https://www.financialjuice.com/News/9899227/US-Energy-Secretary-Wright-Any-deal-to-send-China-crude-oil-would-be--business-deals-not-government-to-government.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:11:56 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 라이트 미국 에너지부 장관: 중국에 원유를 공급하는 모든 합의는 순전히 상업적 거래일 뿐, 정부 간 협상이 아니다"
+  },
+  {
+    "guid": "9899226",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: I never stopped anybody from being on the trade blacklist",
+    "link": "https://www.financialjuice.com/News/9899226/US-Commerce-Secretary-Lutnick-I-never-stopped-anybody-from-being-on-the-trade-blacklist.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:05:08 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: “나는 누구도 무역 제재 명단에 오르는 것을 막은 적이 없다”"
+  },
+  {
+    "guid": "9899218",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Rule blocking us data centers from serving Chinese customers remotely should be published in the next couple of weeks",
+    "link": "https://www.financialjuice.com/News/9899218/US-Commerce-Secretary-Lutnick-Rule-blocking-us-data-centers-from-serving-Chinese-customers-remotely-should-be-published-in-the-next-couple-of-weeks.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:01:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 미국 내 데이터센터가 중국 고객에게 원격 서비스를 제공하는 것을 차단하는 규정이 향후 몇 주 내에 발표될 예정이다"
+  },
+  {
+    "guid": "9899217",
+    "title": "FinancialJuice: US Treasury Auction Schedule",
+    "link": "https://www.financialjuice.com/News/9899217/US-Treasury-Auction-Schedule.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:01:10 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 미국 재무부 채권 입찰 일정"
+  },
+  {
+    "guid": "9899211",
+    "title": "FinancialJuice: Kansas City Fed Manufacturing Actual 20 (Forecast -, Previous 23)",
+    "link": "https://www.financialjuice.com/News/9899211/Kansas-City-Fed-Manufacturing-Actual-20-Forecast---Previous-23.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 16:00:15 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 캔자스시티 연방준비은행 제조업 지수 실제치 20 (예상치 -, 전월치 23)"
+  },
+  {
+    "guid": "9899210",
+    "title": "FinancialJuice: Kansas City Fed Composite Index Actual 14 (Forecast 14, Previous 18)",
+    "link": "https://www.financialjuice.com/News/9899210/Kansas-City-Fed-Composite-Index-Actual-14-Forecast-14-Previous-18.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:58:05 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 캔자스시티 연방준비은행 종합지수, 실제치 14 (예상치 14, 전월치 18)"
+  },
+  {
+    "guid": "9899209",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick denies son sold Nvidia stock after smuggling briefing $NVDA",
+    "link": "https://www.financialjuice.com/News/9899209/US-Commerce-Secretary-Lutnick-denies-son-sold-Nvidia-stock-after-smuggling-briefing-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:57:23 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관, 아들이 내부 정보 유출 후 엔비디아(Nvidia) 주식을 매도했다는 의혹 부인 $NVDA"
+  },
+  {
+    "guid": "9899208",
+    "title": "FinancialJuice: FERC approves pipe for Oracle-OpenAI data center in New Mexico $ORCL",
+    "link": "https://www.financialjuice.com/News/9899208/FERC-approves-pipe-for-Oracle-OpenAI-data-center-in-New-Mexico-ORCL.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:56:51 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: FERC, 뉴멕시코주 오라클-오픈AI 데이터센터용 파이프라인 승인 $ORCL"
+  },
+  {
+    "guid": "9899207",
+    "title": "FinancialJuice: House passes bill to ban Chinese cars from the US market.",
+    "link": "https://www.financialjuice.com/News/9899207/House-passes-bill-to-ban-Chinese-cars-from-the-US-market.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:56:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 하원, 중국산 자동차의 미국 시장 진입을 금지하는 법안을 통과시켰다."
+  },
+  {
+    "guid": "9899206",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick denies sole responsibility for end-use review rules",
+    "link": "https://www.financialjuice.com/News/9899206/US-Commerce-Secretary-Lutnick-denies-sole-responsibility-for-end-use-review-rules.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:54:24 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관, 최종용도 심사 규정에 대한 전적인 책임 부인"
+  },
+  {
+    "guid": "9899205",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Don't know if Jensen Huang put national security at risk",
+    "link": "https://www.financialjuice.com/News/9899205/US-Commerce-Secretary-Lutnick-Dont-know-if-Jensen-Huang-put-national-security-at-risk.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:52:46 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관, “젠슨 황이 국가 안보를 위협했는지는 모르겠다”"
+  },
+  {
+    "guid": "9899204",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Don't think Jensen Huang should be indicted. $NVDA",
+    "link": "https://www.financialjuice.com/News/9899204/US-Commerce-Secretary-Lutnick-Dont-think-Jensen-Huang-should-be-indicted-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:52:29 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 젠슨 황을 기소해서는 안 된다고 생각한다. $NVDA"
+  },
+  {
+    "guid": "9899203",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: I don't think Huang knew Megaspeed was smuggling.",
+    "link": "https://www.financialjuice.com/News/9899203/US-Commerce-Secretary-Lutnick-I-dont-think-Huang-knew-Megaspeed-was-smuggling.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:51:56 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 황 씨가 메가스피드가 밀수 행위를 하고 있다는 사실을 알지 못했을 것이라고 생각한다."
+  },
+  {
+    "guid": "9899202",
+    "title": "FinancialJuice: Binance: Target single-use addresses for eligible cold-wallet operations by the end of March 2027",
+    "link": "https://www.financialjuice.com/News/9899202/Binance-Target-single-use-addresses-for-eligible-cold-wallet-operations-by-the-end-of-March-2027.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:51:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 바이낸스, 2027년 3월 말까지 적격 콜드 월렛 운영에 일회용 주소 사용 목표"
+  },
+  {
+    "guid": "9899201",
+    "title": "FinancialJuice: Binance: Binance.com to complete post-quantum system upgrades by January 31st, 2027",
+    "link": "https://www.financialjuice.com/News/9899201/Binance-Binancecom-to-complete-post-quantum-system-upgrades-by-January-31st-2027.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:51:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 바이낸스: 바이낸스(Binance.com), 2027년 1월 31일까지 양자 컴퓨팅 대비 시스템 업그레이드 완료 예정"
+  },
+  {
+    "guid": "9899200",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: I do believe Megaspeed is a smuggler.",
+    "link": "https://www.financialjuice.com/News/9899200/US-Commerce-Secretary-Lutnick-I-do-believe-Megaspeed-is-a-smuggler.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:51:21 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: “저는 메가스피드가 밀수업자라고 확신합니다.”"
+  },
+  {
+    "guid": "9899199",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Working on a rule to include a tracker in chip software; seeking to have chips brick themselves when in China.",
+    "link": "https://www.financialjuice.com/News/9899199/US-Commerce-Secretary-Lutnick-Working-on-a-rule-to-include-a-tracker-in-chip-software-seeking-to-have-chips-brick-themselves-when-in-China.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:50:09 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 칩 소프트웨어에 추적기를 포함시키는 규정을 마련 중이며, 칩이 중국에 있을 때 자동으로 작동이 중단되도록 하는 방안을 모색하고 있다."
+  },
+  {
+    "guid": "9899198",
+    "title": "FinancialJuice: US ban on Chinese cars is on track for final passage in the House",
+    "link": "https://www.financialjuice.com/News/9899198/US-ban-on-Chinese-cars-is-on-track-for-final-passage-in-the-House.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:49:38 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국의 중국산 자동차 수입 금지 법안이 하원에서 최종 통과될 전망이다"
+  },
+  {
+    "guid": "9899197",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: There's a rule coming on foreign misuse of US-based data centers.",
+    "link": "https://www.financialjuice.com/News/9899197/US-Commerce-Secretary-Lutnick-Theres-a-rule-coming-on-foreign-misuse-of-US-based-data-centers.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:49:35 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 미국 내 데이터 센터의 해외 악용에 관한 규정이 곧 도입될 예정이다."
+  },
+  {
+    "guid": "9899196",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Nobody asked him not to put Megaspeed on the Commerce entity list.",
+    "link": "https://www.financialjuice.com/News/9899196/US-Commerce-Secretary-Lutnick-Nobody-asked-him-not-to-put-Megaspeed-on-the-Commerce-entity-list.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:49:15 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 메가스피드를 상무부 지정 기업 목록에 포함시키지 말라고 요청한 사람은 아무도 없었다."
+  },
+  {
+    "guid": "9899195",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Wouldn't know who is on Megaspeed's no-sell list",
+    "link": "https://www.financialjuice.com/News/9899195/US-Commerce-Secretary-Lutnick-Wouldnt-know-who-is-on-Megaspeeds-no-sell-list.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:48:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 메가스피드의 ‘매도 금지 목록’에 누가 올라 있는지 알 수 없다"
+  },
+  {
+    "guid": "9899185",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: I do not know what entities are on Nvidia's no-sell list $NVDA",
+    "link": "https://www.financialjuice.com/News/9899185/US-Commerce-Secretary-Lutnick-I-do-not-know-what-entities-are-on-Nvidias-no-sell-list-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:47:14 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 엔비디아의 판매 금지 목록에 어떤 기업들이 포함되어 있는지 모르겠다 $NVDA"
+  },
+  {
+    "guid": "9899184",
+    "title": "FinancialJuice: Senate Banking Committee requests Nvidia board testimony before January 29th. $NVDA",
+    "link": "https://www.financialjuice.com/News/9899184/Senate-Banking-Committee-requests-Nvidia-board-testimony-before-January-29th-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:46:48 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 상원 은행위원회, 1월 29일 이전에 엔비디아 이사회 증언 요청. $NVDA"
+  },
+  {
+    "guid": "9899183",
+    "title": "FinancialJuice: Trump maintains complete confidence in Lutnick - US Official",
+    "link": "https://www.financialjuice.com/News/9899183/Trump-maintains-complete-confidence-in-Lutnick---US-Official.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:46:45 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프, 루트닉에 대한 전적인 신뢰 유지 - 미국 정부 관계자"
+  },
+  {
+    "guid": "9899178",
+    "title": "FinancialJuice: Fitch Ratings: Expect Middle Eastern liquefied natural gas exports to recover steadily over 2027.",
+    "link": "https://www.financialjuice.com/News/9899178/Fitch-Ratings-Expect-Middle-Eastern-liquefied-natural-gas-exports-to-recover-steadily-over-2027.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:44:32 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 피치 레이팅스: 2027년에 걸쳐 중동 지역의 액화천연가스(LNG) 수출이 꾸준히 회복될 것으로 전망된다."
+  },
+  {
+    "guid": "9899177",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: We're able to check the location of licensed chips in China.",
+    "link": "https://www.financialjuice.com/News/9899177/US-Commerce-Secretary-Lutnick-Were-able-to-check-the-location-of-licensed-chips-in-China.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:43:19 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: “우리는 중국 내 허가받은 칩의 위치를 확인할 수 있다.”"
+  },
+  {
+    "guid": "9899176",
+    "title": "FinancialJuice: Fitch Ratings: Oil prices will fall in 2027, but the geopolitical risk premium will stay.",
+    "link": "https://www.financialjuice.com/News/9899176/Fitch-Ratings-Oil-prices-will-fall-in-2027-but-the-geopolitical-risk-premium-will-stay.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:41:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 피치 레이팅스: 2027년에는 유가가 하락하겠지만, 지정학적 리스크 프리미엄은 지속될 전망이다."
+  },
+  {
+    "guid": "9899175",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: 127,000 H200 chips were sold, licensed. $NVDA",
+    "link": "https://www.financialjuice.com/News/9899175/US-Commerce-Secretary-Lutnick-127000-H200-chips-were-sold-licensed-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:40:42 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: H200 칩 12만 7천 개가 판매 및 라이선스 부여됨. $NVDA"
+  },
+  {
+    "guid": "9899174",
+    "title": "FinancialJuice: Senate Banking Committee: Teter and Kessler asked to publicly testify ",
+    "link": "https://www.financialjuice.com/News/9899174/Senate-Banking-Committee-Teter-and-Kessler-asked-to-publicly-testify-.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:39:17 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 상원 은행위원회: 테터와 케슬러에게 공개 증언 요청 "
+  },
+  {
+    "guid": "9899173",
+    "title": "FinancialJuice: BoE Market Reactions, Deviations & Sentiment - FJElite",
+    "link": "https://www.financialjuice.com/News/9899173/BoE-Market-Reactions-Deviations--Sentiment---FJElite.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:39:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 영국 중앙은행(BoE) 발표에 대한 시장 반응, 예상치와의 차이 및 시장 심리 - FJElite"
+  },
+  {
+    "guid": "9899172",
+    "title": "FinancialJuice: Senate Banking on Export Control Probe: Will subpoena if necessary to conduct oversight",
+    "link": "https://www.financialjuice.com/News/9899172/Senate-Banking-on-Export-Control-Probe-Will-subpoena-if-necessary-to-conduct-oversight.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:38:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 상원 금융위원회, 수출 통제 조사 착수… 감독 수행을 위해 필요하다면 소환장 발부할 것"
+  },
+  {
+    "guid": "9899171",
+    "title": "FinancialJuice: Putin: Russia is open to dialogue and restoring ties",
+    "link": "https://www.financialjuice.com/News/9899171/Putin-Russia-is-open-to-dialogue-and-restoring-ties.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:34:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 푸틴 “러시아는 대화와 관계 회복에 열려 있다”"
+  },
+  {
+    "guid": "9899170",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick blames Bessent and Greer on Entity List, China.",
+    "link": "https://www.financialjuice.com/News/9899170/US-Commerce-Secretary-Lutnick-blames-Bessent-and-Greer-on-Entity-List-China.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:34:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관, 베센트와 그리어를 ‘실체 목록’ 등재 및 중국 문제로 지목."
+  },
+  {
+    "guid": "9899169",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick admits megaspeed entities kept getting Nvidia chips $NVDA",
+    "link": "https://www.financialjuice.com/News/9899169/US-Commerce-Secretary-Lutnick-admits-megaspeed-entities-kept-getting-Nvidia-chips-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:33:43 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관, 초고속 기업들에 엔비디아 칩 $NVDA가 계속 공급되었다고 인정"
+  },
+  {
+    "guid": "9899152",
+    "title": "FinancialJuice: BoE Gov. Bailey: I haven't seen energy inflation passing through.",
+    "link": "https://www.financialjuice.com/News/9899152/BoE-Gov-Bailey-I-havent-seen-energy-inflation-passing-through.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:30:58 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 베일리 영란은행 총재: 에너지 물가 상승이 실물 경제로 전이되는 현상은 아직 확인되지 않았다."
+  },
+  {
+    "guid": "9899151",
+    "title": "FinancialJuice: BoE Gov. Bailey: Lower inflation peak due to energy prices",
+    "link": "https://www.financialjuice.com/News/9899151/BoE-Gov-Bailey-Lower-inflation-peak-due-to-energy-prices.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:30:53 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 베일리 영란은행 총재 “에너지 가격 탓에 인플레이션 정점 수준 낮아질 것”"
+  },
+  {
+    "guid": "9899150",
+    "title": "FinancialJuice: BoE Gov. Bailey: can’t rule out that we’ll have to raise rates",
+    "link": "https://www.financialjuice.com/News/9899150/BoE-Gov-Bailey-cant-rule-out-that-well-have-to-raise-rates.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:30:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 베일리 영란은행 총재: 금리 인상이 불가피할 가능성을 배제할 수 없다"
+  },
+  {
+    "guid": "9899149",
+    "title": "FinancialJuice: BoE Gov. Bailey: Evidence did not justify a back-to-back hike.",
+    "link": "https://www.financialjuice.com/News/9899149/BoE-Gov-Bailey-Evidence-did-not-justify-a-back-to-back-hike.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:30:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 베일리 영란은행 총재: 증거만으로는 연속 금리 인상을 정당화하기 어려웠다."
+  },
+  {
+    "guid": "9899145",
+    "title": "FinancialJuice: BoE Gov. Bailey: Services inflation strong, watching carefully.",
+    "link": "https://www.financialjuice.com/News/9899145/BoE-Gov-Bailey-Services-inflation-strong-watching-carefully.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:30:24 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 베일리 영란은행 총재: 서비스 부문 물가 상승세가 강해, 면밀히 주시하고 있다."
+  },
+  {
+    "guid": "9899141",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Did not know Trump was trading Nvidia stock $NVDA",
+    "link": "https://www.financialjuice.com/News/9899141/US-Commerce-Secretary-Lutnick-Did-not-know-Trump-was-trading-Nvidia-stock-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:30:15 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관, “트럼프 대통령이 엔비디아(NVDA) 주식을 매매하고 있다는 사실을 몰랐다”"
+  },
+  {
+    "guid": "9899140",
+    "title": "FinancialJuice: EIA Natural Gas Change BCF Actual -55B (Forecast -42B, Previous -23B)",
+    "link": "https://www.financialjuice.com/News/9899140/EIA-Natural-Gas-Change-BCF-Actual--55B-Forecast--42B-Previous--23B.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:30:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: EIA 천연가스 재고 변동량(BCF) 실제 -55B (예상 -42B, 전월 -23B)"
+  },
+  {
+    "guid": "9899139",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Nobody asked me not to put Megaspeed on Commerce Entity List.",
+    "link": "https://www.financialjuice.com/News/9899139/US-Commerce-Secretary-Lutnick-Nobody-asked-me-not-to-put-Megaspeed-on-Commerce-Entity-List.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:29:35 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: “메가스피드를 상무부 지정 기업 목록에 포함시키지 말라고 요청한 사람은 아무도 없었다.”"
+  },
+  {
+    "guid": "9899138",
+    "title": "FinancialJuice: A hike in February is highly unlikely; the first opportunity for a move would be in March if data confirms trends - ECB Sources",
+    "link": "https://www.financialjuice.com/News/9899138/A-hike-in-February-is-highly-unlikely-the-first-opportunity-for-a-move-would-be-in-March-if-data-confirms-trends---ECB-Sources.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:28:32 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 2월에 금리 인상이 이루어질 가능성은 매우 낮으며, 경제 지표가 이러한 추세를 뒷받침할 경우 첫 금리 인상 시기는 3월이 될 것으로 보인다 - ECB 소식통"
+  },
+  {
+    "guid": "9899137",
+    "title": "FinancialJuice: Majority of ECB policymakers see scope for further rate hike if inflation develops as expected - ECB Sources",
+    "link": "https://www.financialjuice.com/News/9899137/Majority-of-ECB-policymakers-see-scope-for-further-rate-hike-if-inflation-develops-as-expected---ECB-Sources.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:28:11 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB 소식통에 따르면, ECB 정책 결정권자 대다수는 인플레이션이 예상대로 진행될 경우 추가 금리 인상 여지가 있다고 보고 있다"
+  },
+  {
+    "guid": "9899136",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Chinese compute is based on Biden-approved chips",
+    "link": "https://www.financialjuice.com/News/9899136/US-Commerce-Secretary-Lutnick-Chinese-compute-is-based-on-Biden-approved-chips.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:23:50 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관, “중국의 컴퓨팅 시스템은 바이든 대통령이 승인한 칩을 기반으로 한다”"
+  },
+  {
+    "guid": "9899135",
+    "title": "FinancialJuice: Crypto Fear & Greed Index: 8/100 - Extreme Fear",
+    "link": "https://www.financialjuice.com/News/9899135/Crypto-Fear--Greed-Index-8100---Extreme-Fear.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:18:39 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 암호화폐 공포·탐욕 지수: 8/100 - 극심한 공포"
+  },
+  {
+    "guid": "9899114",
+    "title": "FinancialJuice: Fear & Greed Index: 31/100 - Fear - CNN",
+    "link": "https://www.financialjuice.com/News/9899114/Fear--Greed-Index-31100---Fear---CNN.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:17:55 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 공포와 탐욕 지수: 31/100 - 공포 - CNN"
+  },
+  {
+    "guid": "9899111",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: We wanted many companies blacklisted, the trade team waited",
+    "link": "https://www.financialjuice.com/News/9899111/US-Commerce-Secretary-Lutnick-We-wanted-many-companies-blacklisted-the-trade-team-waited.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:16:32 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: “우리는 많은 기업을 제재 목록에 올리고 싶었지만, 무역팀이 기다렸다”"
+  },
+  {
+    "guid": "9899110",
+    "title": "FinancialJuice: Crude oil processing in Russia stays at post-Soviet lows in December, at half of nominal refining capacity - Two Industry Sources ",
+    "link": "https://www.financialjuice.com/News/9899110/Crude-oil-processing-in-Russia-stays-at-post-Soviet-lows-in-December-at-half-of-nominal-refining-capacity---Two-Industry-Sources-.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:15:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 12월 러시아 원유 정제량, 소련 해체 이후 최저 수준 유지…명목 정제 능력의 절반 수준 - 업계 소식통 2명 "
+  },
+  {
+    "guid": "9899094",
+    "title": "FinancialJuice: Charles Schwab: Took thinkorswim desktop offline after identifying activity warranting review in routine security monitoring; expects to begin restoring access as early as today $SCHW\n",
+    "link": "https://www.financialjuice.com/News/9899094/Charles-Schwab-Took-thinkorswim-desktop-offline-after-identifying-activity-warranting-review-in-routine-security-monitoring-expects-to-begin-restoring-access-as-early-as-today-SCHW.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:13:26 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 찰스 슈왑: 정기 보안 모니터링 과정에서 검토가 필요한 활동이 확인됨에 따라 ‘thinkorswim’ 데스크톱 서비스를 일시 중단했으며, 빠르면 오늘부터 접속 복구를 시작할 예정 $SCHW\n"
+  },
+  {
+    "guid": "9899093",
+    "title": "FinancialJuice: US net international migration negative for the first time in 72 years\n",
+    "link": "https://www.financialjuice.com/News/9899093/US-net-international-migration-negative-for-the-first-time-in-72-years.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:10:24 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 순 해외 이주자 수, 72년 만에 처음으로 마이너스를 기록\n"
+  },
+  {
+    "guid": "9899092",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: some NVIDIA chip licenses approved over objections $NVDA",
+    "link": "https://www.financialjuice.com/News/9899092/US-Commerce-Secretary-Lutnick-some-NVIDIA-chip-licenses-approved-over-objections-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:09:16 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 반대 의견에도 불구하고 일부 엔비디아 칩 라이선스 승인 $NVDA"
+  },
+  {
+    "guid": "9899091",
+    "title": "FinancialJuice: Semafor Reporter: There is a difference between Nvidia’s private no-sell list and the BIS’s entity list, which carries the weight of law. $NVDA",
+    "link": "https://www.financialjuice.com/News/9899091/Semafor-Reporter-There-is-a-difference-between-Nvidias-private-no-sell-list-and-the-BISs-entity-list-which-carries-the-weight-of-law-NVDA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:05:22 GMT",
+    "category": "Corporate",
+    "title_ko": "FinancialJuice: Semafor Reporter: 엔비디아(Nvidia)의 비공개 ‘판매 금지 목록’과 법적 효력을 지닌 BIS의 ‘제재 대상 목록’ 사이에는 차이가 있습니다. $NVDA"
+  },
+  {
+    "guid": "9899087",
+    "title": "FinancialJuice: BoE's Gov. Bailey: I can understand why people are nervous about cyber risks, BoE's working on defences",
+    "link": "https://www.financialjuice.com/News/9899087/BoEs-Gov-Bailey-I-can-understand-why-people-are-nervous-about-cyber-risks-BoEs-working-on-defences.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:02:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 영국 중앙은행(BoE) 베일리 총재 “사람들이 사이버 위험에 대해 불안해하는 이유를 이해할 수 있다. BoE는 방어 체계 구축에 힘쓰고 있다”"
+  },
+  {
+    "guid": "9899083",
+    "title": "FinancialJuice: BoE's Bailey: UK PM Burnham is right to say that cyber risks could cause disruption to the UK",
+    "link": "https://www.financialjuice.com/News/9899083/BoEs-Bailey-UK-PM-Burnham-is-right-to-say-that-cyber-risks-could-cause-disruption-to-the-UK.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:01:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 영국 중앙은행(BoE)의 베일리 총재, “사이버 위험이 영국에 혼란을 초래할 수 있다는 번햄 영국 총리의 지적은 옳다”"
+  },
+  {
+    "guid": "9899077",
+    "title": "FinancialJuice: US Pending Homes Index Actual 62.7 (Forecast -, Previous 63.0 ,Revision 63.1)",
+    "link": "https://www.financialjuice.com/News/9899077/US-Pending-Homes-Index-Actual-627-Forecast---Previous-630-Revision-631.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:00:09 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 주택 매매 계약 지수 실제치 62.7 (예상치 -, 전월치 63.0, 수정치 63.1)"
+  },
+  {
+    "guid": "9899076",
+    "title": "FinancialJuice: US Pending Home Sales Change MoM Actual -0.6% (Forecast 0%, Previous -4.7%)",
+    "link": "https://www.financialjuice.com/News/9899076/US-Pending-Home-Sales-Change-MoM-Actual--06-Forecast-0-Previous--47.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 15:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 주택 매매 계약 건수 전월 대비 변동률 실제 -0.6% (예상 0%, 전월 -4.7%)"
+  },
+  {
+    "guid": "9899075",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Red flags were waving on Megaspeed in June 2025, that was when Megaspeed was put on the no-sale list",
+    "link": "https://www.financialjuice.com/News/9899075/US-Commerce-Secretary-Lutnick-Red-flags-were-waving-on-Megaspeed-in-June-2025-that-was-when-Megaspeed-was-put-on-the-no-sale-list.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 14:56:04 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 2025년 6월 메가스피드에 대한 경고 신호가 나타나기 시작했고, 바로 그때 메가스피드가 판매 금지 목록에 포함되었다"
+  },
+  {
+    "guid": "9899074",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: Vote on blacklist was pushed due to Xi visit",
+    "link": "https://www.financialjuice.com/News/9899074/US-Commerce-Secretary-Lutnick-Vote-on-blacklist-was-pushed-due-to-Xi-visit.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 14:54:26 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관, “블랙리스트 표결은 시진핑 주석의 방문으로 인해 연기됐다”"
+  },
+  {
+    "guid": "9899073",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: State Department sent note saying it wanted to blacklist Megaspeed.",
+    "link": "https://www.financialjuice.com/News/9899073/US-Commerce-Secretary-Lutnick-State-Department-sent-note-saying-it-wanted-to-blacklist-Megaspeed.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 14:53:58 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 국무부가 메가스피드를 블랙리스트에 올리고 싶다는 내용의 메모를 보냈다."
+  },
+  {
+    "guid": "9899072",
+    "title": "FinancialJuice: ECB forecasts see inflation back at 2% in Q2 2029\n",
+    "link": "https://www.financialjuice.com/News/9899072/ECB-forecasts-see-inflation-back-at-2-in-Q2-2029.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 14:51:43 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB 전망에 따르면 2029년 2분기 인플레이션이 2%로 돌아올 것으로 보인다\n"
+  },
+  {
+    "guid": "9899071",
+    "title": "FinancialJuice: US Commerce Secretary Lutnick: No money has gone from the US government to USA rare earth",
+    "link": "https://www.financialjuice.com/News/9899071/US-Commerce-Secretary-Lutnick-No-money-has-gone-from-the-US-government-to-USA-rare-earth.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 14:51:29 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 루트닉 미국 상무장관: 미국 정부로부터 USA 레어어스(USA Rare Earth)로 자금이 유입된 적은 없다"
+  },
+  {
+    "guid": "9899070",
+    "title": "FinancialJuice: ECB forecasts see inflation peaking at 3.9% in Q1 2027\n",
+    "link": "https://www.financialjuice.com/News/9899070/ECB-forecasts-see-inflation-peaking-at-39-in-Q1-2027.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 14:51:14 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB 전망에 따르면 인플레이션은 2027년 1분기에 3.9%로 정점을 찍을 것으로 보인다\n"
+  },
+  {
+    "guid": "9899069",
+    "title": "FinancialJuice: ECB's milder scenario sees 2027 inflation at 2.5%",
+    "link": "https://www.financialjuice.com/News/9899069/ECBs-milder-scenario-sees-2027-inflation-at-25.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 14:50:12 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB의 완화된 시나리오에 따르면 2027년 인플레이션은 2.5%로 전망된다"
+  },
+  {
+    "guid": "9899068",
+    "title": "FinancialJuice: ECB forecasts assume an exchange rate of $1.15 in 2026.",
+    "link": "https://www.financialjuice.com/News/9899068/ECB-forecasts-assume-an-exchange-rate-of-115-in-2026.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 14:50:05 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB의 전망은 2026년 환율이 1.15달러가 될 것으로 가정하고 있다."
+  },
+  {
+    "guid": "9899067",
+    "title": "FinancialJuice: ECB forecasts assume a 2029 oil price of $71.2/barrel",
+    "link": "https://www.financialjuice.com/News/9899067/ECB-forecasts-assume-a-2029-oil-price-of-712barrel.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 14:49:51 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 유럽중앙은행(ECB)의 전망은 2029년 유가가 배럴당 71.2달러가 될 것으로 가정하고 있다"
+  },
+  {
+    "guid": "9899066",
+    "title": "FinancialJuice: ECB's adverse scenario sees 2027 inflation at 3.7%\n",
+    "link": "https://www.financialjuice.com/News/9899066/ECBs-adverse-scenario-sees-2027-inflation-at-37.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 14:49:36 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB의 부정적 시나리오에 따르면 2027년 인플레이션은 3.7%로 전망된다\n"
+  },
+  {
     "guid": "9898566",
     "title": "FinancialJuice: Wells Fargo cuts NVIDIA target price to $200 from $250.",
     "link": "https://www.financialjuice.com/News/9898566/Wells-Fargo-cuts-NVIDIA-target-price-to-200-from-250.aspx?xy=rss",
