@@ -1,5 +1,541 @@
 [
   {
+    "guid": "9898566",
+    "title": "FinancialJuice: Wells Fargo cuts NVIDIA target price to $200 from $250.",
+    "link": "https://www.financialjuice.com/News/9898566/Wells-Fargo-cuts-NVIDIA-target-price-to-200-from-250.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 11:21:28 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 웰스 파고, 엔비디아 목표 주가를 250달러에서 200달러로 하향 조정."
+  },
+  {
+    "guid": "9898552",
+    "title": "FinancialJuice: UKMTO: Has received a report of an incident within the Strait of Hormuz.",
+    "link": "https://www.financialjuice.com/News/9898552/UKMTO-Has-received-a-report-of-an-incident-within-the-Strait-of-Hormuz.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 11:07:32 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: UKMTO: 호르무즈 해협 내에서 발생한 사건에 대한 보고를 접수했습니다."
+  },
+  {
+    "guid": "9898533",
+    "title": "FinancialJuice: New York A.G. Letitia James opens probe of NVIDIA - WAPO.",
+    "link": "https://www.financialjuice.com/News/9898533/New-York-AG-Letitia-James-opens-probe-of-NVIDIA---WAPO.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 10:52:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 뉴욕주 법무장관 레티시아 제임스, 엔비디아에 대한 조사 착수 - WAPO."
+  },
+  {
+    "guid": "9898532",
+    "title": "FinancialJuice: Ukraine General Staff: Forces attacked Russia's Ryazan oil refinery, damaging two processing units.",
+    "link": "https://www.financialjuice.com/News/9898532/Ukraine-General-Staff-Forces-attacked-Russias-Ryazan-oil-refinery-damaging-two-processing-units.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 10:49:14 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우크라이나 합동참모본부: 우크라이나군이 러시아 리아잔 정유소를 공격해 두 개의 정제 설비를 파손시켰다."
+  },
+  {
+    "guid": "9898493",
+    "title": "FinancialJuice: MUF: EUR/GBP - FJElite",
+    "link": "https://www.financialjuice.com/News/9898493/MUF-EURGBP---FJElite.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 10:25:36 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: MUF: EUR/GBP - FJElite"
+  },
+  {
+    "guid": "9898492",
+    "title": "FinancialJuice: Wells Fargo cuts Micron Technology to equal weight from overweight; cuts target price to $860 from $1400",
+    "link": "https://www.financialjuice.com/News/9898492/Wells-Fargo-cuts-Micron-Technology-to-equal-weight-from-overweight-cuts-target-price-to-860-from-1400.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 10:24:48 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 웰스 파고, 마이크론 테크놀로지 투자의견을 ‘과중(Overweight)’에서 ‘중립(Equal Weight)’으로 하향 조정; 목표 주가를 1,400달러에서 860달러로 하향 조정"
+  },
+  {
+    "guid": "9898491",
+    "title": "FinancialJuice: Taiwan studies expand export control on high-end chips, servers.",
+    "link": "https://www.financialjuice.com/News/9898491/Taiwan-studies-expand-export-control-on-high-end-chips-servers.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 10:20:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 대만, 고성능 칩 및 서버에 대한 수출 통제 확대 검토 중."
+  },
+  {
+    "guid": "9898490",
+    "title": "FinancialJuice: Kazakhstan Energy Ministry: Kazakhstan 2026 oil output seen at 95 million tons.",
+    "link": "https://www.financialjuice.com/News/9898490/Kazakhstan-Energy-Ministry-Kazakhstan-2026-oil-output-seen-at-95-million-tons.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 10:20:23 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 카자흐스탄 에너지부: 카자흐스탄의 2026년 원유 생산량은 9,500만 톤에 달할 것으로 전망된다."
+  },
+  {
+    "guid": "9898483",
+    "title": "FinancialJuice: Iran: 2 tankers engaged in oil transfer hit mines in Hormuz",
+    "link": "https://www.financialjuice.com/News/9898483/Iran-2-tankers-engaged-in-oil-transfer-hit-mines-in-Hormuz.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 10:14:56 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 이란: 호르무즈 해협에서 원유 이송 중이던 유조선 2척이 기뢰에 부딪혔다"
+  },
+  {
+    "guid": "9898464",
+    "title": "FinancialJuice: Eurozone Labour Costs YoY Actual 3.5% (Forecast -, Previous 3.1%)",
+    "link": "https://www.financialjuice.com/News/9898464/Eurozone-Labour-Costs-YoY-Actual-35-Forecast---Previous-31.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 10:00:10 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 유로존 인건비 전년 동기 대비 실제 3.5% (예상 -, 이전 3.1%)"
+  },
+  {
+    "guid": "9898463",
+    "title": "FinancialJuice: Eurozone CPI MoM Final Actual -0.6% (Forecast -0.6%, Previous 0.5%)",
+    "link": "https://www.financialjuice.com/News/9898463/Eurozone-CPI-MoM-Final-Actual--06-Forecast--06-Previous-05.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 10:00:02 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 유로존 소비자물가지수(CPI) 전월 대비 최종 실적 -0.6% (예상 -0.6%, 전월 0.5%)"
+  },
+  {
+    "guid": "9898462",
+    "title": "FinancialJuice: Eurozone Core CPI YoY Final Actual 2.4% (Forecast 2.4%, Previous 2.4%)",
+    "link": "https://www.financialjuice.com/News/9898462/Eurozone-Core-CPI-YoY-Final-Actual-24-Forecast-24-Previous-24.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 10:00:02 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 유로존 핵심 소비자물가지수(CPI) 전년 동기 대비 최종치 2.4% (예상치 2.4%, 이전치 2.4%)"
+  },
+  {
+    "guid": "9898461",
+    "title": "FinancialJuice: Eurozone CPI YoY Final Actual 3.7% (Forecast 3.7%, Previous 3.7%)",
+    "link": "https://www.financialjuice.com/News/9898461/Eurozone-CPI-YoY-Final-Actual-37-Forecast-37-Previous-37.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 10:00:01 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 유로존 소비자물가지수(CPI) 전년 동기 대비 최종 실적 3.7% (예상 3.7%, 이전 3.7%)"
+  },
+  {
+    "guid": "9898444",
+    "title": "FinancialJuice: NVIDIA fallout prompts probe of FBI, DoJ by key House Democrat",
+    "link": "https://www.financialjuice.com/News/9898444/NVIDIA-fallout-prompts-probe-of-FBI-DoJ-by-key-House-Democrat.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 09:45:35 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 엔비디아 사태로 인해 하원 주요 민주당 의원이 FBI와 법무부에 대한 조사에 나서다"
+  },
+  {
+    "guid": "9898443",
+    "title": "FinancialJuice: Kremlin: NO black sea safety talks, including with EU, US",
+    "link": "https://www.financialjuice.com/News/9898443/Kremlin-NO-black-sea-safety-talks-including-with-EU-US.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 09:45:05 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 크렘린 “EU, 미국을 포함한 흑해 안전 관련 회담은 없다”"
+  },
+  {
+    "guid": "9898398",
+    "title": "FinancialJuice: Iran's navy says a tanker struck a naval mine East of Strait of Hormuz this morning - Fars News",
+    "link": "https://www.financialjuice.com/News/9898398/Irans-navy-says-a-tanker-struck-a-naval-mine-East-of-Strait-of-Hormuz-this-morning---Fars-News.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 09:13:49 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 이란 해군, 오늘 아침 호르무즈 해협 동쪽에서 유조선이 해군 기뢰에 충돌했다고 발표 - 파르스 뉴스"
+  },
+  {
+    "guid": "9898397",
+    "title": "FinancialJuice: New Zealand Annual Trade Bal. Actual -7.52B (Forecast -, Previous -7.52B)",
+    "link": "https://www.financialjuice.com/News/9898397/New-Zealand-Annual-Trade-Bal-Actual--752B-Forecast---Previous--752B.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 09:02:39 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 뉴질랜드 연간 무역수지. 실제 -75.2억 (예상 -, 이전 -75.2억)"
+  },
+  {
+    "guid": "9898383",
+    "title": "FinancialJuice: German IFO Expectations Actual 91.5 (Forecast 92, Previous 91.9)",
+    "link": "https://www.financialjuice.com/News/9898383/German-IFO-Expectations-Actual-915-Forecast-92-Previous-919.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 09:00:36 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 독일 IFO 기대지수, 실제 91.5 (예상 92, 전월 91.9)"
+  },
+  {
+    "guid": "9898379",
+    "title": "FinancialJuice: German IFO Current Conditions Actual 89.9 (Forecast 89.4, Previous 89.4)",
+    "link": "https://www.financialjuice.com/News/9898379/German-IFO-Current-Conditions-Actual-899-Forecast-894-Previous-894.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 09:00:20 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 독일 IFO 경기현황 지수, 실제 89.9 (예상 89.4, 전월 89.4)"
+  },
+  {
+    "guid": "9898378",
+    "title": "FinancialJuice: German IFO Business Climate Actual 90.7 (Forecast 90.8, Previous 90.6)",
+    "link": "https://www.financialjuice.com/News/9898378/German-IFO-Business-Climate-Actual-907-Forecast-908-Previous-906.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 09:00:10 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 독일 IFO 기업 경기 지수, 실제 90.7 (예상 90.8, 전월 90.6)"
+  },
+  {
+    "guid": "9898377",
+    "title": "FinancialJuice: Norwegian Key Policy Rate Actual 4.5% (Forecast 4.5%, Previous 4.50%)",
+    "link": "https://www.financialjuice.com/News/9898377/Norwegian-Key-Policy-Rate-Actual-45-Forecast-45-Previous-450.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 09:00:02 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 노르웨이 기준금리 실제 4.5% (예상 4.5%, 이전 4.50%)"
+  },
+  {
+    "guid": "9898329",
+    "title": "FinancialJuice: Currency Strength Chart: Strongest: AUD, CAD, EUR, JPY, GBP, USD, CHF, NZD- Weakest",
+    "link": "https://www.financialjuice.com/News/9898329/Currency-Strength-Chart-Strongest-AUD-CAD-EUR-JPY-GBP-USD-CHF-NZD--Weakest.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 08:01:51 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 통화 강세 차트: 가장 강한 통화: AUD, CAD, EUR, JPY, GBP, USD, CHF, NZD - 가장 약한 통화"
+  },
+  {
+    "guid": "9898328",
+    "title": "FinancialJuice: Swiss Government sees 2026 GDP (sport event adj) growth at 1.7% (previous forecast was 1.7%).",
+    "link": "https://www.financialjuice.com/News/9898328/Swiss-Government-sees-2026-GDP-sport-event-adj-growth-at-17-previous-forecast-was-17.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 08:00:34 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 스위스 정부는 2026년 GDP(스포츠 행사 영향 조정 후) 성장률을 1.7%로 전망했다(이전 전망치 역시 1.7%였다)."
+  },
+  {
+    "guid": "9898312",
+    "title": "FinancialJuice: French Business Climate Mfg Actual 105 (Forecast 103.5, Previous 104)",
+    "link": "https://www.financialjuice.com/News/9898312/French-Business-Climate-Mfg-Actual-105-Forecast-1035-Previous-104.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 07:45:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 프랑스 기업 경기 지수(제조업) 실제치 105 (예상치 103.5, 전월치 104)"
+  },
+  {
+    "guid": "9898311",
+    "title": "FinancialJuice: French Business Climate Overall Actual 95 (Forecast 96, Previous 95)",
+    "link": "https://www.financialjuice.com/News/9898311/French-Business-Climate-Overall-Actual-95-Forecast-96-Previous-95.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 07:45:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 프랑스 비즈니스 환경 지수(실적) 95 (예상 96, 전월 95)"
+  },
+  {
+    "guid": "9898291",
+    "title": "FinancialJuice: China's MofCom: China, US to implement further trade truce.",
+    "link": "https://www.financialjuice.com/News/9898291/Chinas-MofCom-China-US-to-implement-further-trade-truce.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 07:18:14 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국 상무부: 중국과 미국, 추가적인 무역 휴전 조치 시행."
+  },
+  {
+    "guid": "9898290",
+    "title": "FinancialJuice: China Foreign Ministry, on US Chinese car ban: Urges US to abide by market economy principles.",
+    "link": "https://www.financialjuice.com/News/9898290/China-Foreign-Ministry-on-US-Chinese-car-ban-Urges-US-to-abide-by-market-economy-principles.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 07:17:47 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국 외교부, 미국의 중국산 자동차 수입 금지 조치에 대해 “미국이 시장경제 원칙을 준수할 것”을 촉구했다."
+  },
+  {
+    "guid": "9898276",
+    "title": "FinancialJuice: China MofCom's Huang: China to launch subsidy probes on some EU firms.",
+    "link": "https://www.financialjuice.com/News/9898276/China-MofComs-Huang-China-to-launch-subsidy-probes-on-some-EU-firms.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 07:15:39 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국 상무부 황 씨, “중국, 일부 EU 기업에 대한 보조금 조사 착수할 예정”."
+  },
+  {
+    "guid": "9898275",
+    "title": "FinancialJuice: Swiss Trade Balance Actual 3M (Forecast -, Previous 4,089M)",
+    "link": "https://www.financialjuice.com/News/9898275/Swiss-Trade-Balance-Actual-3M-Forecast---Previous-4089M.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 07:02:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 스위스 무역수지 실적이 3M (예상 -, 이전 4,089M)"
+  },
+  {
+    "guid": "9898257",
+    "title": "FinancialJuice: Goldman Sachs sees 17% peak-to-trough drop in Australia house prices.",
+    "link": "https://www.financialjuice.com/News/9898257/Goldman-Sachs-sees-17-peak-to-trough-drop-in-Australia-house-prices.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:59:24 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 골드만삭스는 호주 주택 가격이 정점 대비 최저점까지 17% 하락할 것으로 전망했다."
+  },
+  {
+    "guid": "9898256",
+    "title": "FinancialJuice: Goldman Sachs sees 35% chance of Australia recession in next 12 months.",
+    "link": "https://www.financialjuice.com/News/9898256/Goldman-Sachs-sees-35-chance-of-Australia-recession-in-next-12-months.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:59:13 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 골드만삭스는 향후 12개월 내 호주 경제가 경기 침체에 빠질 확률을 35%로 전망했다."
+  },
+  {
+    "guid": "9898251",
+    "title": "FinancialJuice: SNB Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9898251/SNB-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:33:27 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 스위스 국립은행(SNB) 금리 결정 확률"
+  },
+  {
+    "guid": "9898250",
+    "title": "FinancialJuice: RBNZ Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9898250/RBNZ-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:33:14 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 뉴질랜드 중앙은행(RBNZ) 금리 결정 확률"
+  },
+  {
+    "guid": "9898249",
+    "title": "FinancialJuice: RBA Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9898249/RBA-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:32:57 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 호주중앙은행(RBA) 금리 결정 확률"
+  },
+  {
+    "guid": "9898248",
+    "title": "FinancialJuice: BoJ Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9898248/BoJ-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:32:42 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행 금리 결정 확률"
+  },
+  {
+    "guid": "9898245",
+    "title": "FinancialJuice: BoC Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9898245/BoC-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:32:21 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 캐나다 중앙은행(BoC) 금리 결정 확률"
+  },
+  {
+    "guid": "9898235",
+    "title": "FinancialJuice: BoE Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9898235/BoE-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:32:03 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 영국 중앙은행(BoE) 금리 결정 확률"
+  },
+  {
+    "guid": "9898234",
+    "title": "FinancialJuice: ECB Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9898234/ECB-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:31:43 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB 금리 결정 확률"
+  },
+  {
+    "guid": "9898233",
+    "title": "FinancialJuice: Fed Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9898233/Fed-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:31:24 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준 금리 결정 확률"
+  },
+  {
+    "guid": "9898232",
+    "title": "FinancialJuice: Commodities Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9898232/Commodities-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:30:50 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 원자재 내재 변동성"
+  },
+  {
+    "guid": "9898231",
+    "title": "FinancialJuice: FX Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9898231/FX-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:30:32 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 외환 시장 내재 변동성"
+  },
+  {
+    "guid": "9898227",
+    "title": "FinancialJuice: US Index Futures Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9898227/US-Index-Futures-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:30:13 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 지수 선물의 내재 변동성"
+  },
+  {
+    "guid": "9898226",
+    "title": "FinancialJuice: Top S&P 500 Stock Names Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9898226/Top-SP-500-Stock-Names-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:29:49 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: S&P 500 지수 구성 종목별 내재 변동성"
+  },
+  {
+    "guid": "9898225",
+    "title": "FinancialJuice: 120-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9898225/120-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:29:11 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 120일 상관관계 행렬"
+  },
+  {
+    "guid": "9898224",
+    "title": "FinancialJuice: 90-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9898224/90-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:28:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 90일 상관관계 행렬"
+  },
+  {
+    "guid": "9898223",
+    "title": "FinancialJuice: 60-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9898223/60-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:28:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 60일 상관관계 행렬"
+  },
+  {
+    "guid": "9898222",
+    "title": "FinancialJuice: 30-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9898222/30-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:28:14 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 30일 상관관계 행렬"
+  },
+  {
+    "guid": "9898200",
+    "title": "FinancialJuice: UK govt: cuts to rail fares and free bus travel for young people fully backed by £550 million in government savings",
+    "link": "https://www.financialjuice.com/News/9898200/UK-govt-cuts-to-rail-fares-and-free-bus-travel-for-young-people-fully-backed-by-550-million-in-government-savings.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:02:18 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 영국 정부: 철도 요금 인하 및 청소년 대상 무료 버스 이용 정책은 정부가 절감한 5억 5천만 파운드로 전액 충당된다"
+  },
+  {
+    "guid": "9898198",
+    "title": "FinancialJuice: UK govt: government will set new 60p-a-mile limit on long-distance anytime train fares",
+    "link": "https://www.financialjuice.com/News/9898198/UK-govt-government-will-set-new-60p-a-mile-limit-on-long-distance-anytime-train-fares.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:01:43 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 영국 정부: 장거리 ‘언제든 이용 가능한’ 열차 요금에 대해 마일당 60펜스라는 새로운 상한선을 설정할 예정"
+  },
+  {
+    "guid": "9898197",
+    "title": "FinancialJuice: UK government: millions to benefit from new 60p-a-mile train fare cap",
+    "link": "https://www.financialjuice.com/News/9898197/UK-government-millions-to-benefit-from-new-60p-a-mile-train-fare-cap.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:01:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 영국 정부, 마일당 60펜스인 새로운 기차 요금 상한제 도입으로 수백만 명이 혜택을 볼 전망"
+  },
+  {
+    "guid": "9898196",
+    "title": "FinancialJuice: UK govt: PM's 10-year plan for Britain includes ending rip-off rail fares and free bus travel for 16- and 17-year-olds",
+    "link": "https://www.financialjuice.com/News/9898196/UK-govt-PMs-10-year-plan-for-Britain-includes-ending-rip-off-rail-fares-and-free-bus-travel-for-16--and-17-year-olds.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 06:01:26 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 영국 정부, 총리의 ‘영국을 위한 10년 계획’에 터무니없이 비싼 철도 요금 철폐 및 16~17세 청소년 대상 무료 버스 이용 포함"
+  },
+  {
+    "guid": "9898168",
+    "title": "FinancialJuice: Dutch November unemployment rate at 4.2%: CBS",
+    "link": "https://www.financialjuice.com/News/9898168/Dutch-November-unemployment-rate-at-42-CBS.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 05:32:17 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 네덜란드 11월 실업률 4.2% 기록: CBS"
+  },
+  {
+    "guid": "9898163",
+    "title": "FinancialJuice: Dutch Unemployment rate SA Actual 4.2% (Forecast -, Previous 4.0%)",
+    "link": "https://www.financialjuice.com/News/9898163/Dutch-Unemployment-rate-SA-Actual-42-Forecast---Previous-40.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 05:30:15 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 네덜란드 실업률(계절조정, 실제) 4.2% (예상 -, 이전 4.0%)"
+  },
+  {
+    "guid": "9898162",
+    "title": "FinancialJuice: UKMTO: all crew safe and accounted for",
+    "link": "https://www.financialjuice.com/News/9898162/UKMTO-all-crew-safe-and-accounted-for.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 05:25:51 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: UKMTO: 모든 선원이 무사하며 소재가 확인됨"
+  },
+  {
+    "guid": "9898161",
+    "title": "FinancialJuice: UKMTO: the master reported tanker hit by unknown projectile while transiting outbound through the strait",
+    "link": "https://www.financialjuice.com/News/9898161/UKMTO-the-master-reported-tanker-hit-by-unknown-projectile-while-transiting-outbound-through-the-strait.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 05:25:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: UKMTO: 선장에 따르면, 유조선이 해협을 빠져나가던 중 정체 불명의 발사체에 피격되었다고 한다"
+  },
+  {
+    "guid": "9898160",
+    "title": "FinancialJuice: UKMTO: report received of an event in Strait of Hormuz on December 16",
+    "link": "https://www.financialjuice.com/News/9898160/UKMTO-report-received-of-an-event-in-Strait-of-Hormuz-on-December-16.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 05:25:29 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: UKMTO: 12월 16일 호르무즈 해협에서 발생한 사건에 대한 보고 접수"
+  },
+  {
+    "guid": "9898140",
+    "title": "FinancialJuice: Russian Defence Ministry: strike vessel carrying military cargo in Black Sea - RIA",
+    "link": "https://www.financialjuice.com/News/9898140/Russian-Defence-Ministry-strike-vessel-carrying-military-cargo-in-Black-Sea---RIA.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 05:05:18 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 러시아 국방부, “흑해에서 군수 물자를 실은 공격함 발견” - RIA"
+  },
+  {
+    "guid": "9898139",
+    "title": "FinancialJuice: Trump: H.R. 185 is plainly unconstitutional",
+    "link": "https://www.financialjuice.com/News/9898139/Trump-HR-185-is-plainly-unconstitutional.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 05:03:57 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “H.R. 185 법안은 명백히 위헌이다”"
+  },
+  {
+    "guid": "9898138",
+    "title": "FinancialJuice: Trump: I will not approve laws penalizing witnesses who helped law enforcement",
+    "link": "https://www.financialjuice.com/News/9898138/Trump-I-will-not-approve-laws-penalizing-witnesses-who-helped-law-enforcement.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 05:03:38 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “법 집행 기관을 도운 증인을 처벌하는 법안은 승인하지 않겠다”"
+  },
+  {
+    "guid": "9898137",
+    "title": "FinancialJuice: Trump: legislation wouldn’t adequately safeguard personal or identifying data of innocent witnesses",
+    "link": "https://www.financialjuice.com/News/9898137/Trump-legislation-wouldnt-adequately-safeguard-personal-or-identifying-data-of-innocent-witnesses.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 05:03:25 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “해당 법안은 무고한 증인들의 개인 정보나 신원 정보를 충분히 보호하지 못할 것”"
+  },
+  {
+    "guid": "9898136",
+    "title": "FinancialJuice: Trump: Legislation would undo DOJ’s meticulous efforts over past two years to safeguard victim identities",
+    "link": "https://www.financialjuice.com/News/9898136/Trump-Legislation-would-undo-DOJs-meticulous-efforts-over-past-two-years-to-safeguard-victim-identities.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 05:03:16 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “이 법안은 지난 2년 동안 피해자 신원을 보호하기 위해 법무부가 기울여온 세심한 노력을 무산시킬 것”"
+  },
+  {
+    "guid": "9898135",
+    "title": "FinancialJuice: Trump: H.R. 185 billion would force DOJ to reveal highly sensitive details about Epstein’s alleged victims without consent",
+    "link": "https://www.financialjuice.com/News/9898135/Trump-HR-185-billion-would-force-DOJ-to-reveal-highly-sensitive-details-about-Epsteins-alleged-victims-without-consent.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 05:03:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “H.R. 1850억 법안은 법무부가 에프스틴의 피해자로 지목된 이들에 대한 극히 민감한 정보를 동의 없이 공개하도록 강요할 것”"
+  },
+  {
+    "guid": "9898134",
+    "title": "FinancialJuice: Taiwan shares gain over 4%",
+    "link": "https://www.financialjuice.com/News/9898134/Taiwan-shares-gain-over-4.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 05:03:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 대만 증시, 4% 이상 상승"
+  },
+  {
+    "guid": "9898112",
+    "title": "FinancialJuice: Trump: H.R. 185 billion wouldn't lead to more public transparency",
+    "link": "https://www.financialjuice.com/News/9898112/Trump-HR-185-billion-wouldnt-lead-to-more-public-transparency.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 05:02:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “H.R. 1,850억은 공공 부문의 투명성 제도로 이어지지 않을 것”"
+  },
+  {
+    "guid": "9898111",
+    "title": "FinancialJuice: Trump: returning without my approval H.R. 185, the Epstein Files transparency act II",
+    "link": "https://www.financialjuice.com/News/9898111/Trump-returning-without-my-approval-HR-185-the-Epstein-Files-transparency-act-II.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 05:00:54 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “내 승인 없이 H.R. 185, ‘엡스타인 파일 투명성 법안 II’를 재상정했다”"
+  },
+  {
+    "guid": "9898090",
+    "title": "FinancialJuice: US House press gallery: clerk reads veto message from President Trump on H.R.185 - Epstein files transparency act II",
+    "link": "https://www.financialjuice.com/News/9898090/US-House-press-gallery-clerk-reads-veto-message-from-President-Trump-on-HR185---Epstein-files-transparency-act-II.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 04:43:13 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 하원 기자단: 서기가 H.R.185(엡스타인 파일 투명성 법안 II)에 대한 트럼프 대통령의 거부권 메시지를 낭독하다"
+  },
+  {
+    "guid": "9898082",
+    "title": "FinancialJuice: Drone strike triggers fire at industrial site in Russia's Ryazan region: governor",
+    "link": "https://www.financialjuice.com/News/9898082/Drone-strike-triggers-fire-at-industrial-site-in-Russias-Ryazan-region-governor.aspx?xy=rss",
+    "pubDate": "Thu, 17 Dec 2026 04:21:13 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 러시아 랴잔 주 산업 단지에서 드론 공격으로 화재 발생… 주지사 발표"
+  },
+  {
     "guid": "9898048",
     "title": "FinancialJuice: Japan tax revenue for next fiscal year at record above 90 trillion yen: says",
     "link": "https://www.financialjuice.com/News/9898048/Japan-tax-revenue-for-next-fiscal-year-at-record-above-90-trillion-yen-says.aspx?xy=rss",
