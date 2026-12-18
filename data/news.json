@@ -1,5 +1,733 @@
 [
   {
+    "guid": "9900341",
+    "title": "FinancialJuice: BoJ's Governor Ueda: Underlying inflation has broadly reached 2%, but that does not mean the 2% target has been achieved in a sustainable and stable manner.",
+    "link": "https://www.financialjuice.com/News/9900341/BoJs-Governor-Ueda-Underlying-inflation-has-broadly-reached-2-but-that-does-not-mean-the-2-target-has-been-achieved-in-a-sustainable-and-stable-manner.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:23:30 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 핵심 인플레이션은 대체로 2% 수준에 도달했으나, 그렇다고 해서 2% 목표가 지속 가능하고 안정적인 방식으로 달성되었다는 의미는 아니다."
+  },
+  {
+    "guid": "9900340",
+    "title": "FinancialJuice: BoJ's Governor Ueda: No comment on FX moves right after our policy change.",
+    "link": "https://www.financialjuice.com/News/9900340/BoJs-Governor-Ueda-No-comment-on-FX-moves-right-after-our-policy-change.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:19:20 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 정책 변경 직후의 외환 시장 움직임에 대해서는 논평하지 않겠다."
+  },
+  {
+    "guid": "9900332",
+    "title": "FinancialJuice: ECB's Moulin: Rate of 2.75% remains 'very moderate' compared with expected 2027 inflation.",
+    "link": "https://www.financialjuice.com/News/9900332/ECBs-Moulin-Rate-of-275-remains-very-moderate-compared-with-expected-2027-inflation.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:15:47 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB의 물랭, “2027년 예상 인플레이션에 비추어 볼 때 2.75%의 금리 수준은 여전히 ‘매우 온건한’ 수준이다.”"
+  },
+  {
+    "guid": "9900331",
+    "title": "FinancialJuice: ECB's Moulin: Rate hikes unlikely to stifle french economic growth.",
+    "link": "https://www.financialjuice.com/News/9900331/ECBs-Moulin-Rate-hikes-unlikely-to-stifle-french-economic-growth.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:15:33 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB의 물랭, “금리 인상이 프랑스 경제 성장을 저해할 가능성은 낮다.”"
+  },
+  {
+    "guid": "9900325",
+    "title": "FinancialJuice: SNB Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9900325/SNB-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:09:41 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 스위스 국립은행(SNB) 금리 결정 확률"
+  },
+  {
+    "guid": "9900324",
+    "title": "FinancialJuice: RBNZ Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9900324/RBNZ-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:09:22 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 뉴질랜드 중앙은행(RBNZ) 금리 결정 확률"
+  },
+  {
+    "guid": "9900323",
+    "title": "FinancialJuice: RBA Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9900323/RBA-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:09:07 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 호주중앙은행(RBA) 금리 결정 확률"
+  },
+  {
+    "guid": "9900322",
+    "title": "FinancialJuice: BoJ Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9900322/BoJ-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:08:51 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행 금리 결정 확률"
+  },
+  {
+    "guid": "9900321",
+    "title": "FinancialJuice: BoJ Governor Ueda: Inflation will accelerate toward next spring",
+    "link": "https://www.financialjuice.com/News/9900321/BoJ-Governor-Ueda-Inflation-will-accelerate-toward-next-spring.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:07:06 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재 “내년 봄을 향해 인플레이션이 가속화될 것”"
+  },
+  {
+    "guid": "9900320",
+    "title": "FinancialJuice: BoC Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9900320/BoC-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:06:39 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 캐나다 중앙은행(BoC) 금리 결정 확률"
+  },
+  {
+    "guid": "9900319",
+    "title": "FinancialJuice: BoE Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9900319/BoE-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:06:21 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 영국 중앙은행(BoE) 금리 결정 확률"
+  },
+  {
+    "guid": "9900318",
+    "title": "FinancialJuice: ECB Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9900318/ECB-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:06:06 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB 금리 결정 확률"
+  },
+  {
+    "guid": "9900317",
+    "title": "FinancialJuice: Fed Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9900317/Fed-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:05:50 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준 금리 결정 확률"
+  },
+  {
+    "guid": "9900316",
+    "title": "FinancialJuice: Commodities Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9900316/Commodities-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:05:21 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 원자재 내재 변동성"
+  },
+  {
+    "guid": "9900315",
+    "title": "FinancialJuice: FX Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9900315/FX-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:05:03 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 외환 시장 내재 변동성"
+  },
+  {
+    "guid": "9900314",
+    "title": "FinancialJuice: US Index Futures Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9900314/US-Index-Futures-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:04:47 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 지수 선물의 내재 변동성"
+  },
+  {
+    "guid": "9900313",
+    "title": "FinancialJuice: Top S&P 500 Stock Names Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9900313/Top-SP-500-Stock-Names-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:04:31 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: S&P 500 지수 구성 종목별 내재 변동성"
+  },
+  {
+    "guid": "9900312",
+    "title": "FinancialJuice: 120-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9900312/120-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:03:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 120일 상관관계 행렬"
+  },
+  {
+    "guid": "9900311",
+    "title": "FinancialJuice: 90-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9900311/90-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:03:24 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 90일 상관관계 행렬"
+  },
+  {
+    "guid": "9900310",
+    "title": "FinancialJuice: 60-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9900310/60-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:03:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 60일 상관관계 행렬"
+  },
+  {
+    "guid": "9900309",
+    "title": "FinancialJuice: ECB's Moulin: Policy rate still at a \"very moderate\" level",
+    "link": "https://www.financialjuice.com/News/9900309/ECBs-Moulin-Policy-rate-still-at-a-very-moderate-level.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:02:47 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB의 물랭, “정책 금리는 여전히 ‘매우 완만한’ 수준”"
+  },
+  {
+    "guid": "9900304",
+    "title": "FinancialJuice: 30-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9900304/30-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:02:22 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 30일 상관관계 행렬"
+  },
+  {
+    "guid": "9900292",
+    "title": "FinancialJuice: Bank of France cuts 2026 GDP growth forecast to 0.2% from 0.4%, cuts 2027 view to 0.5% from 0.9%",
+    "link": "https://www.financialjuice.com/News/9900292/Bank-of-France-cuts-2026-GDP-growth-forecast-to-02-from-04-cuts-2027-view-to-05-from-09.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:02:02 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 프랑스 중앙은행, 2026년 GDP 성장률 전망치를 0.4%에서 0.2%로 하향 조정하고, 2027년 전망치도 0.9%에서 0.5%로 하향 조정"
+  },
+  {
+    "guid": "9900291",
+    "title": "FinancialJuice: Bank of France raises 2027 inflation forecast to 2.9% from 1.9% previously; sees 2026 inflation at 2.5%",
+    "link": "https://www.financialjuice.com/News/9900291/Bank-of-France-raises-2027-inflation-forecast-to-29-from-19-previously-sees-2026-inflation-at-25.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:01:55 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 프랑스 중앙은행, 2027년 인플레이션 전망치를 기존 1.9%에서 2.9%로 상향 조정… 2026년 인플레이션은 2.5%로 전망"
+  },
+  {
+    "guid": "9900290",
+    "title": "FinancialJuice: Norwegian Unemployment Rate NSA Actual 2% (Forecast -, Previous 2.0%)",
+    "link": "https://www.financialjuice.com/News/9900290/Norwegian-Unemployment-Rate-NSA-Actual-2-Forecast---Previous-20.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:00:26 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 노르웨이 실업률(계절 조정 전, 실제) 2% (예상 -, 이전 2.0%)"
+  },
+  {
+    "guid": "9900286",
+    "title": "FinancialJuice: Swedish Unemployment Rate Actual 7.9% (Forecast -, Previous 7.7%)",
+    "link": "https://www.financialjuice.com/News/9900286/Swedish-Unemployment-Rate-Actual-79-Forecast---Previous-77.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:00:16 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 스웨덴 실업률 실제 7.9% (예상 -, 이전 7.7%)"
+  },
+  {
+    "guid": "9900285",
+    "title": "FinancialJuice: Swedish Unemployment Rate SA Actual 8.6% (Forecast 8.5%, Previous 8.2%)",
+    "link": "https://www.financialjuice.com/News/9900285/Swedish-Unemployment-Rate-SA-Actual-86-Forecast-85-Previous-82.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:00:16 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 스웨덴 실업률(계절조정, 실제) 8.6% (예상 8.5%, 이전 8.2%)"
+  },
+  {
+    "guid": "9900284",
+    "title": "FinancialJuice: German PPI MoM Actual 0.4% (Forecast -0.1%, Previous 1.4%)",
+    "link": "https://www.financialjuice.com/News/9900284/German-PPI-MoM-Actual-04-Forecast--01-Previous-14.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:00:06 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 독일 생산자물가지수(PPI) 전월 대비 실제치 0.4% (예상 -0.1%, 전월 1.4%)"
+  },
+  {
+    "guid": "9900283",
+    "title": "FinancialJuice: German PPI YoY Actual 8.5% (Forecast 8.1%, Previous 8.1%)",
+    "link": "https://www.financialjuice.com/News/9900283/German-PPI-YoY-Actual-85-Forecast-81-Previous-81.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:00:06 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 독일 생산자물가지수(PPI) 전년 동기 대비 실제치 8.5% (예상치 8.1%, 전월치 8.1%)"
+  },
+  {
+    "guid": "9900282",
+    "title": "FinancialJuice: UK Retail Sales MoM Actual 0.3% (Forecast -0.3%, Previous 0.7%)",
+    "link": "https://www.financialjuice.com/News/9900282/UK-Retail-Sales-MoM-Actual-03-Forecast--03-Previous-07.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:00:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 영국 소매판매 전월 대비 실제치 0.3% (예상 -0.3%, 전월 0.7%)"
+  },
+  {
+    "guid": "9900281",
+    "title": "FinancialJuice: UK Core Retail Sales MoM Actual 0.1% (Forecast -0.5%, Previous 0.9%)",
+    "link": "https://www.financialjuice.com/News/9900281/UK-Core-Retail-Sales-MoM-Actual-01-Forecast--05-Previous-09.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:00:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 영국 핵심 소매판매 전월 대비 실제치 0.1% (예상 -0.5%, 이전 0.9%)"
+  },
+  {
+    "guid": "9900280",
+    "title": "FinancialJuice: UK Retail Sales YoY Actual 2.7% (Forecast 2.4%, Previous 2.3%)",
+    "link": "https://www.financialjuice.com/News/9900280/UK-Retail-Sales-YoY-Actual-27-Forecast-24-Previous-23.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:00:02 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 영국 소매판매 전년 동기 대비 실제 2.7% (예상 2.4%, 전월 2.3%)"
+  },
+  {
+    "guid": "9900279",
+    "title": "FinancialJuice: UK Core Retail Sales YoY Actual 2.9% (Forecast 2.6%, Previous 2.5%)",
+    "link": "https://www.financialjuice.com/News/9900279/UK-Core-Retail-Sales-YoY-Actual-29-Forecast-26-Previous-25.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:00:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 영국 핵심 소매판매 전년 동기 대비 실제 2.9% (예상 2.6%, 이전 2.5%)"
+  },
+  {
+    "guid": "9900278",
+    "title": "FinancialJuice: German GfK Consumer Sentiment Actual -31.2 (Forecast -29.8, Previous -30.2)",
+    "link": "https://www.financialjuice.com/News/9900278/German-GfK-Consumer-Sentiment-Actual--312-Forecast--298-Previous--302.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 07:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 독일 GfK 소비자 신뢰지수 실제치 -31.2 (예상치 -29.8, 전월치 -30.2)"
+  },
+  {
+    "guid": "9900277",
+    "title": "FinancialJuice: BoJ's Governor Ueda: Will revise estimated range for neutral rates once we have a little more data.",
+    "link": "https://www.financialjuice.com/News/9900277/BoJs-Governor-Ueda-Will-revise-estimated-range-for-neutral-rates-once-we-have-a-little-more-data.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 06:55:24 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 데이터가 조금 더 확보되면 중립 금리 예상 범위를 수정할 예정이다."
+  },
+  {
+    "guid": "9900276",
+    "title": "FinancialJuice: BoJ's Governor Ueda: Our surveys have shown that increasing number of small, medium-sized firms are feeling the impact of rising borrowing costs.",
+    "link": "https://www.financialjuice.com/News/9900276/BoJs-Governor-Ueda-Our-surveys-have-shown-that-increasing-number-of-small-medium-sized-firms-are-feeling-the-impact-of-rising-borrowing-costs.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 06:52:46 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 우리 조사 결과에 따르면, 대출 비용 상승의 영향을 느끼는 중소기업이 점점 늘어나고 있는 것으로 나타났다."
+  },
+  {
+    "guid": "9900275",
+    "title": "FinancialJuice: BoJ's Governor Ueda: More difficult from now will be to anchor underlying inflation at 2%.",
+    "link": "https://www.financialjuice.com/News/9900275/BoJs-Governor-Ueda-More-difficult-from-now-will-be-to-anchor-underlying-inflation-at-2.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 06:47:47 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 앞으로는 기저 인플레이션을 2% 수준으로 안정시키는 것이 더 어려워질 것이다."
+  },
+  {
+    "guid": "9900263",
+    "title": "FinancialJuice: BoJ's Governor Ueda: Will examine upside price risks toward January meeting.",
+    "link": "https://www.financialjuice.com/News/9900263/BoJs-Governor-Ueda-Will-examine-upside-price-risks-toward-January-meeting.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 06:44:08 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 1월 회의에 앞서 물가 상승 리스크를 검토할 예정이다."
+  },
+  {
+    "guid": "9900262",
+    "title": "FinancialJuice: CitiGroup sets 12-month bitcoin target at $72,597.",
+    "link": "https://www.financialjuice.com/News/9900262/CitiGroup-sets-12-month-bitcoin-target-at-72597.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 06:41:17 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 씨티그룹, 비트코인 12개월 목표가를 72,597달러로 제시."
+  },
+  {
+    "guid": "9900261",
+    "title": "FinancialJuice: BoJ's Governor Ueda: No specific pace of rate hike in mind.",
+    "link": "https://www.financialjuice.com/News/9900261/BoJs-Governor-Ueda-No-specific-pace-of-rate-hike-in-mind.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 06:40:08 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 금리 인상 속도에 대한 구체적인 계획은 없다."
+  },
+  {
+    "guid": "9900260",
+    "title": "FinancialJuice: BoJ's Governor Ueda: Need to be mindful of various upside price risks.",
+    "link": "https://www.financialjuice.com/News/9900260/BoJs-Governor-Ueda-Need-to-be-mindful-of-various-upside-price-risks.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 06:38:55 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 다양한 물가 상승 위험에 유의해야 한다."
+  },
+  {
+    "guid": "9900259",
+    "title": "FinancialJuice: BoJ's Governor Ueda: BoJ will consider adjustment timing, pace while looking at likelihood of achieving economic, price outlook baseline scenario as well as risks to those outlook.",
+    "link": "https://www.financialjuice.com/News/9900259/BoJs-Governor-Ueda-BoJ-will-consider-adjustment-timing-pace-while-looking-at-likelihood-of-achieving-economic-price-outlook-baseline-scenario-as-well-as-risks-to-those-outlook.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 06:36:24 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 일본은행은 경제 및 물가 전망의 기본 시나리오 달성 가능성과 이에 대한 위험 요인을 면밀히 검토하면서 조정 시기와 속도를 고려할 것이다."
+  },
+  {
+    "guid": "9900258",
+    "title": "FinancialJuice: BoJ's Governor Ueda: Japan's financial conditions have been accommodative.",
+    "link": "https://www.financialjuice.com/News/9900258/BoJs-Governor-Ueda-Japans-financial-conditions-have-been-accommodative.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 06:35:11 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 일본의 금융 여건은 완화적이었다."
+  },
+  {
+    "guid": "9900257",
+    "title": "FinancialJuice: BoJ's Governor Ueda: We need to keep paying attention to impact of middle east situation, AI development, Forex moves on Japan's economy, prices.",
+    "link": "https://www.financialjuice.com/News/9900257/BoJs-Governor-Ueda-We-need-to-keep-paying-attention-to-impact-of-middle-east-situation-AI-development-Forex-moves-on-Japans-economy-prices.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 06:34:23 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 중동 정세, AI 발전, 외환 시장 변동이 일본 경제와 물가에 미치는 영향에 계속 주의를 기울여야 한다."
+  },
+  {
+    "guid": "9900256",
+    "title": "FinancialJuice: BoJ's Governor Ueda: Underlying inflation is consistent with price goal.",
+    "link": "https://www.financialjuice.com/News/9900256/BoJs-Governor-Ueda-Underlying-inflation-is-consistent-with-price-goal.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 06:33:57 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 기저 인플레이션은 물가 목표와 일치한다."
+  },
+  {
+    "guid": "9900211",
+    "title": "FinancialJuice: Russian Defence Ministry: vessel with military cargo struck in Black Sea",
+    "link": "https://www.financialjuice.com/News/9900211/Russian-Defence-Ministry-vessel-with-military-cargo-struck-in-Black-Sea.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 06:01:04 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 러시아 국방부, 흑해에서 군수 물자를 실은 선박이 피격되었다고 밝혔다"
+  },
+  {
+    "guid": "9900193",
+    "title": "FinancialJuice: Dollar/yen extends losses, last down 0.43% at 160.820",
+    "link": "https://www.financialjuice.com/News/9900193/Dollaryen-extends-losses-last-down-043-at-160820.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 05:44:35 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 달러/엔 환율 하락세 이어가며, 현재 0.43% 하락한 160.820을 기록 중"
+  },
+  {
+    "guid": "9900192",
+    "title": "FinancialJuice: Three killed, eight wounded in Ukrainian strike on Russia-held Luhansk: Russia-installed official",
+    "link": "https://www.financialjuice.com/News/9900192/Three-killed-eight-wounded-in-Ukrainian-strike-on-Russia-held-Luhansk-Russia-installed-official.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 05:37:26 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 러시아가 장악한 루한스크 지역에 대한 우크라이나의 공습으로 3명 사망, 8명 부상… 러시아가 임명한 관리 발표"
+  },
+  {
+    "guid": "9900135",
+    "title": "FinancialJuice: Jpmorgan's Dimon tells bank CEOs he targets July for post-quantum encryption readiness, sources say",
+    "link": "https://www.financialjuice.com/News/9900135/Jpmorgans-Dimon-tells-bank-CEOs-he-targets-July-for-post-quantum-encryption-readiness-sources-say.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 05:01:04 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 소식통에 따르면, JP모건의 다이먼 CEO가 은행 CEO들에게 7월까지 양자 암호화 대비를 완료할 계획이라고 밝혔다"
+  },
+  {
+    "guid": "9900079",
+    "title": "FinancialJuice: China finance ministry offers 3-year bonds at 1.0289% yield: traders",
+    "link": "https://www.financialjuice.com/News/9900079/China-finance-ministry-offers-3-year-bonds-at-10289-yield-traders.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 03:39:25 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 중국 재무부, 수익률 1.0289%의 3년물 국채 발행…거래원들"
+  },
+  {
+    "guid": "9900056",
+    "title": "FinancialJuice: US Southcom: confirmed intelligence reveals vessel's active role in drug trafficking",
+    "link": "https://www.financialjuice.com/News/9900056/US-Southcom-confirmed-intelligence-reveals-vessels-active-role-in-drug-trafficking.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 03:14:32 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미 남부사령부: 확인된 정보에 따르면 해당 선박이 마약 밀매에 적극적으로 관여한 것으로 드러났다"
+  },
+  {
+    "guid": "9900055",
+    "title": "FinancialJuice: US Southcom: operation kills three narco-terrorists",
+    "link": "https://www.financialjuice.com/News/9900055/US-Southcom-operation-kills-three-narco-terrorists.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 03:14:09 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미 남부사령부, 작전으로 마약 테러리스트 3명 사살"
+  },
+  {
+    "guid": "9900054",
+    "title": "FinancialJuice: US Southcom: joint task force western hemisphere carried out lethal strike on fast vessel along narco-trafficking routes in Caribbean",
+    "link": "https://www.financialjuice.com/News/9900054/US-Southcom-joint-task-force-western-hemisphere-carried-out-lethal-strike-on-fast-vessel-along-narco-trafficking-routes-in-Caribbean.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 03:13:37 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 미 남부사령부(US Southcom): 서반구 합동태스크포스가 카리브해의 마약 밀매 경로를 따라 항해하던 고속정에 치명적인 타격을 가했다"
+  },
+  {
+    "guid": "9900053",
+    "title": "FinancialJuice: BoJ: underlying CPI inflation likely to stay near 2% as central bank tweaks monetary easing",
+    "link": "https://www.financialjuice.com/News/9900053/BoJ-underlying-CPI-inflation-likely-to-stay-near-2-as-central-bank-tweaks-monetary-easing.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 03:05:00 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행(BoJ): 중앙은행이 통화 완화 정책을 미세 조정함에 따라 기저 소비자물가 상승률은 2% 근처에서 유지될 전망"
+  },
+  {
+    "guid": "9900052",
+    "title": "FinancialJuice: BoJ: CPI rising to about 2.5% recently on import price increase and other factors",
+    "link": "https://www.financialjuice.com/News/9900052/BoJ-CPI-rising-to-about-25-recently-on-import-price-increase-and-other-factors.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 03:02:40 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행(BoJ): 최근 수입물가 상승 등 여러 요인으로 소비자물가지수(CPI)가 약 2.5%까지 상승"
+  },
+  {
+    "guid": "9900042",
+    "title": "FinancialJuice: BOJ says inflation expectations have stayed near 2%",
+    "link": "https://www.financialjuice.com/News/9900042/BOJ-says-inflation-expectations-have-stayed-near-2.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 03:01:43 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행, 인플레이션 기대치가 2% 수준에서 유지되고 있다고 밝혀"
+  },
+  {
+    "guid": "9900040",
+    "title": "FinancialJuice: BOJ: yen depreciation likely to boost prices, mainly of durable goods",
+    "link": "https://www.financialjuice.com/News/9900040/BOJ-yen-depreciation-likely-to-boost-prices-mainly-of-durable-goods.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:58:50 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ): 엔화 약세가 주로 내구재 가격을 끌어올릴 것으로 보인다"
+  },
+  {
+    "guid": "9900039",
+    "title": "FinancialJuice: oj: underlying inflation expected to hold at about 2% level",
+    "link": "https://www.financialjuice.com/News/9900039/oj-underlying-inflation-expected-to-hold-at-about-2-level.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:56:49 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: oj: 기초 인플레이션은 약 2% 수준에서 유지될 것으로 예상된다"
+  },
+  {
+    "guid": "9900038",
+    "title": "FinancialJuice: Dollar/yen holds steady after Bank of Japan decision, last at 161.30",
+    "link": "https://www.financialjuice.com/News/9900038/Dollaryen-holds-steady-after-Bank-of-Japan-decision-last-at-16130.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:56:22 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행 결정 이후 달러/엔 환율 안정세 유지, 현재 161.30"
+  },
+  {
+    "guid": "9900037",
+    "title": "FinancialJuice: Boj’s Sato: Best to carefully examine cumulative effects of past adjustments on financial conditions, maintain current monetary policy",
+    "link": "https://www.financialjuice.com/News/9900037/Bojs-Sato-Best-to-carefully-examine-cumulative-effects-of-past-adjustments-on-financial-conditions-maintain-current-monetary-policy.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:56:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ)의 사토: 과거 조정 조치가 금융 여건에 미친 누적적 영향을 신중하게 검토하고, 현행 통화 정책을 유지하는 것이 최선"
+  },
+  {
+    "guid": "9900036",
+    "title": "FinancialJuice: BOJ: risk underlying inflation could exceed 2% from multiple price pressures",
+    "link": "https://www.financialjuice.com/News/9900036/BOJ-risk-underlying-inflation-could-exceed-2-from-multiple-price-pressures.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:55:36 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행(BOJ): 다양한 물가 상승 압력으로 인해 인플레이션의 잠재적 위험 수준이 2%를 초과할 수 있다"
+  },
+  {
+    "guid": "9900035",
+    "title": "FinancialJuice: BOJ: companies' conduct increasingly favors boosting wages and prices, with multiple factors potentially pushing prices higher",
+    "link": "https://www.financialjuice.com/News/9900035/BOJ-companies-conduct-increasingly-favors-boosting-wages-and-prices-with-multiple-factors-potentially-pushing-prices-higher.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:55:25 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ): 기업들의 행보가 임금 및 물가 상승을 점점 더 부추기고 있으며, 여러 요인이 물가 상승을 유발할 가능성이 있다"
+  },
+  {
+    "guid": "9900034",
+    "title": "FinancialJuice: BOJ's Sato considered both upside and downside uncertainties in economic activity, prices increased recently",
+    "link": "https://www.financialjuice.com/News/9900034/BOJs-Sato-considered-both-upside-and-downside-uncertainties-in-economic-activity-prices-increased-recently.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:55:23 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ)의 사토 총재는 경제 활동과 관련하여 상승 및 하락 양측의 불확실성을 모두 고려했으며, 최근 물가가 상승했다"
+  },
+  {
+    "guid": "9900033",
+    "title": "FinancialJuice: BOJ: must stay alert to risks like Middle East conflict, AI progress, FX swings and effects on Japan's economy, prices",
+    "link": "https://www.financialjuice.com/News/9900033/BOJ-must-stay-alert-to-risks-like-Middle-East-conflict-AI-progress-FX-swings-and-effects-on-Japans-economy-prices.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:55:10 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 일본은행(BOJ): 중동 분쟁, 인공지능(AI) 발전, 환율 변동 및 이에 따른 일본 경제와 물가에 미치는 영향과 같은 위험 요소에 대해 경계를 늦추지 말아야 한다."
+  },
+  {
+    "guid": "9900032",
+    "title": "FinancialJuice: BOJ's Asada considered desirable to maintain guidance for money market operations",
+    "link": "https://www.financialjuice.com/News/9900032/BOJs-Asada-considered-desirable-to-maintain-guidance-for-money-market-operations.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:54:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ)의 아사다 총재는 자금시장 운영에 대한 지침을 유지하는 것이 바람직하다고 판단했다"
+  },
+  {
+    "guid": "9900031",
+    "title": "FinancialJuice: BOJ: risk of medium- to long-term inflation expectations rising and core CPI inflation exceeding 2% price stability target",
+    "link": "https://www.financialjuice.com/News/9900031/BOJ-risk-of-medium--to-long-term-inflation-expectations-rising-and-core-CPI-inflation-exceeding-2-price-stability-target.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:54:34 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행(BOJ): 중장기 인플레이션 기대치가 상승하고 핵심 소비자물가 상승률이 2% 물가 안정 목표를 초과할 위험이 있다"
+  },
+  {
+    "guid": "9900030",
+    "title": "FinancialJuice: BoJ: expect to continue hiking interest rates amid economic conditions",
+    "link": "https://www.financialjuice.com/News/9900030/BoJ-expect-to-continue-hiking-interest-rates-amid-economic-conditions.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:54:34 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BoJ), 경제 여건에 따라 금리 인상을 지속할 것으로 전망"
+  },
+  {
+    "guid": "9900029",
+    "title": "FinancialJuice: BOJ’s Asada considered: to further assess cumulative impact of past rate hikes on economic activity, prices emerging with time lag",
+    "link": "https://www.financialjuice.com/News/9900029/BOJs-Asada-considered-to-further-assess-cumulative-impact-of-past-rate-hikes-on-economic-activity-prices-emerging-with-time-lag.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:54:20 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행(BOJ)의 아사다 총재는 과거 금리 인상이 경제 활동과 물가에 미친 누적적 영향을 추가로 평가할 필요가 있다고 밝혔다. 이러한 영향은 시차를 두고 나타나고 있다."
+  },
+  {
+    "guid": "9900028",
+    "title": "FinancialJuice: BOJ: will conduct monetary policy as appropriate to sustainably and stably achieve price target",
+    "link": "https://www.financialjuice.com/News/9900028/BOJ-will-conduct-monetary-policy-as-appropriate-to-sustainably-and-stably-achieve-price-target.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:54:13 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ): 물가 목표를 지속 가능하고 안정적으로 달성하기 위해 적절한 통화 정책을 시행할 것"
+  },
+  {
+    "guid": "9900027",
+    "title": "FinancialJuice: oj: stabilising core inflation near 2% is crucial to avoid risk of inflation overshoot",
+    "link": "https://www.financialjuice.com/News/9900027/oj-stabilising-core-inflation-near-2-is-crucial-to-avoid-risk-of-inflation-overshoot.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:54:09 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: oj: 인플레이션이 목표치를 초과할 위험을 피하기 위해서는 핵심 인플레이션을 2% 부근에서 안정시키는 것이 매우 중요하다"
+  },
+  {
+    "guid": "9900026",
+    "title": "FinancialJuice: BOJ: will consider timing, pace of policy changes in assessing likelihood of baseline scenario and risks to outlook",
+    "link": "https://www.financialjuice.com/News/9900026/BOJ-will-consider-timing-pace-of-policy-changes-in-assessing-likelihood-of-baseline-scenario-and-risks-to-outlook.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ): 기본 시나리오의 실현 가능성과 전망에 대한 위험 요인을 평가할 때 정책 변경의 시기와 속도를 고려할 예정"
+  },
+  {
+    "guid": "9900025",
+    "title": "FinancialJuice: BOJ: accommodative financial conditions likely to persist after policy rate shift",
+    "link": "https://www.financialjuice.com/News/9900025/BOJ-accommodative-financial-conditions-likely-to-persist-after-policy-rate-shift.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:43 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행(BOJ): 정책 금리 조정 이후에도 완화적인 금융 여건이 지속될 전망"
+  },
+  {
+    "guid": "9900023",
+    "title": "FinancialJuice: BoJ: companies' funding demand rises, financial institutions maintain proactive lending stance",
+    "link": "https://www.financialjuice.com/News/9900023/BoJ-companies-funding-demand-rises-financial-institutions-maintain-proactive-lending-stance.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:31 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BoJ): 기업의 자금 조달 수요 증가, 금융기관들은 적극적인 대출 기조 유지"
+  },
+  {
+    "guid": "9900022",
+    "title": "FinancialJuice: Boj: Japan's economy likely to keep moderate growth",
+    "link": "https://www.financialjuice.com/News/9900022/Boj-Japans-economy-likely-to-keep-moderate-growth.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ): 일본 경제, 완만한 성장세 지속될 전망"
+  },
+  {
+    "guid": "9900021",
+    "title": "FinancialJuice: BOJ: real interest rates stay low, mostly in short-term range",
+    "link": "https://www.financialjuice.com/News/9900021/BOJ-real-interest-rates-stay-low-mostly-in-short-term-range.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:25 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ): 실질 금리, 주로 단기 구간에서 낮은 수준 유지"
+  },
+  {
+    "guid": "9900020",
+    "title": "FinancialJuice: BOJ board members Asada, Sato opposed decision on rates",
+    "link": "https://www.financialjuice.com/News/9900020/BOJ-board-members-Asada-Sato-opposed-decision-on-rates.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:23 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ) 이사 아사다, 사토, 금리 결정에 반대"
+  },
+  {
+    "guid": "9900019",
+    "title": "FinancialJuice: South Korea government approves $7.6 billion transfer to US for Texas power plant investment",
+    "link": "https://www.financialjuice.com/News/9900019/South-Korea-government-approves-76-billion-transfer-to-US-for-Texas-power-plant-investment.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:23 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 한국 정부, 텍사스 발전소 투자 위해 미국으로 76억 달러 송금 승인"
+  },
+  {
+    "guid": "9900018",
+    "title": "FinancialJuice: BOJ: plans to continue hiking interest rates amid economic, price, financial changes",
+    "link": "https://www.financialjuice.com/News/9900018/BOJ-plans-to-continue-hiking-interest-rates-amid-economic-price-financial-changes.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:21 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ), 경제·물가·금융 여건 변화에 따라 금리 인상을 지속할 계획"
+  },
+  {
+    "guid": "9900017",
+    "title": "FinancialJuice: boj: japan's economy improving moderately despite some vulnerabilities",
+    "link": "https://www.financialjuice.com/News/9900017/boj-japans-economy-improving-moderately-despite-some-vulnerabilities.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:19 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ): 일부 취약점에도 불구하고 일본 경제는 완만하게 개선되고 있다"
+  },
+  {
+    "guid": "9900016",
+    "title": "FinancialJuice: BoJ: financial conditions remain accommodative",
+    "link": "https://www.financialjuice.com/News/9900016/BoJ-financial-conditions-remain-accommodative.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:18 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BoJ): 금융 여건은 여전히 완화적"
+  },
+  {
+    "guid": "9900015",
+    "title": "FinancialJuice: BOJ sets rate policy with 7-2 split vote",
+    "link": "https://www.financialjuice.com/News/9900015/BOJ-sets-rate-policy-with-7-2-split-vote.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:12 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행, 7대 2 표결로 금리 정책 결정"
+  },
+  {
+    "guid": "9900014",
+    "title": "FinancialJuice: BoJ lifts short-term interest rate target to 1.5%, highest since 1995",
+    "link": "https://www.financialjuice.com/News/9900014/BoJ-lifts-short-term-interest-rate-target-to-15-highest-since-1995.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:12 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행, 단기 금리 목표치를 1.5%로 인상… 1995년 이후 최고치"
+  },
+  {
+    "guid": "9900013",
+    "title": "FinancialJuice: Dollar/yen last slips 0.32% to 161",
+    "link": "https://www.financialjuice.com/News/9900013/Dollaryen-last-slips-032-to-161.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:12 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 달러/엔 환율이 0.32% 하락해 161을 기록했습니다."
+  },
+  {
+    "guid": "9900012",
+    "title": "FinancialJuice: BoJ lifts short-term interest rate target, first time delivering three hikes in a year since 1989",
+    "link": "https://www.financialjuice.com/News/9900012/BoJ-lifts-short-term-interest-rate-target-first-time-delivering-three-hikes-in-a-year-since-1989.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:08 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행, 단기 금리 목표치 인상… 1989년 이후 처음으로 1년 만에 세 차례 금리 인상 단행"
+  },
+  {
+    "guid": "9900011",
+    "title": "FinancialJuice: BoJ lifts short-term interest rate target to 1.50% from 1.25%, highest since 1995",
+    "link": "https://www.financialjuice.com/News/9900011/BoJ-lifts-short-term-interest-rate-target-to-150-from-125-highest-since-1995.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:06 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행, 단기 금리 목표치를 1.25%에서 1.50%로 인상… 1995년 이후 최고치"
+  },
+  {
+    "guid": "9900024",
+    "title": "FinancialJuice: BoJ Rate Decision Actual 1.5% (Forecast 1.5%, Previous 1.25%)",
+    "link": "https://www.financialjuice.com/News/9900024/BoJ-Rate-Decision-Actual-15-Forecast-15-Previous-125.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:53:06 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행 금리 결정, 실제 1.5% (예상 1.5%, 이전 1.25%)"
+  },
+  {
+    "guid": "9899991",
+    "title": "FinancialJuice: Dollar/yen extends losses, last down 0.25% at 161.110",
+    "link": "https://www.financialjuice.com/News/9899991/Dollaryen-extends-losses-last-down-025-at-161110.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:21:26 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 달러/엔 환율 하락세 이어가며, 현재 0.25% 하락한 161.110을 기록 중"
+  },
+  {
+    "guid": "9899990",
+    "title": "FinancialJuice: South Korea government approves $7.6 billion transfer to US for Texas power plant investment: industry ministry",
+    "link": "https://www.financialjuice.com/News/9899990/South-Korea-government-approves-76-billion-transfer-to-US-for-Texas-power-plant-investment-industry-ministry.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 02:04:38 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 한국 정부, 텍사스 발전소 투자 위해 미국으로 76억 달러 송금 승인…산업통상자원부"
+  },
+  {
+    "guid": "9899863",
+    "title": "FinancialJuice: China central bank injects 246.5 billion yuan via overnight reverse repos at 1.25%: statement",
+    "link": "https://www.financialjuice.com/News/9899863/China-central-bank-injects-2465-billion-yuan-via-overnight-reverse-repos-at-125-statement.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 01:21:27 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 중국 중앙은행, 1.25% 금리의 하루 만기 역레포를 통해 2,465억 위안 유동성 공급: 성명서"
+  },
+  {
+    "guid": "9899850",
+    "title": "FinancialJuice: China ministry of industry and information technology: systematic, scientific and coordinated framework of industrial standards for humanoid robots to be established by 2028",
+    "link": "https://www.financialjuice.com/News/9899850/China-ministry-of-industry-and-information-technology-systematic-scientific-and-coordinated-framework-of-industrial-standards-for-humanoid-robots-to-be-established-by-2028.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 01:15:56 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국 산업정보기술부: 2028년까지 휴머노이드 로봇에 대한 체계적이고 과학적이며 조화로운 산업 표준 체계 구축 예정"
+  },
+  {
+    "guid": "9899845",
+    "title": "FinancialJuice: China ministry of industry and information technology: 10 departments issue guide for national humanoid robot industry standard",
+    "link": "https://www.financialjuice.com/News/9899845/China-ministry-of-industry-and-information-technology-10-departments-issue-guide-for-national-humanoid-robot-industry-standard.aspx?xy=rss",
+    "pubDate": "Fri, 18 Dec 2026 01:14:02 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국 산업정보기술부: 10개 부처, 국가 휴머노이드 로봇 산업 표준 지침 발표"
+  },
+  {
     "guid": "9899834",
     "title": "FinancialJuice: Taiwan overnight interbank rate starts at 0.930% (previous session open 0.805%)",
     "link": "https://www.financialjuice.com/News/9899834/Taiwan-overnight-interbank-rate-starts-at-0930-previous-session-open-0805.aspx?xy=rss",
