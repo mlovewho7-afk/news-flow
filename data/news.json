@@ -1,5 +1,213 @@
 [
   {
+    "guid": "9902865",
+    "title": "FinancialJuice: Currency Strength Chart: Strongest: AUD, NZD, EUR, CHF, CAD, JPY, USD, GBP - Weakest",
+    "link": "https://www.financialjuice.com/News/9902865/Currency-Strength-Chart-Strongest-AUD-NZD-EUR-CHF-CAD-JPY-USD-GBP---Weakest.aspx",
+    "pubDate": "Mon, 21 Dec 2026 08:01:01 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 통화 강세 차트: 가장 강한 통화: AUD, NZD, EUR, CHF, CAD, JPY, USD, GBP - 가장 약한 통화"
+  },
+  {
+    "guid": "9902799",
+    "title": "FinancialJuice: SNB Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9902799/SNB-Interest-Rate-Probabilities.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:22:17 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 스위스 국립은행(SNB) 금리 결정 확률"
+  },
+  {
+    "guid": "9902798",
+    "title": "FinancialJuice: RBNZ Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9902798/RBNZ-Interest-Rate-Probabilities.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:21:58 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 뉴질랜드 중앙은행(RBNZ) 금리 결정 확률"
+  },
+  {
+    "guid": "9902797",
+    "title": "FinancialJuice: RBA Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9902797/RBA-Interest-Rate-Probabilities.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:21:41 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 호주중앙은행(RBA) 금리 결정 확률"
+  },
+  {
+    "guid": "9902796",
+    "title": "FinancialJuice: BoJ Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9902796/BoJ-Interest-Rate-Probabilities.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:21:25 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행 금리 결정 확률"
+  },
+  {
+    "guid": "9902795",
+    "title": "FinancialJuice: BoC Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9902795/BoC-Interest-Rate-Probabilities.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:21:08 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 캐나다 중앙은행(BoC) 금리 결정 확률"
+  },
+  {
+    "guid": "9902794",
+    "title": "FinancialJuice: BoE Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9902794/BoE-Interest-Rate-Probabilities.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:20:46 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 영국 중앙은행(BoE) 금리 결정 확률"
+  },
+  {
+    "guid": "9902793",
+    "title": "FinancialJuice: ECB Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9902793/ECB-Interest-Rate-Probabilities.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:20:30 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB 금리 결정 확률"
+  },
+  {
+    "guid": "9902792",
+    "title": "FinancialJuice: Fed Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9902792/Fed-Interest-Rate-Probabilities.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:19:57 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준 금리 결정 확률"
+  },
+  {
+    "guid": "9902791",
+    "title": "FinancialJuice: Commodities Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9902791/Commodities-Implied-Volatility.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:19:19 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 원자재 내재 변동성"
+  },
+  {
+    "guid": "9902790",
+    "title": "FinancialJuice: FX Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9902790/FX-Implied-Volatility.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:19:05 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 외환 시장 내재 변동성"
+  },
+  {
+    "guid": "9902789",
+    "title": "FinancialJuice: US Index Futures Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9902789/US-Index-Futures-Implied-Volatility.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:18:49 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 지수 선물의 내재 변동성"
+  },
+  {
+    "guid": "9902788",
+    "title": "FinancialJuice: Top S&P 500 Stock Names Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9902788/Top-SP-500-Stock-Names-Implied-Volatility.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:18:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: S&P 500 지수 구성 종목별 내재 변동성"
+  },
+  {
+    "guid": "9902787",
+    "title": "FinancialJuice: 120-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9902787/120-Day-Correlation-Matrix.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:17:59 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 120일 상관관계 행렬"
+  },
+  {
+    "guid": "9902786",
+    "title": "FinancialJuice: 90-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9902786/90-Day-Correlation-Matrix.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:17:44 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 90일 상관관계 행렬"
+  },
+  {
+    "guid": "9902776",
+    "title": "FinancialJuice: 60-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9902776/60-Day-Correlation-Matrix.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:17:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 60일 상관관계 행렬"
+  },
+  {
+    "guid": "9902774",
+    "title": "FinancialJuice: Top S&P 500 Stock Names Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9902774/Top-SP-500-Stock-Names-Implied-Volatility.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:17:12 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: S&P 500 지수 구성 종목별 내재 변동성"
+  },
+  {
+    "guid": "9902768",
+    "title": "FinancialJuice: Dutch Consumer Confidence Adjusted Actual -31 (Forecast -, Previous -32)",
+    "link": "https://www.financialjuice.com/News/9902768/Dutch-Consumer-Confidence-Adjusted-Actual--31-Forecast---Previous--32.aspx",
+    "pubDate": "Mon, 21 Dec 2026 06:11:18 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 네덜란드 소비자 신뢰지수 (계절 조정 후 실제치 -31, 전망치 -, 이전치 -32)"
+  },
+  {
+    "guid": "9902728",
+    "title": "FinancialJuice: Dutch December consumer confidence drops to -31 points after -32 in November: CBS",
+    "link": "https://www.financialjuice.com/News/9902728/Dutch-December-consumer-confidence-drops-to--31-points-after--32-in-November-CBS.aspx",
+    "pubDate": "Mon, 21 Dec 2026 05:30:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 네덜란드 12월 소비자 신뢰지수, 11월 -32점에서 -31점으로 하락: CBS"
+  },
+  {
+    "guid": "9902711",
+    "title": "FinancialJuice: Russian defence ministry: strike vessel carrying military cargo in Black Sea",
+    "link": "https://www.financialjuice.com/News/9902711/Russian-defence-ministry-strike-vessel-carrying-military-cargo-in-Black-Sea.aspx",
+    "pubDate": "Mon, 21 Dec 2026 05:12:42 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 러시아 국방부, “흑해에서 군수 물자를 실은 선박을 타격했다”"
+  },
+  {
+    "guid": "9902709",
+    "title": "FinancialJuice: Maros Sefcovic tells FT Brussels aims to prevent a €1bn-a-day shortfall with other nations like China",
+    "link": "https://www.financialjuice.com/News/9902709/Maros-Sefcovic-tells-FT-Brussels-aims-to-prevent-a-1bn-a-day-shortfall-with-other-nations-like-China.aspx",
+    "pubDate": "Mon, 21 Dec 2026 05:04:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 마로스 세프코비치, FT와의 인터뷰에서 브뤼셀이 중국 등 다른 국가들과 협력해 하루 10억 유로 규모의 자금 부족을 막을 계획이라고 밝혔다"
+  },
+  {
+    "guid": "9902708",
+    "title": "FinancialJuice: China c.bank: to release 20 bln yuan 1-year notes in Hong Kong on Dec 23",
+    "link": "https://www.financialjuice.com/News/9902708/China-cbank-to-release-20-bln-yuan-1-year-notes-in-Hong-Kong-on-Dec-23.aspx",
+    "pubDate": "Mon, 21 Dec 2026 05:03:12 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 중국 중앙은행, 12월 23일 홍콩에서 200억 위안 규모의 1년 만기 채권을 발행할 예정"
+  },
+  {
+    "guid": "9902707",
+    "title": "FinancialJuice: EU to review free trade agreements to eliminate hidden obstacles: FT",
+    "link": "https://www.financialjuice.com/News/9902707/EU-to-review-free-trade-agreements-to-eliminate-hidden-obstacles-FT.aspx",
+    "pubDate": "Mon, 21 Dec 2026 05:03:12 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: EU, 숨겨진 장벽 제거 위해 자유무역협정 재검토 예정: FT"
+  },
+  {
+    "guid": "9902683",
+    "title": "FinancialJuice: Japan plans over 150 trillion yen budget for next fiscal year, combined with this year's supplementary budget: TBS reports",
+    "link": "https://www.financialjuice.com/News/9902683/Japan-plans-over-150-trillion-yen-budget-for-next-fiscal-year-combined-with-this-years-supplementary-budget-TBS-reports.aspx",
+    "pubDate": "Mon, 21 Dec 2026 04:52:11 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: TBS 보도에 따르면, 일본은 차기 회계연도 예산으로 올해 추가경정예산과 합쳐 150조 엔 이상을 편성할 계획이라고 한다."
+  },
+  {
+    "guid": "9902632",
+    "title": "FinancialJuice: South Korea presidential office: no connection between central bank move and nation's credit rating",
+    "link": "https://www.financialjuice.com/News/9902632/South-Korea-presidential-office-no-connection-between-central-bank-move-and-nations-credit-rating.aspx",
+    "pubDate": "Mon, 21 Dec 2026 02:59:55 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 한국 대통령실, “중앙은행의 조치와 국가 신용등급 간 연관성 없다”"
+  },
+  {
+    "guid": "9902561",
+    "title": "FinancialJuice: Taiwan stocks gain over 2%",
+    "link": "https://www.financialjuice.com/News/9902561/Taiwan-stocks-gain-over-2.aspx",
+    "pubDate": "Mon, 21 Dec 2026 01:48:34 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 대만 증시, 2% 이상 상승"
+  },
+  {
     "guid": "9902548",
     "title": "FinancialJuice: Korea c.bank: sells 91-day monetary stabilisation bonds with yield of 3.270%",
     "link": "https://www.financialjuice.com/News/9902548/Korea-cbank-sells-91-day-monetary-stabilisation-bonds-with-yield-of-3270.aspx?xy=rss",
