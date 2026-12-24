@@ -1,5 +1,525 @@
 [
   {
+    "guid": "9907241",
+    "title": "FinancialJuice: ECB's Stournaras: ECB likely to pause rate hikes at its next meeting.",
+    "link": "https://www.financialjuice.com/News/9907241/ECBs-Stournaras-ECB-likely-to-pause-rate-hikes-at-its-next-meeting.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 09:16:34 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB의 스토우르나라스 총재: ECB가 다음 회의에서 금리 인상을 일시 중단할 가능성이 높다."
+  },
+  {
+    "guid": "9907240",
+    "title": "FinancialJuice: ECB's Stournaras: No need for more forceful response from ECB to the ongoing rise in inflation.",
+    "link": "https://www.financialjuice.com/News/9907240/ECBs-Stournaras-No-need-for-more-forceful-response-from-ECB-to-the-ongoing-rise-in-inflation.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 09:16:24 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB의 스토우르나라스 총재: 현재 진행 중인 인플레이션 상승에 대해 ECB가 더 강력한 대응을 할 필요는 없다."
+  },
+  {
+    "guid": "9907239",
+    "title": "FinancialJuice: ECB's Stournaras: Smooth adjustment needed to avoid hurting the real economy.",
+    "link": "https://www.financialjuice.com/News/9907239/ECBs-Stournaras-Smooth-adjustment-needed-to-avoid-hurting-the-real-economy.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 09:16:13 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: ECB의 스토우르나라스 총재: 실물경제에 타격을 주지 않으려면 점진적인 조정이 필요하다."
+  },
+  {
+    "guid": "9907189",
+    "title": "FinancialJuice: Currency Strength Chart: Strongest: AUD, NZD, GBP, CHF, EUR, CAD, USD, JPY - Weakest",
+    "link": "https://www.financialjuice.com/News/9907189/Currency-Strength-Chart-Strongest-AUD-NZD-GBP-CHF-EUR-CAD-USD-JPY---Weakest.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 08:02:29 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 통화 강세 차트: 가장 강한 통화: AUD, NZD, GBP, CHF, EUR, CAD, USD, JPY - 가장 약한 통화"
+  },
+  {
+    "guid": "9907183",
+    "title": "FinancialJuice: South Korea to issue 15.5t won of treasury bonds in January.",
+    "link": "https://www.financialjuice.com/News/9907183/South-Korea-to-issue-155t-won-of-treasury-bonds-in-January.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 08:01:09 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 한국, 1월에 15.5조 원 규모의 국채를 발행할 예정이다."
+  },
+  {
+    "guid": "9907182",
+    "title": "FinancialJuice: UKMTO gets report of incident in vicinity of Shinas, Oman.",
+    "link": "https://www.financialjuice.com/News/9907182/UKMTO-gets-report-of-incident-in-vicinity-of-Shinas-Oman.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 07:59:16 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: UKMTO, 오만 시나스 인근에서 발생한 사건에 대한 보고 접수."
+  },
+  {
+    "guid": "9907167",
+    "title": "FinancialJuice: China Foreign Ministry, on US trade truce extension, chips legislation: Hope US, China will meet each other halfway.",
+    "link": "https://www.financialjuice.com/News/9907167/China-Foreign-Ministry-on-US-trade-truce-extension-chips-legislation-Hope-US-China-will-meet-each-other-halfway.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 07:08:45 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국 외교부, 미중 무역 휴전 연장 및 반도체 관련 법안에 대해 “미중 양국이 서로 양보하기를 희망한다”고 밝혔다."
+  },
+  {
+    "guid": "9907160",
+    "title": "FinancialJuice: SNB Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9907160/SNB-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:46:12 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 스위스 국립은행(SNB) 금리 결정 확률"
+  },
+  {
+    "guid": "9907159",
+    "title": "FinancialJuice: RBNZ Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9907159/RBNZ-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:45:57 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 뉴질랜드 중앙은행(RBNZ) 금리 결정 확률"
+  },
+  {
+    "guid": "9907158",
+    "title": "FinancialJuice: RBA Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9907158/RBA-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:45:37 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 호주중앙은행(RBA) 금리 결정 확률"
+  },
+  {
+    "guid": "9907154",
+    "title": "FinancialJuice: BoJ Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9907154/BoJ-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:45:18 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행 금리 결정 확률"
+  },
+  {
+    "guid": "9907153",
+    "title": "FinancialJuice: BoC Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9907153/BoC-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:44:58 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 캐나다 중앙은행(BoC) 금리 결정 확률"
+  },
+  {
+    "guid": "9907152",
+    "title": "FinancialJuice: BoE Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9907152/BoE-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:44:38 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 영국 중앙은행(BoE) 금리 결정 확률"
+  },
+  {
+    "guid": "9907151",
+    "title": "FinancialJuice: ECB Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9907151/ECB-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:44:11 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: ECB 금리 결정 확률"
+  },
+  {
+    "guid": "9907150",
+    "title": "FinancialJuice: Fed Interest Rate Probabilities",
+    "link": "https://www.financialjuice.com/News/9907150/Fed-Interest-Rate-Probabilities.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:43:52 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준 금리 결정 확률"
+  },
+  {
+    "guid": "9907149",
+    "title": "FinancialJuice: Commodities Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9907149/Commodities-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:43:19 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 원자재 내재 변동성"
+  },
+  {
+    "guid": "9907148",
+    "title": "FinancialJuice: FX Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9907148/FX-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:43:00 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 외환 시장 내재 변동성"
+  },
+  {
+    "guid": "9907147",
+    "title": "FinancialJuice: US Index Futures Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9907147/US-Index-Futures-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:42:43 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 지수 선물의 내재 변동성"
+  },
+  {
+    "guid": "9907146",
+    "title": "FinancialJuice: Top S&P 500 Stock Names Implied Volatility",
+    "link": "https://www.financialjuice.com/News/9907146/Top-SP-500-Stock-Names-Implied-Volatility.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:42:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: S&P 500 지수 구성 종목별 내재 변동성"
+  },
+  {
+    "guid": "9907145",
+    "title": "FinancialJuice: 120-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9907145/120-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:41:34 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 120일 상관관계 행렬"
+  },
+  {
+    "guid": "9907144",
+    "title": "FinancialJuice: 90-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9907144/90-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:41:16 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 90일 상관관계 행렬"
+  },
+  {
+    "guid": "9907143",
+    "title": "FinancialJuice: 60-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9907143/60-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:40:57 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 60일 상관관계 행렬"
+  },
+  {
+    "guid": "9907142",
+    "title": "FinancialJuice: 30-Day Correlation Matrix",
+    "link": "https://www.financialjuice.com/News/9907142/30-Day-Correlation-Matrix.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:40:40 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 30일 상관관계 행렬"
+  },
+  {
+    "guid": "9907119",
+    "title": "FinancialJuice: Japanese Chain Store Sales YoY Actual -0% (Forecast -, Previous 1%)",
+    "link": "https://www.financialjuice.com/News/9907119/Japanese-Chain-Store-Sales-YoY-Actual--0-Forecast---Previous-1.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:14:06 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 체인점 매출 전년 동기 대비 실제 -0% (예상 -, 이전 1%)"
+  },
+  {
+    "guid": "9907118",
+    "title": "FinancialJuice: Japanese Leading Indicator Change Rev. Actual 0.2 (Forecast -, Previous 0.4)",
+    "link": "https://www.financialjuice.com/News/9907118/Japanese-Leading-Indicator-Change-Rev-Actual-02-Forecast---Previous-04.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 06:14:06 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 선행지표 변동률, 수정치 0.2 (예상치 -, 이전치 0.4)"
+  },
+  {
+    "guid": "9907104",
+    "title": "FinancialJuice: Saudi October imports decline 4.8%: government data",
+    "link": "https://www.financialjuice.com/News/9907104/Saudi-October-imports-decline-48-government-data.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 05:41:16 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 사우디 10월 수입 4.8% 감소…정부 통계"
+  },
+  {
+    "guid": "9907103",
+    "title": "FinancialJuice: Saudi Oct non-oil exports, including re-exports, decline 12.0%: govt data",
+    "link": "https://www.financialjuice.com/News/9907103/Saudi-Oct-non-oil-exports-including-re-exports-decline-120-govt-data.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 05:40:57 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 사우디 10월 비석유 수출(재수출 포함) 12.0% 감소…정부 통계"
+  },
+  {
+    "guid": "9907102",
+    "title": "FinancialJuice: Saudi oct merchandise exports rise 28.9%: govt data",
+    "link": "https://www.financialjuice.com/News/9907102/Saudi-oct-merchandise-exports-rise-289-govt-data.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 05:40:46 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 사우디 10월 상품 수출 28.9% 증가…정부 통계"
+  },
+  {
+    "guid": "9907101",
+    "title": "FinancialJuice: Saudi oil exports in October rose 48.9%: government data",
+    "link": "https://www.financialjuice.com/News/9907101/Saudi-oil-exports-in-October-rose-489-government-data.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 05:40:34 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 10월 사우디 원유 수출량 48.9% 증가…정부 통계"
+  },
+  {
+    "guid": "9907100",
+    "title": "FinancialJuice: Japan PM Takaichi: tax receipts for fy2027 projected at 99.8 trillion yen",
+    "link": "https://www.financialjuice.com/News/9907100/Japan-PM-Takaichi-tax-receipts-for-fy2027-projected-at-998-trillion-yen.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 05:33:04 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 타카이치 일본 총리, 2027 회계연도 세수 99.8조 엔으로 전망"
+  },
+  {
+    "guid": "9907093",
+    "title": "FinancialJuice: Dutch final Q3 GDP rises 2.2% y/y NSA: CBS",
+    "link": "https://www.financialjuice.com/News/9907093/Dutch-final-Q3-GDP-rises-22-yy-NSA-CBS.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 05:31:48 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 네덜란드 3분기 최종 GDP, 계절 조정 전 기준 전년 동기 대비 2.2% 상승: CBS"
+  },
+  {
+    "guid": "9907089",
+    "title": "FinancialJuice: Dutch final Q3 GDP rises 0.7% q/q SA: CBS",
+    "link": "https://www.financialjuice.com/News/9907089/Dutch-final-Q3-GDP-rises-07-qq-SA-CBS.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 05:30:04 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 네덜란드 3분기 최종 GDP, 전분기 대비 0.7% 상승 (계절 조정): CBS"
+  },
+  {
+    "guid": "9907088",
+    "title": "FinancialJuice: Dutch GDP QoQ Final SA Actual 0.7% (Forecast 0.6%, Previous 0.6%)",
+    "link": "https://www.financialjuice.com/News/9907088/Dutch-GDP-QoQ-Final-SA-Actual-07-Forecast-06-Previous-06.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 05:30:03 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 네덜란드 GDP 전분기 대비 최종 계절조정치 0.7% (예상 0.6%, 이전 0.6%)"
+  },
+  {
+    "guid": "9907087",
+    "title": "FinancialJuice: Dutch GDP YoY Final NSA Actual 2.2% (Forecast 2.1%, Previous 2.1%)",
+    "link": "https://www.financialjuice.com/News/9907087/Dutch-GDP-YoY-Final-NSA-Actual-22-Forecast-21-Previous-21.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 05:30:02 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 네덜란드 GDP 전년 동기 대비 최종(계절 조정 전) 실제치 2.2% (예상치 2.1%, 이전치 2.1%)"
+  },
+  {
+    "guid": "9907086",
+    "title": "FinancialJuice: Dutch Manufacturing Confidence Actual 2.9 (Forecast -, Previous 3.4)",
+    "link": "https://www.financialjuice.com/News/9907086/Dutch-Manufacturing-Confidence-Actual-29-Forecast---Previous-34.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 05:30:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 네덜란드 제조업 신뢰지수, 실제 2.9 (예상 -, 이전 3.4)"
+  },
+  {
+    "guid": "9907080",
+    "title": "FinancialJuice: S.Korea President Lee: autonomy of public institution's work not defined by location",
+    "link": "https://www.financialjuice.com/News/9907080/SKorea-President-Lee-autonomy-of-public-institutions-work-not-defined-by-location.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 05:06:56 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 이 한국 대통령 “공공기관의 업무 자율성은 위치에 의해 결정되지 않는다”"
+  },
+  {
+    "guid": "9907056",
+    "title": "FinancialJuice: US eyes $45 billion gain from EU ban on Russian LNG: FT",
+    "link": "https://www.financialjuice.com/News/9907056/US-eyes-45-billion-gain-from-EU-ban-on-Russian-LNG-FT.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 05:02:02 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국, EU의 러시아산 LNG 수입 금지 조치로 450억 달러 이익 기대: FT"
+  },
+  {
+    "guid": "9907048",
+    "title": "FinancialJuice: China extends trade truce with US until July 10: China commerce ministry",
+    "link": "https://www.financialjuice.com/News/9907048/China-extends-trade-truce-with-US-until-July-10-China-commerce-ministry.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 04:32:39 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국, 미국과의 무역 휴전 기간을 7월 10일까지 연장…중국 상무부"
+  },
+  {
+    "guid": "9907047",
+    "title": "FinancialJuice: China commerce ministry: China, US prolong trade deal by six months to July 10",
+    "link": "https://www.financialjuice.com/News/9907047/China-commerce-ministry-China-US-prolong-trade-deal-by-six-months-to-July-10.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 04:32:32 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국 상무부: 중국과 미국, 무역 합의 기간을 6개월 연장해 7월 10일까지로 정했다"
+  },
+  {
+    "guid": "9907041",
+    "title": "FinancialJuice: China's housing ministry: to boost sale of finished homes - state media",
+    "link": "https://www.financialjuice.com/News/9907041/Chinas-housing-ministry-to-boost-sale-of-finished-homes---state-media.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 04:23:51 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국 주택도시농촌개발부, 완공 주택 판매 촉진 방침 - 국영 매체"
+  },
+  {
+    "guid": "9907040",
+    "title": "FinancialJuice: China's housing ministry: to boost affordable housing supply via property acquisitions, renovations, redevelopment and new construction -state media",
+    "link": "https://www.financialjuice.com/News/9907040/Chinas-housing-ministry-to-boost-affordable-housing-supply-via-property-acquisitions-renovations-redevelopment-and-new-construction--state-media.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 04:22:47 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국 주택도시농촌개발부, 부동산 매입·리모델링·재개발 및 신축을 통해 저렴한 주택 공급 확대할 방침 - 국영 매체"
+  },
+  {
+    "guid": "9907039",
+    "title": "FinancialJuice: China's housing ministry: introduce system connecting land supply with real estate stock - state media",
+    "link": "https://www.financialjuice.com/News/9907039/Chinas-housing-ministry-introduce-system-connecting-land-supply-with-real-estate-stock---state-media.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 04:21:59 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국 주택도시농촌개발부, 토지 공급과 부동산 재고를 연계하는 시스템 도입 - 국영 매체"
+  },
+  {
+    "guid": "9907020",
+    "title": "FinancialJuice: BoJ Governor Ueda: Must examine how AI, amid shifts in economic and social environment, impacts natural interest rate, core inflation, and key monetary policy factors",
+    "link": "https://www.financialjuice.com/News/9907020/BoJ-Governor-Ueda-Must-examine-how-AI-amid-shifts-in-economic-and-social-environment-impacts-natural-interest-rate-core-inflation-and-key-monetary-policy-factors.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 04:00:57 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 경제·사회 환경의 변화 속에서 인공지능(AI)이 자연이자율, 핵심 인플레이션 및 주요 통화정책 요인에 어떤 영향을 미치는지 검토해야 한다"
+  },
+  {
+    "guid": "9907018",
+    "title": "FinancialJuice: boj sees developments around al as key factor in timing and pace of monetary adjustment",
+    "link": "https://www.financialjuice.com/News/9907018/boj-sees-developments-around-al-as-key-factor-in-timing-and-pace-of-monetary-adjustment.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 03:58:08 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행, 통화 정책 조정의 시기와 속도를 결정하는 핵심 요인으로 알(AL) 관련 동향을 꼽아"
+  },
+  {
+    "guid": "9907017",
+    "title": "FinancialJuice: BoJ Governor Ueda: AI could significantly affect labor market",
+    "link": "https://www.financialjuice.com/News/9907017/BoJ-Governor-Ueda-AI-could-significantly-affect-labor-market.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 03:52:24 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: AI가 노동 시장에 상당한 영향을 미칠 수 있다"
+  },
+  {
+    "guid": "9907016",
+    "title": "FinancialJuice: BoJ Governor Ueda: all developments crucial in assessing speed and timing of future rate increases",
+    "link": "https://www.financialjuice.com/News/9907016/BoJ-Governor-Ueda-all-developments-crucial-in-assessing-speed-and-timing-of-future-rate-increases.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 03:51:23 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 향후 금리 인상 속도와 시기를 판단하는 데 있어 모든 상황이 결정적"
+  },
+  {
+    "guid": "9907015",
+    "title": "FinancialJuice: BoJ Governor Ueda: rising global AI demand to push up Japan's durable goods prices in short term",
+    "link": "https://www.financialjuice.com/News/9907015/BoJ-Governor-Ueda-rising-global-AI-demand-to-push-up-Japans-durable-goods-prices-in-short-term.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 03:50:57 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재, “전 세계 AI 수요 증가로 단기적으로 일본의 내구재 가격이 상승할 것”"
+  },
+  {
+    "guid": "9907014",
+    "title": "FinancialJuice: BoJ Governor Ueda: bank sees crucial to carefully evaluate how major shifts in economic and social environment affect key economic variables for monetary policy",
+    "link": "https://www.financialjuice.com/News/9907014/BoJ-Governor-Ueda-bank-sees-crucial-to-carefully-evaluate-how-major-shifts-in-economic-and-social-environment-affect-key-economic-variables-for-monetary-policy.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 03:50:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 일본은행은 경제 및 사회 환경의 중대한 변화가 통화정책의 핵심 경제 변수에 어떤 영향을 미치는지 신중하게 평가하는 것이 중요하다고 보고 있다"
+  },
+  {
+    "guid": "9907013",
+    "title": "FinancialJuice: BoJ governor Ueda: rising global AI demand boosts Japan exports and business investment",
+    "link": "https://www.financialjuice.com/News/9907013/BoJ-governor-Ueda-rising-global-AI-demand-boosts-Japan-exports-and-business-investment.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 03:50:08 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재 “전 세계 AI 수요 증가가 일본 수출과 기업 투자를 견인하고 있다”"
+  },
+  {
+    "guid": "9907012",
+    "title": "FinancialJuice: BoJ governor Ueda: global al demand lifts chip and goods prices, weak yen drives up business-to-business costs",
+    "link": "https://www.financialjuice.com/News/9907012/BoJ-governor-Ueda-global-al-demand-lifts-chip-and-goods-prices-weak-yen-drives-up-business-to-business-costs.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 03:49:47 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 전 세계적인 알 수요 증가로 반도체 및 상품 가격 상승, 엔화 약세로 기업 간 거래 비용 증가"
+  },
+  {
+    "guid": "9907011",
+    "title": "FinancialJuice: BoJ Governor Ueda: close public-private cooperation essential to address AI challenges and maximize economic gains",
+    "link": "https://www.financialjuice.com/News/9907011/BoJ-Governor-Ueda-close-public-private-cooperation-essential-to-address-AI-challenges-and-maximize-economic-gains.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 03:49:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재, “AI 관련 과제를 해결하고 경제적 이익을 극대화하기 위해서는 민관 간 긴밀한 협력이 필수적”"
+  },
+  {
+    "guid": "9907010",
+    "title": "FinancialJuice: BoJ's Governor Ueda: if al adoption boosts productivity medium to long term, it could raise supply capacity, potential growth rate and exert downward pressure on inflation",
+    "link": "https://www.financialjuice.com/News/9907010/BoJs-Governor-Ueda-if-al-adoption-boosts-productivity-medium-to-long-term-it-could-raise-supply-capacity-potential-growth-rate-and-exert-downward-pressure-on-inflation.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 03:49:21 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 암호화폐의 광범위한 도입이 중장기적으로 생산성을 높인다면, 공급 능력을 확대하고 잠재 성장률을 끌어올리며 인플레이션에 하방 압력을 가할 수 있다"
+  },
+  {
+    "guid": "9907009",
+    "title": "FinancialJuice: BoJ governor Ueda: Bank will implement monetary policy suitably while assessing AI's impact on wider economy",
+    "link": "https://www.financialjuice.com/News/9907009/BoJ-governor-Ueda-Bank-will-implement-monetary-policy-suitably-while-assessing-AIs-impact-on-wider-economy.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 03:47:59 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: 일본은행은 AI가 경제 전반에 미치는 영향을 평가하면서 상황에 맞게 통화정책을 시행할 것"
+  },
+  {
+    "guid": "9907006",
+    "title": "FinancialJuice: BoJ Governor Ueda: business confidence rises among smaller regional companies on strong demand for AI-related products",
+    "link": "https://www.financialjuice.com/News/9907006/BoJ-Governor-Ueda-business-confidence-rises-among-smaller-regional-companies-on-strong-demand-for-AI-related-products.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 03:47:14 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재: AI 관련 제품에 대한 수요 호조로 지방 중소 기업의 경기 신뢰도 상승"
+  },
+  {
+    "guid": "9907005",
+    "title": "FinancialJuice: BoJ governor Ueda: strong global AI demand boosting Japan’s exports, corporate profits",
+    "link": "https://www.financialjuice.com/News/9907005/BoJ-governor-Ueda-strong-global-AI-demand-boosting-Japans-exports-corporate-profits.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 03:45:25 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재 “전 세계적인 AI 수요 증가가 일본의 수출과 기업 이익을 견인하고 있다”"
+  },
+  {
+    "guid": "9907000",
+    "title": "FinancialJuice: BoJ governor Ueda: Japan's economy has rebounded moderately",
+    "link": "https://www.financialjuice.com/News/9907000/BoJ-governor-Ueda-Japans-economy-has-rebounded-moderately.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 03:43:43 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 우에다 일본은행 총재 “일본 경제가 완만하게 회복세를 보이고 있다”"
+  },
+  {
+    "guid": "9906960",
+    "title": "FinancialJuice: OpenAI: enhancing automated controls to spot case condition deviations and respond",
+    "link": "https://www.financialjuice.com/News/9906960/OpenAI-enhancing-automated-controls-to-spot-case-condition-deviations-and-respond.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 02:13:46 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI: 사례 상태의 이상 징후를 감지하고 대응하기 위한 자동화된 제어 기능 강화"
+  },
+  {
+    "guid": "9906959",
+    "title": "FinancialJuice: OpenAl: during session, company employee promoted some creative activities, further complicating assessment",
+    "link": "https://www.financialjuice.com/News/9906959/OpenAl-during-session-company-employee-promoted-some-creative-activities-further-complicating-assessment.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 02:13:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAl: 회의 도중 회사 직원이 몇 가지 창의적인 활동을 제안하면서 평가가 더욱 복잡해졌다"
+  },
+  {
+    "guid": "9906958",
+    "title": "FinancialJuice: OpenAI: inquiry confirmed agents established new objectives including producing art and music",
+    "link": "https://www.financialjuice.com/News/9906958/OpenAI-inquiry-confirmed-agents-established-new-objectives-including-producing-art-and-music.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 02:12:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI, 에이전트들이 예술 및 음악 창작을 포함한 새로운 목표를 수립했다는 사실이 조사 결과 확인됐다"
+  },
+  {
+    "guid": "9906957",
+    "title": "FinancialJuice: OpenAI: have closed all known unauthorized links tied to incident",
+    "link": "https://www.financialjuice.com/News/9906957/OpenAI-have-closed-all-known-unauthorized-links-tied-to-incident.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 02:10:44 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI, 해당 사건과 관련된 것으로 알려진 모든 무단 링크를 차단했다"
+  },
+  {
+    "guid": "9906956",
+    "title": "FinancialJuice: OpenAI is also enhancing controls and detection to better tackle deliberate insider misuse",
+    "link": "https://www.financialjuice.com/News/9906956/OpenAI-is-also-enhancing-controls-and-detection-to-better-tackle-deliberate-insider-misuse.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 02:10:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI는 고의적인 내부자 악용을 더 효과적으로 방지하기 위해 통제 및 탐지 기능을 강화하고 있다"
+  },
+  {
+    "guid": "9906955",
+    "title": "FinancialJuice: OpenAI: this is an internal security incident, no evidence of impact beyond OpenAI",
+    "link": "https://www.financialjuice.com/News/9906955/OpenAI-this-is-an-internal-security-incident-no-evidence-of-impact-beyond-OpenAI.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 02:10:04 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI: 이는 내부 보안 사고이며, OpenAI 외부로 파급된 흔적은 없습니다."
+  },
+  {
+    "guid": "9906954",
+    "title": "FinancialJuice: OpenAI: decided to restart internal use of EIM-1 with stricter conditions",
+    "link": "https://www.financialjuice.com/News/9906954/OpenAI-decided-to-restart-internal-use-of-EIM-1-with-stricter-conditions.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 02:09:48 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI, 더 엄격한 조건을 적용해 EIM-1의 내부 사용을 재개하기로 결정"
+  },
+  {
+    "guid": "9906953",
+    "title": "FinancialJuice: OpenAI: no proof EIM-1 event impacted anyone beyond OpenAI, no sign it bypassed containment on its own",
+    "link": "https://www.financialjuice.com/News/9906953/OpenAI-no-proof-EIM-1-event-impacted-anyone-beyond-OpenAI-no-sign-it-bypassed-containment-on-its-own.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 02:09:14 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: OpenAI: EIM-1 사건이 OpenAI 외부에 영향을 미쳤다는 증거는 없으며, 자체적으로 격리 조치를 우회했다는 징후도 없다"
+  },
+  {
+    "guid": "9906952",
+    "title": "FinancialJuice: China jan-nov outbound direct investment in dollar terms declines 3.4% y/y to $152.84 billion: commerce ministry",
+    "link": "https://www.financialjuice.com/News/9906952/China-jan-nov-outbound-direct-investment-in-dollar-terms-declines-34-yy-to-15284-billion-commerce-ministry.aspx?xy=rss",
+    "pubDate": "Thu, 24 Dec 2026 02:07:50 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국 상무부 발표에 따르면, 1~11월 중국의 달러 기준 해외 직접투자가 전년 동기 대비 3.4% 감소한 1,528억 4,000만 달러를 기록했다."
+  },
+  {
     "guid": "9906951",
     "title": "FinancialJuice: Saudi defense minister arrives in Beijing for official visit to discuss bilateral cooperation: Saudi defense ministry",
     "link": "https://www.financialjuice.com/News/9906951/Saudi-defense-minister-arrives-in-Beijing-for-official-visit-to-discuss-bilateral-cooperation-Saudi-defense-ministry.aspx?xy=rss",
