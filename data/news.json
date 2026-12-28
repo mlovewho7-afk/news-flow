@@ -1,5 +1,285 @@
 [
   {
+    "guid": "9908698",
+    "title": "FinancialJuice: Japan education minister Seki submits resignation to PM Takaichi",
+    "link": "https://www.financialjuice.com/News/9908698/Japan-education-minister-Seki-submits-resignation-to-PM-Takaichi.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 00:30:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 세키 일본 교육장관이 타카이치 총리에게 사표를 제출했다"
+  },
+  {
+    "guid": "9908697",
+    "title": "FinancialJuice: China PBOC to set yuan midpoint at 6.6841 per dollar: estimate",
+    "link": "https://www.financialjuice.com/News/9908697/China-PBOC-to-set-yuan-midpoint-at-66841-per-dollar-estimate.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 00:22:25 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 중국 인민은행, 위안화 중간 환율을 1달러당 6.6841로 책정할 전망"
+  },
+  {
+    "guid": "9908689",
+    "title": "FinancialJuice: BoJ summary: one member says underlying inflation not necessarily rising",
+    "link": "https://www.financialjuice.com/News/9908689/BoJ-summary-one-member-says-underlying-inflation-not-necessarily-rising.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:59:01 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행(BoJ) 회의 요약: 한 위원은 기저 인플레이션이 반드시 상승하고 있는 것은 아니라고 언급"
+  },
+  {
+    "guid": "9908688",
+    "title": "FinancialJuice: BOJ summary: one member said inflationary pressures to persist but must stay alert to increasing volatility in capital markets",
+    "link": "https://www.financialjuice.com/News/9908688/BOJ-summary-one-member-said-inflationary-pressures-to-persist-but-must-stay-alert-to-increasing-volatility-in-capital-markets.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:58:56 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ) 회의 요약: 한 위원은 인플레이션 압력이 지속될 것이라고 밝혔으나, 자본 시장의 변동성 확대에 대해 경계를 늦추지 말아야 한다고 강조했다"
+  },
+  {
+    "guid": "9908687",
+    "title": "FinancialJuice: BOJ summary: cabinet office rep says BOJ must consider impact of rate hike on households with mortgages, smaller firms unable to pass on higher costs",
+    "link": "https://www.financialjuice.com/News/9908687/BOJ-summary-cabinet-office-rep-says-BOJ-must-consider-impact-of-rate-hike-on-households-with-mortgages-smaller-firms-unable-to-pass-on-higher-costs.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:58:20 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행(BOJ) 요약: 내각부 관계자는 일본은행이 금리 인상이 주택담보대출을 보유한 가계와 비용 상승분을 전가할 수 없는 중소기업에 미치는 영향을 고려해야 한다고 밝혔다."
+  },
+  {
+    "guid": "9908686",
+    "title": "FinancialJuice: BOJ summary: one member said if economy’s momentum changes, central bank must act swiftly including rate cuts",
+    "link": "https://www.financialjuice.com/News/9908686/BOJ-summary-one-member-said-if-economys-momentum-changes-central-bank-must-act-swiftly-including-rate-cuts.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:56:56 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행(BOJ) 회의 요약: 한 위원은 경제의 성장세가 변할 경우 중앙은행이 금리 인하를 포함해 신속하게 대응해야 한다고 밝혔다"
+  },
+  {
+    "guid": "9908685",
+    "title": "FinancialJuice: Japan November retail sales rise 2.2% year/year: govt (Poll: +2.4%)",
+    "link": "https://www.financialjuice.com/News/9908685/Japan-November-retail-sales-rise-22-yearyear-govt-Poll-24.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:56:18 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 11월 소매판매, 전년 동기 대비 2.2% 증가…정부 발표 (여론조사: +2.4%)"
+  },
+  {
+    "guid": "9908684",
+    "title": "FinancialJuice: One member: yen's steeper-than-expected drop allows firms, especially large ones, to increase investment and wages",
+    "link": "https://www.financialjuice.com/News/9908684/One-member-yens-steeper-than-expected-drop-allows-firms-especially-large-ones-to-increase-investment-and-wages.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:56:16 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 한 회원은 “예상보다 가파른 엔화 약세로 인해 기업들, 특히 대기업들이 투자와 임금을 늘릴 수 있게 되었다”고 말했다."
+  },
+  {
+    "guid": "9908683",
+    "title": "FinancialJuice: BoJ summary: one member said in raising rates beyond 1.5%, important to assess financial accommodation through economy, prices including household, corporate",
+    "link": "https://www.financialjuice.com/News/9908683/BoJ-summary-one-member-said-in-raising-rates-beyond-15-important-to-assess-financial-accommodation-through-economy-prices-including-household-corporate.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:55:41 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BoJ) 회의 요약: 한 위원은 금리를 1.5% 이상으로 인상할 경우, 가계와 기업을 포함한 경제 및 물가 전반에 걸친 금융 완화 효과를 평가하는 것이 중요하다고 밝혔다."
+  },
+  {
+    "guid": "9908682",
+    "title": "FinancialJuice: BOJ summary: One member said central bank shouldn’t have fixed views on timing, speed of rate hikes",
+    "link": "https://www.financialjuice.com/News/9908682/BOJ-summary-One-member-said-central-bank-shouldnt-have-fixed-views-on-timing-speed-of-rate-hikes.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:54:50 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행(BOJ) 회의 요약: 한 위원은 중앙은행이 금리 인상 시기와 속도에 대해 고정된 견해를 가져서는 안 된다고 말했다"
+  },
+  {
+    "guid": "9908681",
+    "title": "FinancialJuice: BOJ summary: one member said focus on whether global rate hike outlooks persist next year",
+    "link": "https://www.financialjuice.com/News/9908681/BOJ-summary-one-member-said-focus-on-whether-global-rate-hike-outlooks-persist-next-year.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:53:31 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행(BOJ) 회의 요약: 한 위원은 내년에도 전 세계적인 금리 인상 전망이 지속될지 여부에 주목해야 한다고 밝혔다"
+  },
+  {
+    "guid": "9908680",
+    "title": "FinancialJuice: Japan manufacturers report December output rises 2.4% m/m (prev forecast)",
+    "link": "https://www.financialjuice.com/News/9908680/Japan-manufacturers-report-December-output-rises-24-mm-prev-forecast.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:53:31 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 제조업체들, 12월 생산량이 전월 대비 2.4% 증가했다고 발표 (예상치와 일치)"
+  },
+  {
+    "guid": "9908679",
+    "title": "FinancialJuice: One member says must prioritise curbing inflation to stimulate consumption",
+    "link": "https://www.financialjuice.com/News/9908679/One-member-says-must-prioritise-curbing-inflation-to-stimulate-consumption.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:53:06 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 한 의원은 소비 활성화를 위해 물가 상승 억제를 최우선 과제로 삼아야 한다고 말했다"
+  },
+  {
+    "guid": "9908678",
+    "title": "FinancialJuice: BOJ summary: one member said still considerable gap before financial conditions turn restrictive",
+    "link": "https://www.financialjuice.com/News/9908678/BOJ-summary-one-member-said-still-considerable-gap-before-financial-conditions-turn-restrictive.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:52:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본은행(BOJ) 요약: 한 위원은 금융 여건이 긴축적으로 전환되기까지는 여전히 상당한 격차가 있다고 언급했다"
+  },
+  {
+    "guid": "9908677",
+    "title": "FinancialJuice: Japanese Retail Sales YoY Actual 2.2% (Forecast 2.5%, Previous 3.6%)",
+    "link": "https://www.financialjuice.com/News/9908677/Japanese-Retail-Sales-YoY-Actual-22-Forecast-25-Previous-36.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:52:14 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 소매판매 전년 동기 대비 실제 2.2% (예상 2.5%, 전월 3.6%)"
+  },
+  {
+    "guid": "9908675",
+    "title": "FinancialJuice: BoJ summary: one member says it's better to delay rate hikes until consumption rebounds",
+    "link": "https://www.financialjuice.com/News/9908675/BoJ-summary-one-member-says-its-better-to-delay-rate-hikes-until-consumption-rebounds.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:51:51 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행(BoJ) 회의 요약: 한 위원은 소비가 회복될 때까지 금리 인상을 미루는 편이 낫다고 밝혔다"
+  },
+  {
+    "guid": "9908674",
+    "title": "FinancialJuice: Japanese Industrial Output Prelim MoM SA Actual 0.2% (Forecast 1.4%, Previous -1.4%)",
+    "link": "https://www.financialjuice.com/News/9908674/Japanese-Industrial-Output-Prelim-MoM-SA-Actual-02-Forecast-14-Previous--14.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:51:49 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 산업생산 잠정치(전월 대비, 계절조정) 실제 0.2% (예상 1.4%, 전월 -1.4%)"
+  },
+  {
+    "guid": "9908673",
+    "title": "FinancialJuice: BoJ summary: one member said risk of delaying rate hike at this meeting is large amid concerns over inflation impact from recent yen decline",
+    "link": "https://www.financialjuice.com/News/9908673/BoJ-summary-one-member-said-risk-of-delaying-rate-hike-at-this-meeting-is-large-amid-concerns-over-inflation-impact-from-recent-yen-decline.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:51:19 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행(BoJ) 회의 요약: 한 위원은 최근 엔화 약세가 인플레이션에 미칠 영향에 대한 우려가 제기되는 가운데, 이번 회의에서 금리 인상을 연기할 위험이 크다고 언급했다."
+  },
+  {
+    "guid": "9908672",
+    "title": "FinancialJuice: Japan Nov industrial output rises 0.2% m/m: govt (Poll: +1.2%)",
+    "link": "https://www.financialjuice.com/News/9908672/Japan-Nov-industrial-output-rises-02-mm-govt-Poll-12.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:51:19 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 11월 산업생산, 전월 대비 0.2% 증가…정부 발표 (예상치: +1.2%)"
+  },
+  {
+    "guid": "9908671",
+    "title": "FinancialJuice: Bank of Japan December meeting summary of opinions: one member said must monitor currency moves in guiding policy as they are key factors affecting domestic inflation",
+    "link": "https://www.financialjuice.com/News/9908671/Bank-of-Japan-December-meeting-summary-of-opinions-one-member-said-must-monitor-currency-moves-in-guiding-policy-as-they-are-key-factors-affecting-domestic-inflation.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:51:02 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 일본은행 12월 회의 의견 요약: 한 위원은 통화 변동이 국내 인플레이션에 영향을 미치는 핵심 요인이므로, 통화 정책을 수립할 때 이를 면밀히 주시해야 한다고 밝혔다."
+  },
+  {
+    "guid": "9908670",
+    "title": "FinancialJuice: Japan manufacturers report December output rise of 2.4% m/m (prev forecast:",
+    "link": "https://www.financialjuice.com/News/9908670/Japan-manufacturers-report-December-output-rise-of-24-mm-prev-forecast.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:50:20 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 제조업체들, 12월 생산량이 전월 대비 2.4% 증가했다고 보고 (이전 전망치:"
+  },
+  {
+    "guid": "9908669",
+    "title": "FinancialJuice: Japan manufacturers report December output rises 2.4% m/m (prev forecast: -1.1%) - govt",
+    "link": "https://www.financialjuice.com/News/9908669/Japan-manufacturers-report-December-output-rises-24-mm-prev-forecast--11---govt.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:50:17 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 제조업체들, 12월 생산량이 전월 대비 2.4% 증가했다고 보고 (이전 전망치: -1.1%) - 정부"
+  },
+  {
+    "guid": "9908668",
+    "title": "FinancialJuice: Japan manufacturers report January output up 13.6% m/m: govt",
+    "link": "https://www.financialjuice.com/News/9908668/Japan-manufacturers-report-January-output-up-136-mm-govt.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:50:17 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 제조업체들, 1월 생산량 전월 대비 13.6% 증가…정부 발표"
+  },
+  {
+    "guid": "9908667",
+    "title": "FinancialJuice: Japan manufacturers report January output up 13.6% m/m, government says",
+    "link": "https://www.financialjuice.com/News/9908667/Japan-manufacturers-report-January-output-up-136-mm-government-says.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:50:12 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 제조업체들의 1월 생산량이 전월 대비 13.6% 증가했다고 정부가 밝혔다"
+  },
+  {
+    "guid": "9908666",
+    "title": "FinancialJuice: Japan manufacturers report December output up 2.4% month-on-month, government forecasts -1.1%",
+    "link": "https://www.financialjuice.com/News/9908666/Japan-manufacturers-report-December-output-up-24-month-on-month-government-forecasts--11.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:50:10 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 제조업체들, 12월 생산량이 전월 대비 2.4% 증가했다고 보고… 정부는 -1.1%로 전망"
+  },
+  {
+    "guid": "9908665",
+    "title": "FinancialJuice: Japan Nov retail sales rise 2.2% year/year: govt (Poll: 2.4%)",
+    "link": "https://www.financialjuice.com/News/9908665/Japan-Nov-retail-sales-rise-22-yearyear-govt-Poll-24.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:50:08 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 11월 소매판매, 전년 동기 대비 2.2% 증가…정부 발표 (설문조사: 2.4%)"
+  },
+  {
+    "guid": "9908664",
+    "title": "FinancialJuice: Japan November industrial output rises 0.2% m/m: govt (Poll: +1.2%)",
+    "link": "https://www.financialjuice.com/News/9908664/Japan-November-industrial-output-rises-02-mm-govt-Poll-12.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:50:06 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 11월 산업생산, 전월 대비 0.2% 증가…정부 발표 (예상치: +1.2%)"
+  },
+  {
+    "guid": "9908661",
+    "title": "FinancialJuice: Three israeli attacks hit beirut's southern suburbs: two lebanese security sources",
+    "link": "https://www.financialjuice.com/News/9908661/Three-israeli-attacks-hit-beiruts-southern-suburbs-two-lebanese-security-sources.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 23:36:50 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 이스라엘의 공습 3건이 베이루트 남부 교외를 강타했다: 레바논 보안 당국 관계자 2명"
+  },
+  {
+    "guid": "9908655",
+    "title": "FinancialJuice: Mistral: impacted customers are being notified directly",
+    "link": "https://www.financialjuice.com/News/9908655/Mistral-impacted-customers-are-being-notified-directly.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 22:54:30 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미스트랄: 영향을 받은 고객들에게 직접 안내하고 있습니다"
+  },
+  {
+    "guid": "9908654",
+    "title": "FinancialJuice: Mistral: relevant authorities conducted an independent investigation",
+    "link": "https://www.financialjuice.com/News/9908654/Mistral-relevant-authorities-conducted-an-independent-investigation.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 22:54:16 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미스트랄: 관련 당국이 독립적인 조사를 실시했다"
+  },
+  {
+    "guid": "9908653",
+    "title": "FinancialJuice: Mistral: stolen credentials revoked and affected sandbox environments decommissioned",
+    "link": "https://www.financialjuice.com/News/9908653/Mistral-stolen-credentials-revoked-and-affected-sandbox-environments-decommissioned.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 22:53:56 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미스트랄: 도난당한 인증 정보가 무효화되었으며, 영향을 받은 샌드박스 환경이 폐기되었습니다"
+  },
+  {
+    "guid": "9908652",
+    "title": "FinancialJuice: Mistral: unauthorized third-party access was contained within hours",
+    "link": "https://www.financialjuice.com/News/9908652/Mistral-unauthorized-third-party-access-was-contained-within-hours.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 22:53:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미스트랄, 무단 제3자 접근 사태가 몇 시간 만에 수습됐다"
+  },
+  {
+    "guid": "9908651",
+    "title": "FinancialJuice: Mistral: addressed security incident involving vibe sandboxes used by vibe code and vibe work — a minor part of infrastructure",
+    "link": "https://www.financialjuice.com/News/9908651/Mistral-addressed-security-incident-involving-vibe-sandboxes-used-by-vibe-code-and-vibe-work--a-minor-part-of-infrastructure.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 22:53:06 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: Mistral: Vibe Code 및 Vibe Work에서 사용되는 Vibe 샌드박스와 관련된 보안 사고에 대해 설명 — 인프라의 일부에 불과함"
+  },
+  {
+    "guid": "9908640",
+    "title": "FinancialJuice: Saudi-led coalition: intercepted and destroyed drone launched by Houthis toward Riyadh region",
+    "link": "https://www.financialjuice.com/News/9908640/Saudi-led-coalition-intercepted-and-destroyed-drone-launched-by-Houthis-toward-Riyadh-region.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 22:37:42 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 사우디 주도 연합군: 후티 반군이 리야드 지역을 향해 발사한 드론을 요격해 격추했다"
+  },
+  {
+    "guid": "9908639",
+    "title": "FinancialJuice: Saudi-led coalition: Intercepts and destroys two drones launched by Yemen's Houthis towards western Saudi Arabia",
+    "link": "https://www.financialjuice.com/News/9908639/Saudi-led-coalition-Intercepts-and-destroys-two-drones-launched-by-Yemens-Houthis-towards-western-Saudi-Arabia.aspx?xy=rss",
+    "pubDate": "Sun, 27 Dec 2026 22:36:48 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 사우디 주도 연합군: 예멘 후티 반군이 사우디 서부 지역을 향해 발사한 드론 2대를 요격해 격추했다"
+  },
+  {
     "guid": "9908626",
     "title": "FinancialJuice: Ukmto: tanker hit by unidentified projectile while passing through Strait of Hormuz inbound",
     "link": "https://www.financialjuice.com/News/9908626/Ukmto-tanker-hit-by-unidentified-projectile-while-passing-through-Strait-of-Hormuz-inbound.aspx?xy=rss",
