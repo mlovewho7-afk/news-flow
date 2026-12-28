@@ -1,5 +1,805 @@
 [
   {
+    "guid": "9909670",
+    "title": "FinancialJuice: Tuesday FX Options Expiries",
+    "link": "https://www.financialjuice.com/News/9909670/Tuesday-FX-Options-Expiries.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 20:22:11 GMT",
+    "category": "FX",
+    "title_ko": "FinancialJuice: 화요일 외환 옵션 만기일"
+  },
+  {
+    "guid": "9909647",
+    "title": "FinancialJuice: Brent crude futures settle at $90.15/bbl, down 65 cents, 0.72%",
+    "link": "https://www.financialjuice.com/News/9909647/Brent-crude-futures-settle-at-9015bbl-down-65-cents-072.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 19:53:46 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 브렌트 원유 선물 가격이 배럴당 90.15달러로 마감하며, 65센트(0.72%) 하락했다."
+  },
+  {
+    "guid": "9909641",
+    "title": "FinancialJuice: US turned bulk carrier away from Cuba before strike - WSJ cites US official, ship tracking data",
+    "link": "https://www.financialjuice.com/News/9909641/US-turned-bulk-carrier-away-from-Cuba-before-strike---WSJ-cites-US-official-ship-tracking-data.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 19:45:14 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 미국, 파업 전 쿠바행 벌크선 회항 조치 - WSJ, 미국 당국자 및 선박 추적 데이터 인용"
+  },
+  {
+    "guid": "9909635",
+    "title": "FinancialJuice: NYMEX Nat Gas Jan. futures settle at $2.9870/MMBTU",
+    "link": "https://www.financialjuice.com/News/9909635/NYMEX-Nat-Gas-Jan-futures-settle-at-29870MMBTU.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 19:32:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: NYMEX 천연가스 1월물 선물, MMBTU당 2.9870달러에 마감"
+  },
+  {
+    "guid": "9909634",
+    "title": "FinancialJuice: NYMEX gasoline Jan. futures settle at $2.4168 a gallon\n",
+    "link": "https://www.financialjuice.com/News/9909634/NYMEX-gasoline-Jan-futures-settle-at-24168-a-gallon.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 19:31:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: NYMEX 1월 인도분 휘발유 선물, 갤런당 2.4168달러에 마감\n"
+  },
+  {
+    "guid": "9909633",
+    "title": "FinancialJuice: NYMEX diesel Jan. futures settle at $3.1516 a gallon",
+    "link": "https://www.financialjuice.com/News/9909633/NYMEX-diesel-Jan-futures-settle-at-31516-a-gallon.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 19:31:44 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: NYMEX 1월 디젤 선물, 갤런당 3.1516달러에 마감"
+  },
+  {
+    "guid": "9909632",
+    "title": "FinancialJuice: NYMEX WTI crude futures settle at $79.89 a barrel, down $1.04, 1.29%",
+    "link": "https://www.financialjuice.com/News/9909632/NYMEX-WTI-crude-futures-settle-at-7989-a-barrel-down-104-129.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 19:31:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: NYMEX WTI 원유 선물은 배럴당 79.89달러에 마감했으며, 이는 1.04달러(1.29%) 하락한 수준이다."
+  },
+  {
+    "guid": "9909594",
+    "title": "FinancialJuice: Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US\n",
+    "link": "https://www.financialjuice.com/News/9909594/Cubas-Diaz-Canel-Cuba-willing-to-establish-constructive-dialogue-with-US.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 18:28:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 쿠바의 디아스-카넬, “쿠바는 미국과 건설적인 대화를 나눌 용의가 있다”\n"
+  },
+  {
+    "guid": "9909576",
+    "title": "FinancialJuice: US 3-Month Bill Auction",
+    "link": "https://www.financialjuice.com/News/9909576/US-3-Month-Bill-Auction.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 18:03:36 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 3개월 만기 국채 입찰"
+  },
+  {
+    "guid": "9909573",
+    "title": "FinancialJuice: US 5-Year Note Auction",
+    "link": "https://www.financialjuice.com/News/9909573/US-5-Year-Note-Auction.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 18:02:48 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 5년물 국채 입찰"
+  },
+  {
+    "guid": "9909571",
+    "title": "FinancialJuice: US 5-Year Note Bid-to-Cover Actual 2.26 (Forecast -, Previous 2.370)",
+    "link": "https://www.financialjuice.com/News/9909571/US-5-Year-Note-Bid-to-Cover-Actual-226-Forecast---Previous-2370.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 18:02:28 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 5년물 국채 입찰 경쟁률 실제 2.26 (예상 -, 이전 2.370)"
+  },
+  {
+    "guid": "9909569",
+    "title": "FinancialJuice: US 5-Year Note High Yield Actual 4.888% (Forecast -, Previous 4.719%)",
+    "link": "https://www.financialjuice.com/News/9909569/US-5-Year-Note-High-Yield-Actual-4888-Forecast---Previous-4719.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 18:01:48 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 미국 5년물 국채 고수익률 실제 4.888% (예상 -, 이전 4.719%)"
+  },
+  {
+    "guid": "9909568",
+    "title": "FinancialJuice: US 3-Month Bill High Yield Actual 4.365% (Forecast -, Previous 4.345%)",
+    "link": "https://www.financialjuice.com/News/9909568/US-3-Month-Bill-High-Yield-Actual-4365-Forecast---Previous-4345.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 18:01:47 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 미국 3개월 만기 국채 고수익률 실제 4.365% (예상 -, 이전 4.345%)"
+  },
+  {
+    "guid": "9909567",
+    "title": "FinancialJuice: US 3-Month Bill Bid-to-Cover Actual 2.92 (Forecast -, Previous 2.820)",
+    "link": "https://www.financialjuice.com/News/9909567/US-3-Month-Bill-Bid-to-Cover-Actual-292-Forecast---Previous-2820.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 18:01:47 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 3개월물 국채 입찰 경쟁률 실제 2.92 (예상 -, 이전 2.820)"
+  },
+  {
+    "guid": "9909566",
+    "title": "FinancialJuice: Treasury WI 5-year yield 4.880% before $70 billion auction.",
+    "link": "https://www.financialjuice.com/News/9909566/Treasury-WI-5-year-yield-4880-before-70-billion-auction.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 18:00:19 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 700억 달러 규모 국채 입찰을 앞두고 위스콘신주 5년물 국채 수익률이 4.880%를 기록했다."
+  },
+  {
+    "guid": "9909560",
+    "title": "FinancialJuice: Fed bids for 3-month bills total $8.9 bln.",
+    "link": "https://www.financialjuice.com/News/9909560/Fed-bids-for-3-month-bills-total-89-bln.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 17:45:36 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 3개월 만기 국채 입찰 총액은 89억 달러에 달했다."
+  },
+  {
+    "guid": "9909559",
+    "title": "FinancialJuice: Fed bids for 5-year notes total $6.9 bln.",
+    "link": "https://www.financialjuice.com/News/9909559/Fed-bids-for-5-year-notes-total-69-bln.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 17:45:28 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 5년물 국채 입찰 총액은 69억 달러다."
+  },
+  {
+    "guid": "9909528",
+    "title": "FinancialJuice: Sen. Coons: Will call Rubio to testify in January before Senate panel\n",
+    "link": "https://www.financialjuice.com/News/9909528/Sen-Coons-Will-call-Rubio-to-testify-in-January-before-Senate-panel.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 17:16:29 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 쿤스 상원의원, 루비오에게 1월 상원 위원회 증언 요청할 예정\n"
+  },
+  {
+    "guid": "9909510",
+    "title": "FinancialJuice: US 6-Month Bill Auction",
+    "link": "https://www.financialjuice.com/News/9909510/US-6-Month-Bill-Auction.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 16:34:36 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 6개월 만기 국채 입찰"
+  },
+  {
+    "guid": "9909508",
+    "title": "FinancialJuice: US 2-Year Note Auction",
+    "link": "https://www.financialjuice.com/News/9909508/US-2-Year-Note-Auction.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 16:32:48 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 2년물 국채 입찰"
+  },
+  {
+    "guid": "9909498",
+    "title": "FinancialJuice: US 2-Year Note Bid-to-Cover Actual 2.47 (Forecast -, Previous 2.650)",
+    "link": "https://www.financialjuice.com/News/9909498/US-2-Year-Note-Bid-to-Cover-Actual-247-Forecast---Previous-2650.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 16:32:13 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 2년물 국채 입찰 경쟁률(Bid-to-Cover) 실제 2.47 (예상 -, 이전 2.650)"
+  },
+  {
+    "guid": "9909497",
+    "title": "FinancialJuice: US 6-Month Bill Bid-to-Cover Actual 3.02 (Forecast -, Previous 2.690)",
+    "link": "https://www.financialjuice.com/News/9909497/US-6-Month-Bill-Bid-to-Cover-Actual-302-Forecast---Previous-2690.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 16:31:45 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 6개월물 단기국채 입찰 경쟁률 실제 3.02 (예상 -, 이전 2.690)"
+  },
+  {
+    "guid": "9909496",
+    "title": "FinancialJuice: US 6-Month Bill High Yield Actual 4.51% (Forecast -, Previous 4.500%)",
+    "link": "https://www.financialjuice.com/News/9909496/US-6-Month-Bill-High-Yield-Actual-451-Forecast---Previous-4500.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 16:31:45 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 미국 6개월물 국채 수익률, 실제 4.51% (예상 -, 이전 4.500%)"
+  },
+  {
+    "guid": "9909495",
+    "title": "FinancialJuice: US 2-Year Note High Yield Actual 4.864% (Forecast -, Previous 4.700%)",
+    "link": "https://www.financialjuice.com/News/9909495/US-2-Year-Note-High-Yield-Actual-4864-Forecast---Previous-4700.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 16:31:44 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 미국 2년물 국채 수익률, 실제 4.864% (예상 -, 이전 4.700%)"
+  },
+  {
+    "guid": "9909494",
+    "title": "FinancialJuice: Treasury WI 2-year yield about 4.86% before $69 billion auction.",
+    "link": "https://www.financialjuice.com/News/9909494/Treasury-WI-2-year-yield-about-486-before-69-billion-auction.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 16:30:57 GMT",
+    "category": "Bonds",
+    "title_ko": "FinancialJuice: 690억 달러 규모 국채 입찰을 앞두고 미국 재무부 2년물 수익률이 약 4.86%를 기록하고 있다."
+  },
+  {
+    "guid": "9909477",
+    "title": "FinancialJuice: Fed bids for 2-year notes total $6.8 bln. Fed bids for 6-Month bills total $7.7 bln",
+    "link": "https://www.financialjuice.com/News/9909477/Fed-bids-for-2-year-notes-total-68-bln-Fed-bids-for-6-Month-bills-total-77-bln.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 16:16:05 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 연준의 2년물 국채 입찰 총액은 68억 달러, 6개월물 국채 입찰 총액은 77억 달러"
+  },
+  {
+    "guid": "9909475",
+    "title": "FinancialJuice: WATCH LIVE: Trump at signing ceremony",
+    "link": "https://www.financialjuice.com/News/9909475/WATCH-LIVE-Trump-at-signing-ceremony.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 16:09:14 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 생중계: 서명식에 참석한 트럼프"
+  },
+  {
+    "guid": "9909450",
+    "title": "FinancialJuice: Trump ends news conference on Cuba\n",
+    "link": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:40:29 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프, 쿠바 관련 기자회견을 마쳤다\n"
+  },
+  {
+    "guid": "9909449",
+    "title": "FinancialJuice: Trump on Cuba: Phase one starts now, but it's not the end\n",
+    "link": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:35:14 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프의 쿠바 관련 발언: 1단계는 지금부터 시작되지만, 이것이 끝은 아니다\n"
+  },
+  {
+    "guid": "9909436",
+    "title": "FinancialJuice: Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
+    "link": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:31:07 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 댈러스 연방준비은행 제조업 경기지수, 실제 -1.9 (예상 5, 전월 6.80)"
+  },
+  {
+    "guid": "9909433",
+    "title": "FinancialJuice: Trump: Haven't seen activity at Iran's Pickaxe Mountain\n",
+    "link": "https://www.financialjuice.com/News/9909433/Trump-Havent-seen-activity-at-Irans-Pickaxe-Mountain.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:30:02 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “이란의 ‘곡괭이 산’에서 활동 흔적은 보이지 않았다”\n"
+  },
+  {
+    "guid": "9909431",
+    "title": "FinancialJuice: Crypto Fear and Greed Index: 13/100 = Extreme Fear",
+    "link": "https://www.financialjuice.com/News/9909431/Crypto-Fear-and-Greed-Index-13100--Extreme-Fear.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:23:55 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 암호화폐 공포·탐욕 지수: 13/100 = 극심한 공포"
+  },
+  {
+    "guid": "9909430",
+    "title": "FinancialJuice: Trump: Strategically we didn't have to 'go all the way'.",
+    "link": "https://www.financialjuice.com/News/9909430/Trump-Strategically-we-didnt-have-to-go-all-the-way.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:23:15 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프: 전략적으로 볼 때 우리가 ‘끝까지 갈’ 필요는 없었다."
+  },
+  {
+    "guid": "9909429",
+    "title": "FinancialJuice: Trump on Cuba: We may go 'all the way'\n",
+    "link": "https://www.financialjuice.com/News/9909429/Trump-on-Cuba-We-may-go-all-the-way.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:23:03 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프의 쿠바 관련 발언: “끝까지 갈 수도 있다”\n"
+  },
+  {
+    "guid": "9909428",
+    "title": "FinancialJuice: Fear and Greed Index: 51/100 = Neutral",
+    "link": "https://www.financialjuice.com/News/9909428/Fear-and-Greed-Index-51100--Neutral.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:22:57 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 공포와 탐욕 지수: 51/100 = 중립"
+  },
+  {
+    "guid": "9909427",
+    "title": "FinancialJuice: Trump on Cuba: Can't be confident we got every last drone.\n",
+    "link": "https://www.financialjuice.com/News/9909427/Trump-on-Cuba-Cant-be-confident-we-got-every-last-drone.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:20:56 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프의 쿠바 관련 발언: 모든 드론을 완전히 제거했다고 확신할 수는 없다.\n"
+  },
+  {
+    "guid": "9909426",
+    "title": "FinancialJuice: Trump: If Cuba doesn't satisfy us, we're not finished\n",
+    "link": "https://www.financialjuice.com/News/9909426/Trump-If-Cuba-doesnt-satisfy-us-were-not-finished.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:18:15 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “쿠바가 우리의 요구를 충족시키지 못하면, 우리는 여기서 그치지 않을 것이다”\n"
+  },
+  {
+    "guid": "9909406",
+    "title": "FinancialJuice: Top US General Caine: US assets remain overhead, ready to respond.",
+    "link": "https://www.financialjuice.com/News/9909406/Top-US-General-Caine-US-assets-remain-overhead-ready-to-respond.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:11:54 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 최고 사령관 케인: 미국 자산은 여전히 상공에 배치되어 있으며, 대응할 준비가 되어 있다."
+  },
+  {
+    "guid": "9909405",
+    "title": "FinancialJuice: Top US General Caine: Jets dropped bombs on a Cuban facility at 2:48 AM.",
+    "link": "https://www.financialjuice.com/News/9909405/Top-US-General-Caine-Jets-dropped-bombs-on-a-Cuban-facility-at-248-AM.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:11:04 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 최고위 장군 케인: 오전 2시 48분, 전투기들이 쿠바의 한 시설에 폭탄을 투하했다."
+  },
+  {
+    "guid": "9909404",
+    "title": "FinancialJuice: Top US General Caine on Cuba: Objectives included destroying Cuba's unmanned weapons capability and defending Guantanamo, the US was prepared to evacuate embassy personnel.",
+    "link": "https://www.financialjuice.com/News/9909404/Top-US-General-Caine-on-Cuba-Objectives-included-destroying-Cubas-unmanned-weapons-capability-and-defending-Guantanamo-the-US-was-prepared-to-evacuate-embassy-personnel.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:09:45 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 쿠바 문제에 대한 미국 최고위 장군 케인의 발언: 목표에는 쿠바의 무인 무기 능력을 파괴하고 관타나모를 방어하는 것이 포함되었으며, 미국은 대사관 직원들을 대피시킬 준비가 되어 있었다."
+  },
+  {
+    "guid": "9909403",
+    "title": "FinancialJuice: US General Caine: At 1:57 AM ET, the US conducted strikes.",
+    "link": "https://www.financialjuice.com/News/9909403/US-General-Caine-At-157-AM-ET-the-US-conducted-strikes.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:08:28 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 케인 장군: 동부 표준시 오전 1시 57분, 미국이 공습을 단행했다."
+  },
+  {
+    "guid": "9909398",
+    "title": "FinancialJuice: Trump: We're not fighting now with Iran, we're just waiting around to see.",
+    "link": "https://www.financialjuice.com/News/9909398/Trump-Were-not-fighting-now-with-Iran-were-just-waiting-around-to-see.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:00:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프: “우리는 지금 이란과 싸우고 있는 게 아니라, 그저 지켜보며 기다리고 있을 뿐이다.”"
+  },
+  {
+    "guid": "9909392",
+    "title": "FinancialJuice: Trump: Iran is in final period.",
+    "link": "https://www.financialjuice.com/News/9909392/Trump-Iran-is-in-final-period.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 15:00:08 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “이란은 마지막 단계에 접어들었다.”"
+  },
+  {
+    "guid": "9909391",
+    "title": "FinancialJuice: Trump on Cuba: Willing to talk to them for a short while.",
+    "link": "https://www.financialjuice.com/News/9909391/Trump-on-Cuba-Willing-to-talk-to-them-for-a-short-while.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:59:21 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프의 쿠바 관련 발언: 잠시 동안은 그들과 대화할 용의가 있다."
+  },
+  {
+    "guid": "9909390",
+    "title": "FinancialJuice: Trump: Patience with Cuba is not unlimited.",
+    "link": "https://www.financialjuice.com/News/9909390/Trump-Patience-with-Cuba-is-not-unlimited.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:59:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “쿠바에 대한 인내심에는 한계가 있다.”"
+  },
+  {
+    "guid": "9909389",
+    "title": "FinancialJuice: Trump: Rubio outlined our vision for a new, free future for Cuba.",
+    "link": "https://www.financialjuice.com/News/9909389/Trump-Rubio-outlined-our-vision-for-a-new-free-future-for-Cuba.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:58:49 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프: 루비오가 쿠바의 새롭고 자유로운 미래를 위한 우리의 비전을 제시했다."
+  },
+  {
+    "guid": "9909388",
+    "title": "FinancialJuice: Trump on Cuba: Don't think more action would be necessary\n",
+    "link": "https://www.financialjuice.com/News/9909388/Trump-on-Cuba-Dont-think-more-action-would-be-necessary.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:57:31 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프, 쿠바 관련 발언: 추가 조치가 필요할 것이라고 생각하지 않는다\n"
+  },
+  {
+    "guid": "9909387",
+    "title": "FinancialJuice: Trump: We're ready to go if force is necessary\n",
+    "link": "https://www.financialjuice.com/News/9909387/Trump-Were-ready-to-go-if-force-is-necessary.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:57:25 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “필요하다면 무력을 행사할 준비가 되어 있다”\n"
+  },
+  {
+    "guid": "9909386",
+    "title": "FinancialJuice: Trump to Cuba: Would be foolish to retaliate.",
+    "link": "https://www.financialjuice.com/News/9909386/Trump-to-Cuba-Would-be-foolish-to-retaliate.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:57:18 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프, 쿠바에 “보복하는 건 어리석은 일일 것”이라고 밝혔다."
+  },
+  {
+    "guid": "9909385",
+    "title": "FinancialJuice: Trump: Shipping lane near Cuba is a powerful one.",
+    "link": "https://www.financialjuice.com/News/9909385/Trump-Shipping-lane-near-Cuba-is-a-powerful-one.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:54:45 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “쿠바 인근 해상은 전략적으로 중요한 항로다.”"
+  },
+  {
+    "guid": "9909384",
+    "title": "FinancialJuice: Trump: Will find out where Cuba got its torpedoes from.",
+    "link": "https://www.financialjuice.com/News/9909384/Trump-Will-find-out-where-Cuba-got-its-torpedoes-from.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:54:29 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “쿠바가 어딘서 어뢰를 입수했는지 밝혀내겠다.”"
+  },
+  {
+    "guid": "9909383",
+    "title": "FinancialJuice: Trump: Cuba has been covertly developing a weapons program. They were testing missiles, aerial drones, underwater drones, and had highly sophisticated torpedoes.",
+    "link": "https://www.financialjuice.com/News/9909383/Trump-Cuba-has-been-covertly-developing-a-weapons-program-They-were-testing-missiles-aerial-drones-underwater-drones-and-had-highly-sophisticated-torpedoes.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:54:11 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프: 쿠바는 비밀리에 무기 개발 프로그램을 진행해 왔다. 그들은 미사일, 공중 드론, 수중 드론을 시험했으며, 매우 정교한 어뢰를 보유하고 있었다."
+  },
+  {
+    "guid": "9909382",
+    "title": "FinancialJuice: Trump: The evolving nature of warfare created a deadly threat to the US.",
+    "link": "https://www.financialjuice.com/News/9909382/Trump-The-evolving-nature-of-warfare-created-a-deadly-threat-to-the-US.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:53:27 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프: 전쟁의 양상이 변화함에 따라 미국에 치명적인 위협이 발생했다."
+  },
+  {
+    "guid": "9909381",
+    "title": "FinancialJuice: Trump: Cuba allowed its territory to be used as a spy base.",
+    "link": "https://www.financialjuice.com/News/9909381/Trump-Cuba-allowed-its-territory-to-be-used-as-a-spy-base.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:51:54 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “쿠바는 자국 영토가 첩보 기지로 이용되는 것을 허용했다.”"
+  },
+  {
+    "guid": "9909380",
+    "title": "FinancialJuice: Trump: The Cuban regime provided a foothold for our adversaries.",
+    "link": "https://www.financialjuice.com/News/9909380/Trump-The-Cuban-regime-provided-a-foothold-for-our-adversaries.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:51:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프: 쿠바 정권은 우리의 적들에게 발판을 제공했다."
+  },
+  {
+    "guid": "9909379",
+    "title": "FinancialJuice: Trump on Cuba: We sought to eliminate attack drones and the missile program. Strikes were a complete success.",
+    "link": "https://www.financialjuice.com/News/9909379/Trump-on-Cuba-We-sought-to-eliminate-attack-drones-and-the-missile-program-Strikes-were-a-complete-success.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:50:16 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 트럼프의 쿠바 관련 발언: “우리는 공격용 드론과 미사일 프로그램을 제거하려 했다. 공습은 완전한 성공을 거두었다.”"
+  },
+  {
+    "guid": "9909357",
+    "title": "FinancialJuice: Mexico's President Sheinbaum: Mexico can help mediate between the US and Cuba if asked\n",
+    "link": "https://www.financialjuice.com/News/9909357/Mexicos-President-Sheinbaum-Mexico-can-help-mediate-between-the-US-and-Cuba-if-asked.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:34:10 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 멕시코의 셰인바움 대통령: 요청이 있다면 멕시코가 미국과 쿠바 간의 중재에 나설 수 있다\n"
+  },
+  {
+    "guid": "9909345",
+    "title": "FinancialJuice: MOO Imbalance",
+    "link": "https://www.financialjuice.com/News/9909345/MOO-Imbalance.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:30:35 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: MOO 불균형"
+  },
+  {
+    "guid": "9909342",
+    "title": "FinancialJuice: Trump: There could be more US strikes against Cuba - NBC News.",
+    "link": "https://www.financialjuice.com/News/9909342/Trump-There-could-be-more-US-strikes-against-Cuba---NBC-News.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:29:45 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “쿠바에 대한 미국의 추가 공습이 있을 수 있다” - NBC 뉴스."
+  },
+  {
+    "guid": "9909322",
+    "title": "FinancialJuice: Trump asked about more attacks in Cuba: We’ll see’ - NBC.",
+    "link": "https://www.financialjuice.com/News/9909322/Trump-asked-about-more-attacks-in-Cuba-Well-see---NBC.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:14:29 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프, 쿠바 내 추가 공격 가능성에 대해 “지켜보자”고 답 - NBC."
+  },
+  {
+    "guid": "9909321",
+    "title": "FinancialJuice: Trump: Some Congress leaders were contacted before strikes - NBC.",
+    "link": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:13:25 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “공습 전 일부 의회 지도자들과 연락했다” - NBC."
+  },
+  {
+    "guid": "9909320",
+    "title": "FinancialJuice: Trump tells NBC nobody was shot in strikes against Cuba.",
+    "link": "https://www.financialjuice.com/News/9909320/Trump-tells-NBC-nobody-was-shot-in-strikes-against-Cuba.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:11:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프, NBC에 쿠바 공습에서 총에 맞은 사람은 아무도 없었다고 밝혔다."
+  },
+  {
+    "guid": "9909319",
+    "title": "FinancialJuice: Cuba's Foreign Minister Rodriguez: Cuba doesn't develop offensive weapon.",
+    "link": "https://www.financialjuice.com/News/9909319/Cubas-Foreign-Minister-Rodriguez-Cuba-doesnt-develop-offensive-weapon.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:08:13 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 쿠바의 로드리게스 외무장관: 쿠바는 공격용 무기를 개발하지 않는다."
+  },
+  {
+    "guid": "9909315",
+    "title": "FinancialJuice: US Sentiment: Cuba Strikes & Chip Export Concerns, Merry Christmas! - FJElite",
+    "link": "https://www.financialjuice.com/News/9909315/US-Sentiment-Cuba-Strikes--Chip-Export-Concerns-Merry-Christmas---FJElite.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:02:21 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 시장 심리: 쿠바 파업 및 반도체 수출 우려, 메리 크리스마스! - FJElite"
+  },
+  {
+    "guid": "9909312",
+    "title": "FinancialJuice: Cuba's foreign minister Rodriguez: Cuba severs diplomatic ties with US.",
+    "link": "https://www.financialjuice.com/News/9909312/Cubas-foreign-minister-Rodriguez-Cuba-severs-diplomatic-ties-with-US.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 14:01:14 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 쿠바의 로드리게스 외무장관: 쿠바, 미국과의 외교 관계 단절."
+  },
+  {
+    "guid": "9909309",
+    "title": "FinancialJuice: Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23",
+    "link": "https://www.financialjuice.com/News/9909309/Effective-Fed-funds-rate-414-Dec-24-vs-414-Dec-23.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 13:59:45 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 12월 24일 연방기금 실효 금리 4.14% (12월 23일 4.14% 대비)"
+  },
+  {
+    "guid": "9909307",
+    "title": "FinancialJuice: US removes Changxin Memory Technologies from China 1260H list.",
+    "link": "https://www.financialjuice.com/News/9909307/US-removes-Changxin-Memory-Technologies-from-China-1260H-list.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 13:48:53 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국, 창신 메모리 테크놀로지를 중국 1260H 목록에서 제외했다."
+  },
+  {
+    "guid": "9909279",
+    "title": "FinancialJuice: US Retail Inventories Ex-Auto Adv. Actual -0.3% (Forecast -, Previous 0.6%)",
+    "link": "https://www.financialjuice.com/News/9909279/US-Retail-Inventories-Ex-Auto-Adv-Actual--03-Forecast---Previous-06.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 13:30:39 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 소매 재고(자동차 제외) 증가율, 실제 -0.3% (예상 -, 이전 0.6%)"
+  },
+  {
+    "guid": "9909276",
+    "title": "FinancialJuice: US Wholesale Inventories MoM Advance Actual 0.2% (Forecast 0.6%, Previous 1.0%)",
+    "link": "https://www.financialjuice.com/News/9909276/US-Wholesale-Inventories-MoM-Advance-Actual-02-Forecast-06-Previous-10.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 13:30:01 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 도매 재고, 전월 대비 0.2% 증가 (실적, 전망치 0.6%, 전월 1.0%)"
+  },
+  {
+    "guid": "9909275",
+    "title": "FinancialJuice: US Advance Goods Trade Balance Actual -162.7B (Forecast -146.4B, Previous -149.68B)",
+    "link": "https://www.financialjuice.com/News/9909275/US-Advance-Goods-Trade-Balance-Actual--1627B-Forecast--1464B-Previous--14968B.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 13:30:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 미국 잠정 상품 수지 실제치 -1,627억 (예상치 -1,464억, 전월치 -1,496.8억)"
+  },
+  {
+    "guid": "9909274",
+    "title": "FinancialJuice: Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET",
+    "link": "https://www.financialjuice.com/News/9909274/Trump-Press-conference-at-Mar-A-Lago-on-Cuba-at-0930-ET.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 13:29:40 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프, 동부 표준시 오전 9시 30분 마라라고에서 쿠바 관련 기자회견 개최"
+  },
+  {
+    "guid": "9909253",
+    "title": "FinancialJuice: Schumer: Trump did not present evidence to justify the Cuba strike, neither I nor Congress was consulted.",
+    "link": "https://www.financialjuice.com/News/9909253/Schumer-Trump-did-not-present-evidence-to-justify-the-Cuba-strike-neither-I-nor-Congress-was-consulted.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 13:10:32 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 슈머: 트럼프는 쿠바 공습을 정당화할 증거를 제시하지 않았으며, 나나 의회와도 상의하지 않았다."
+  },
+  {
+    "guid": "9909252",
+    "title": "FinancialJuice: Trump: Cubans told Rubio they want peace - Fox News.",
+    "link": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 13:09:19 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “쿠바인들이 루비오에게 평화를 원한다고 말했다” - 폭스 뉴스."
+  },
+  {
+    "guid": "9909251",
+    "title": "FinancialJuice: Trump: Rubio spoke with Cuba - Fox News.\n",
+    "link": "https://www.financialjuice.com/News/9909251/Trump-Rubio-spoke-with-Cuba---Fox-News.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 13:08:37 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 트럼프 “루비오, 쿠바와 대화했다” - 폭스 뉴스.\n"
+  },
+  {
+    "guid": "9909250",
+    "title": "FinancialJuice: Stocks of Crude oil in the US Strategic Petroleum Reserve fell to 255.7 mln barrels last week, the lowest level on record.",
+    "link": "https://www.financialjuice.com/News/9909250/Stocks-of-Crude-oil-in-the-US-Strategic-Petroleum-Reserve-fell-to-2557-mln-barrels-last-week-the-lowest-level-on-record.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 13:06:30 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 지난주 미국 전략석유비축기지의 원유 재고량이 2억 5,570만 배럴로 떨어지며 사상 최저치를 기록했다."
+  },
+  {
+    "guid": "9909244",
+    "title": "FinancialJuice: Secured overnight financing rate: 4.22% December 24th vs 4.19% December 23rd",
+    "link": "https://www.financialjuice.com/News/9909244/Secured-overnight-financing-rate-422-December-24th-vs-419-December-23rd.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 13:00:06 GMT",
+    "category": "Macro",
+    "title_ko": "FinancialJuice: 담보부 일일 자금 조달 금리: 12월 24일 4.22% (12월 23일 4.19% 대비)"
+  },
+  {
+    "guid": "9909234",
+    "title": "FinancialJuice: UK Government Spokesperson on US strikes against Cuba: We are clear that the Cuban people must be free to choose their government and political system, and urge the government in Havana to respect their demands",
+    "link": "https://www.financialjuice.com/News/9909234/UK-Government-Spokesperson-on-US-strikes-against-Cuba-We-are-clear-that-the-Cuban-people-must-be-free-to-choose-their-government-and-political-system-and-urge-the-government-in-Havana-to-respect-their-demands.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 12:38:09 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 쿠바에 대한 미국의 공습과 관련해 영국 정부 대변인은 “쿠바 국민이 자신들의 정부와 정치 체제를 자유롭게 선택할 수 있어야 한다는 점을 분명히 하며, 하바나 정부에 국민들의 요구를 존중할 것을 촉구한다”고 밝혔다."
+  },
+  {
+    "guid": "9909233",
+    "title": "FinancialJuice: UK Government spokesperson on US strikes against Cuba: We were not involved in the US military operation",
+    "link": "https://www.financialjuice.com/News/9909233/UK-Government-spokesperson-on-US-strikes-against-Cuba-We-were-not-involved-in-the-US-military-operation.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 12:37:28 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 쿠바에 대한 미국의 공습과 관련해 영국 정부 대변인은 “우리는 미국의 군사 작전에 관여하지 않았다”고 밝혔다"
+  },
+  {
+    "guid": "9909178",
+    "title": "FinancialJuice: France’s President Macron: Condemns US strikes against Cuba",
+    "link": "https://www.financialjuice.com/News/9909178/Frances-President-Macron-Condemns-US-strikes-against-Cuba.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 11:43:04 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 마크롱 프랑스 대통령, 쿠바에 대한 미국의 공습을 규탄"
+  },
+  {
+    "guid": "9909177",
+    "title": "FinancialJuice: France’s President Macron: US strikes against Cuba are a violation of international law",
+    "link": "https://www.financialjuice.com/News/9909177/Frances-President-Macron-US-strikes-against-Cuba-are-a-violation-of-international-law.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 11:42:06 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 마크롱 프랑스 대통령, “미국의 쿠바 공습은 국제법 위반”"
+  },
+  {
+    "guid": "9909176",
+    "title": "FinancialJuice: France’s President Macron: Military action in Cuba in violation of international law",
+    "link": "https://www.financialjuice.com/News/9909176/Frances-President-Macron-Military-action-in-Cuba-in-violation-of-international-law.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 11:41:37 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 마크롱 프랑스 대통령: 쿠바에 대한 군사 행동은 국제법 위반"
+  },
+  {
+    "guid": "9909150",
+    "title": "FinancialJuice: Cuba's Díaz-Cané: Cuba calls on the UN to fulfill its duty to preserve international peace and security, and on the international community to defend Cuba",
+    "link": "https://www.financialjuice.com/News/9909150/Cubas-D%c3%adaz-Can%c3%a9-Cuba-calls-on-the-UN-to-fulfill-its-duty-to-preserve-international-peace-and-security-and-on-the-international-community-to-defend-Cuba.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 11:11:12 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 쿠바의 디아스-카네: 쿠바는 유엔이 국제 평화와 안보를 수호할 의무를 다할 것을 촉구하며, 국제사회에 쿠바를 옹호할 것을 촉구한다"
+  },
+  {
+    "guid": "9909149",
+    "title": "FinancialJuice: Cuba's Díaz-Canel: Cuba will do everything possible to avoid a military escalation",
+    "link": "https://www.financialjuice.com/News/9909149/Cubas-D%c3%adaz-Canel-Cuba-will-do-everything-possible-to-avoid-a-military-escalation.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 11:10:50 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 쿠바의 디아스-카넬, “쿠바는 군사적 긴장 고조를 막기 위해 가능한 모든 조치를 취할 것”"
+  },
+  {
+    "guid": "9909148",
+    "title": "FinancialJuice: Diaz-Canel: Cuba won't renounce its right to defend itself",
+    "link": "https://www.financialjuice.com/News/9909148/Diaz-Canel-Cuba-wont-renounce-its-right-to-defend-itself.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 11:10:41 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 디아스-카넬 “쿠바는 자국 방어 권리를 포기하지 않을 것”"
+  },
+  {
+    "guid": "9909147",
+    "title": "FinancialJuice: Cuba's Díaz-Canel: Cuba warns the American people that their government is trying to drag them into another war that will cause massive loss of life",
+    "link": "https://www.financialjuice.com/News/9909147/Cubas-D%c3%adaz-Canel-Cuba-warns-the-American-people-that-their-government-is-trying-to-drag-them-into-another-war-that-will-cause-massive-loss-of-life.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 11:09:54 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 쿠바의 디아스-카넬: 쿠바는 미국 국민들에게 자국 정부가 그들을 또 다른 전쟁으로 끌어들여 막대한 인명 피해를 초래하려 하고 있다고 경고했다"
+  },
+  {
+    "guid": "9909146",
+    "title": "FinancialJuice: Cuba's Díaz-Cané: Cuba will not renounce its sovereign right to defend itself and to take all legitimate measures to do so",
+    "link": "https://www.financialjuice.com/News/9909146/Cubas-D%c3%adaz-Can%c3%a9-Cuba-will-not-renounce-its-sovereign-right-to-defend-itself-and-to-take-all-legitimate-measures-to-do-so.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 11:09:38 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 쿠바의 디아스-카네: 쿠바는 자국을 방어하고 이를 위해 모든 합법적인 조치를 취할 주권적 권리를 포기하지 않을 것이다"
+  },
+  {
+    "guid": "9909145",
+    "title": "FinancialJuice: Cuba's Díaz-Canel: Cuba has neither acquired nor developed offensive weapons to attack US territory, and it will not do so in the future",
+    "link": "https://www.financialjuice.com/News/9909145/Cubas-D%c3%adaz-Canel-Cuba-has-neither-acquired-nor-developed-offensive-weapons-to-attack-US-territory-and-it-will-not-do-so-in-the-future.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 11:08:16 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 쿠바의 디아스-카넬: 쿠바는 미국 영토를 공격하기 위한 공격용 무기를 확보하거나 개발한 적이 없으며, 앞으로도 그러지 않을 것이다"
+  },
+  {
+    "guid": "9909144",
+    "title": "FinancialJuice: Cuba's Díaz-Canel: Pretext used by the US government is false",
+    "link": "https://www.financialjuice.com/News/9909144/Cubas-D%c3%adaz-Canel-Pretext-used-by-the-US-government-is-false.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 11:07:57 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 쿠바의 디아스-카넬, “미국 정부가 내세운 구실은 거짓이다”"
+  },
+  {
+    "guid": "9909143",
+    "title": "FinancialJuice: Cuba's Díaz-Canel: Armed forces remain ready to repel any aggression",
+    "link": "https://www.financialjuice.com/News/9909143/Cubas-D%c3%adaz-Canel-Armed-forces-remain-ready-to-repel-any-aggression.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 11:07:36 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 쿠바의 디아스-카넬, “군대는 어떠한 침략도 물리칠 준비가 되어 있다”"
+  },
+  {
+    "guid": "9909142",
+    "title": "FinancialJuice: Cuba's Díaz-Canel: It was a limited strike that left one person injured, and units of the Cuban fire department extinguished the small fire",
+    "link": "https://www.financialjuice.com/News/9909142/Cubas-D%c3%adaz-Canel-It-was-a-limited-strike-that-left-one-person-injured-and-units-of-the-Cuban-fire-department-extinguished-the-small-fire.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 11:07:16 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 쿠바의 디아스-카넬: 이번 화재는 한 명이 부상을 입은 소규모 화재였으며, 쿠바 소방대원들이 이 작은 불을 진압했다"
+  },
+  {
+    "guid": "9909141",
+    "title": "FinancialJuice: China condemns the US for attacking Cuba",
+    "link": "https://www.financialjuice.com/News/9909141/China-condemns-the-US-for-attacking-Cuba.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 11:05:02 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 중국, 쿠바 공격한 미국을 규탄"
+  },
+  {
+    "guid": "9909128",
+    "title": "FinancialJuice: Cuba does not represent any threat to the US - Foreign Ministry",
+    "link": "https://www.financialjuice.com/News/9909128/Cuba-does-not-represent-any-threat-to-the-US---Foreign-Ministry.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 10:34:33 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 쿠바는 미국에 어떠한 위협도 되지 않는다 - 외무부"
+  },
+  {
+    "guid": "9909110",
+    "title": "FinancialJuice: Cuban Foreign Ministry: US attack on Cuba is an unjustified act of aggression and a flagrant violation of international law and the Charter of the United Nations",
+    "link": "https://www.financialjuice.com/News/9909110/Cuban-Foreign-Ministry-US-attack-on-Cuba-is-an-unjustified-act-of-aggression-and-a-flagrant-violation-of-international-law-and-the-Charter-of-the-United-Nations.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 10:22:16 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 쿠바 외무부: 미국의 쿠바 공격은 정당화될 수 없는 침략 행위이며, 국제법과 유엔 헌장을 노골적으로 위반한 것이다"
+  },
+  {
+    "guid": "9909100",
+    "title": "FinancialJuice: Deputy PM Tajani: Italy says the US should cease Cuba attacks",
+    "link": "https://www.financialjuice.com/News/9909100/Deputy-PM-Tajani-Italy-says-the-US-should-cease-Cuba-attacks.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 10:14:24 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 타자니 부총리: 이탈리아, 미국이 쿠바에 대한 공격을 중단해야 한다고 주장"
+  },
+  {
+    "guid": "9909091",
+    "title": "FinancialJuice: Russian Foreign Ministry: It's clear the US wants to destroy Cuba's political system",
+    "link": "https://www.financialjuice.com/News/9909091/Russian-Foreign-Ministry-Its-clear-the-US-wants-to-destroy-Cubas-political-system.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 09:49:14 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 러시아 외무부 “미국이 쿠바의 정치 체제를 파괴하려는 의도가 분명하다”"
+  },
+  {
+    "guid": "9909090",
+    "title": "FinancialJuice: Russia: US wants EU in Ukraine talks, stalling next round - IFX",
+    "link": "https://www.financialjuice.com/News/9909090/Russia-US-wants-EU-in-Ukraine-talks-stalling-next-round---IFX.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 09:48:55 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 러시아: 미국, 우크라이나 협상에 EU 참여 희망…차기 협상 지연 - IFX"
+  },
+  {
+    "guid": "9909089",
+    "title": "FinancialJuice: Russian Foreign Ministry: US strike was irresponsible and aimed at undermining stability and security in Latin America",
+    "link": "https://www.financialjuice.com/News/9909089/Russian-Foreign-Ministry-US-strike-was-irresponsible-and-aimed-at-undermining-stability-and-security-in-Latin-America.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 09:48:36 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 러시아 외무부, “미국의 공습은 무책임한 행위이며 라틴 아메리카의 안정과 안보를 훼손하기 위한 것이었다”"
+  },
+  {
+    "guid": "9909088",
+    "title": "FinancialJuice: Russian Foreign Ministry: US strike on Cuba violated international law",
+    "link": "https://www.financialjuice.com/News/9909088/Russian-Foreign-Ministry-US-strike-on-Cuba-violated-international-law.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 09:48:10 GMT",
+    "category": "Breaking",
+    "title_ko": "FinancialJuice: 러시아 외무부, “미국의 쿠바 공습은 국제법을 위반한 것”"
+  },
+  {
+    "guid": "9909219",
+    "title": "FinancialJuice: Morgan Stanley Global Economics Outlook - FJElite",
+    "link": "https://www.financialjuice.com/News/9909219/Morgan-Stanley-Global-Economics-Outlook---FJElite.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 09:27:04 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 모건 스탠리 글로벌 경제 전망 - FJElite"
+  },
+  {
+    "guid": "9909068",
+    "title": "FinancialJuice: Japan's PM Takaichi: No plans for phone call with President Trump",
+    "link": "https://www.financialjuice.com/News/9909068/Japans-PM-Takaichi-No-plans-for-phone-call-with-President-Trump.aspx?xy=rss",
+    "pubDate": "Mon, 28 Dec 2026 09:19:17 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 일본 타카이치 총리, “트럼프 대통령과의 전화 통화 계획 없다”"
+  },
+  {
     "guid": "9909051",
     "title": "FinancialJuice: US ready to engage in talks with Cuba - Trump tells Politico",
     "link": "https://www.financialjuice.com/News/9909051/US-ready-to-engage-in-talks-with-Cuba---Trump-tells-Politico.aspx?xy=rss",
