@@ -912,6 +912,14 @@
     "title_ko": "FinancialJuice: 12월 30일 담보부 일일 자금 조달 금리 4.20% (12월 29일 4.21% 대비)"
   },
   {
+    "guid": "fj-rss-closed-2026-12",
+    "title": "FinancialJuice: This RSS feed has closed. Use the FinancialJuice API instead",
+    "link": "https://www.financialjuice.com/developers",
+    "pubDate": "Thu, 31 Dec 2026 12:00:00 GMT",
+    "category": "Other",
+    "title_ko": "FinancialJuice: 이 RSS 피드는 서비스가 종료되었습니다. 대신 FinancialJuice API를 이용해 주세요."
+  },
+  {
     "guid": "9912824",
     "title": "FinancialJuice: Traders boost ECB rate bets, favour two more 25bps hikes in 2027",
     "link": "https://www.financialjuice.com/News/9912824/Traders-boost-ECB-rate-bets-favour-two-more-25bps-hikes-in-2027.aspx?xy=rss",
